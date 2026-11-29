@@ -1,16 +1,16 @@
-KEEP 0.551 Zoom (software) ~ Break (work)
-KEEP 0.528 Phoebus cartel ~ Monopoly (game)
-KEEP 0.499 Gmail ~ Breakfast importance
-KEEP 0.592 Birkenstock ~ Michelin Guide
-KEEP 0.508 Henry Ford ~ Consumerism
-KEEP 0.585 Birchbox ~ Shopping cart
-KEEP 0.574 Grandparents' Day ~ Mother's Day
-KEEP 0.542 Sleep Number ~ Universal Product Code
+KEEP 0.515 Wells Fargo ~ credit cards
+KEEP 0.561 Nespresso ~ Breakfast importance
+KEEP 0.511 Marlboro Man ~ Plastic wrap
+KEEP 0.541 Wedding registry ~ Valentine's Day
+KEEP 0.585 Macy's ~ Black Friday (shopping)
+KEEP 0.514 Patagonia ~ Carbon footprint
+KEEP 0.586 Easter Bunny ~ Piggly Wiggly
+KEEP 0.532 Adobe Acrobat ~ Shopping cart
+KEEP 0.557 Tesla Cybertruck ~ Carbon footprint
+KEEP 0.564 Moleskine ~ Lululemon
 KEEP 0.604 Hallmark Cards ~ credit cards
-KEEP 0.540 Grammarly ~ Pepsodent
+KEEP 0.567 GitHub ~ Break (work)
+DROP 0.810 Breakfast ~ Breakfast importance
 KEEP 0.562 The North Face ~ Carbon footprint
-KEEP 0.549 McDonald's ~ supermarket layout
-KEEP 0.558 Cartier (brand) ~ Diamond Engagement Ring
-KEEP 0.536 De Beers ~ Diamond Engagement Ring
 DROP 0.621 Capital One ~ credit cards
-kept 14 of 15 (limit 3, threshold 0.62)
+kept 13 of 15 (limit 3, threshold 0.62)
