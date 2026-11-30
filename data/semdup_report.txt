@@ -1,16 +1,16 @@
-KEEP 0.515 Wells Fargo ~ credit cards
-KEEP 0.561 Nespresso ~ Breakfast importance
-KEEP 0.511 Marlboro Man ~ Plastic wrap
-KEEP 0.541 Wedding registry ~ Valentine's Day
-KEEP 0.585 Macy's ~ Black Friday (shopping)
-KEEP 0.514 Patagonia ~ Carbon footprint
+KEEP 0.549 McDonald's ~ supermarket layout
+KEEP 0.537 Blue ribbon ~ Michelin Guide
+KEEP 0.554 PayPal ~ Shopping cart
+KEEP 0.562 Duolingo ~ Universal Product Code
+KEEP 0.558 Cartier (brand) ~ Diamond Engagement Ring
 KEEP 0.586 Easter Bunny ~ Piggly Wiggly
-KEEP 0.532 Adobe Acrobat ~ Shopping cart
-KEEP 0.557 Tesla Cybertruck ~ Carbon footprint
-KEEP 0.564 Moleskine ~ Lululemon
-KEEP 0.604 Hallmark Cards ~ credit cards
-KEEP 0.567 GitHub ~ Break (work)
-DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.575 Glucosamine ~ Listerine
+KEEP 0.515 Wells Fargo ~ credit cards
 KEEP 0.562 The North Face ~ Carbon footprint
-DROP 0.621 Capital One ~ credit cards
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.532 Adobe Acrobat ~ Shopping cart
+KEEP 0.580 Campbell's Soup Cans ~ Nespresso
+KEEP 0.599 Glossier ~ Gillette
+KEEP 0.547 Tupperware ~ supermarket layout
+KEEP 0.541 Wedding registry ~ Valentine's Day
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+kept 14 of 15 (limit 3, threshold 0.62)
