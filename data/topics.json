@@ -340,10 +340,6 @@
     "title": "Wedding registry"
   },
   {
-    "q": "Why do people believe Cartier diamonds symbolize everlasting love?",
-    "title": "Cartier (brand)"
-  },
-  {
     "q": "Why is the blue ribbon seen as a mark of quality in contests?",
     "title": "Blue ribbon"
   },
@@ -374,5 +370,81 @@
   {
     "q": "Why do sheepskin boots symbolize cozy luxury?",
     "title": "UGG (brand)"
+  },
+  {
+    "q": "Why do people believe salt makes food taste better?",
+    "title": "Salt"
+  },
+  {
+    "q": "Why do people believe organic food is healthier?",
+    "title": "Organic food"
+  },
+  {
+    "q": "Why do people believe ketchup enhances flavor of everything?",
+    "title": "Ketchup"
+  },
+  {
+    "q": "Why do people believe trans fat is unhealthy?",
+    "title": "Trans fat"
+  },
+  {
+    "q": "Why do people believe meditation reduces stress?",
+    "title": "Meditation"
+  },
+  {
+    "q": "Why do people believe herbal tea aids relaxation?",
+    "title": "Herbal tea"
+  },
+  {
+    "q": "Why do people believe shampoo cleans hair effectively?",
+    "title": "Shampoo"
+  },
+  {
+    "q": "Why do people believe cold pizza tastes better the next day?",
+    "title": "Cold Pizza"
+  },
+  {
+    "q": "Why do people believe limited‑edition items are more valuable?",
+    "title": "Special edition"
+  },
+  {
+    "q": "Why do people believe loyalty programs keep them saving money?",
+    "title": "Loyalty program"
+  },
+  {
+    "q": "Where did the idea of happy hour promotions originate?",
+    "title": "Happy hour"
+  },
+  {
+    "q": "Why do people believe store brands are lower quality than name brands?",
+    "title": "Private label"
+  },
+  {
+    "q": "Why do people believe performance reviews motivate employees?",
+    "title": "Performance appraisal"
+  },
+  {
+    "q": "Why do people believe using a whiteboard clarifies ideas?",
+    "title": "Whiteboard"
+  },
+  {
+    "q": "Why do people believe a handshake shows trust?",
+    "title": "Handshake"
+  },
+  {
+    "q": "Where did the idea of decorating homes with Christmas lights begin?",
+    "title": "Christmas lights"
+  },
+  {
+    "q": "Why do people think wearing costumes on Halloween is fun?",
+    "title": "Halloween costume"
+  },
+  {
+    "q": "Why do people shout \"cheers\" before drinking together?",
+    "title": "Cheers"
+  },
+  {
+    "q": "Why do people believe eating ice cream in a cone is more enjoyable?",
+    "title": "Ice cream cone"
   }
 ]
