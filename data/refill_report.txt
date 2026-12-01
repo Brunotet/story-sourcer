@@ -1,149 +1,173 @@
-removed from bank: apple watch, boeing 707, cartier, cartier (brand), casper (film), colgate university, huy fong foods, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, oled, the beatles, usb flash drive, youtube
-NO-STORY Sugar (0 markers)
-NO-STORY Caffeine (1 markers)
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-STORY Low-fat diet (1 markers)
-NO-STORY Vitamin C (2 markers)
+removed from bank: adobe acrobat, airbnb, airstream, american express, apple watch, asana, bayer, birchbox, birkenstock, blue ribbon, boeing 707, burt's bees, calvin klein, campbell's soup cans, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chobani, colgate university, de beers, duolingo, durex, dyson (company), fair credit reporting act, gillette, github, glossier, gmail, got milk?, grammarly, hallmark cards, henry ford, huy fong foods, ikea, johnson & johnson, linkedin, loyalty program, lululemon, lysol, macy's, marlboro man, mcdonald's, michelin guide, mickey mouse, miele, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, sleep number, special edition, swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., toyota production system, trello, tupperware, uber, ugg (brand), usb flash drive, vans, vicks vaporub, wells fargo, whiteboard, youtube, zoom (software)
 NO-STORY Milk (1 markers)
+NO-WIKI Eggs
+NO-STORY Bread (2 markers)
+NO-STORY Cereal (2 markers)
 NO-STORY Yogurt (1 markers)
-NO-STORY Tea (2 markers)
-NO-WIKI Alcohol
-NO-STORY Processed meat (0 markers)
-NO-STORY Tooth brushing (2 markers)
-NO-STORY Hand washing (1 markers)
-NO-STORY Influenza vaccine (1 markers)
-NO-WIKI Keto diet
-NO-STORY Intermittent fasting (1 markers)
-NO-WIKI Cold shower
-NO-STORY Yoga (1 markers)
-NO-WIKI Milk consumption
 NO-STORY Cheese (1 markers)
-NO-WIKI Salt intake
-NO-STORY Sleep hygiene (1 markers)
-NO-STORY Snoring (1 markers)
+NO-STORY Tea (2 markers)
+NO-STORY Multivitamin (2 markers)
+NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
+NO-STORY Intermittent fasting (1 markers)
+NO-STORY Meal preparation (1 markers)
+NO-WIKI Snacking
+NO-WIKI Organic
+NO-STORY Sugar (0 markers)
+NO-STORY Fat (1 markers)
+SKIP-DUP-TITLE Salt
+SKIP-DUP-TITLE Breakfast cereal
+NO-STORY Water (0 markers)
+SKIP-DUP-TITLE Coffee break
+NO-WIKI Snack bar
+NO-STORY Vitamin C (2 markers)
 NO-STORY Dental floss (2 markers)
-NO-STORY Soap (1 markers)
-NO-STORY Tanning (leather) (0 markers)
-NO-STORY Facial mask (2 markers)
+NO-WIKI Cold Shower
+NO-STORY Hand sanitizer (1 markers)
 NO-STORY Morning Coffee (song) (2 markers)
-NO-WIKI Lucky number 7
-NO-WIKI Left‑hand traffic
-NO-WIKI Weekend sale
-NO-WIKI Free Wi‑Fi
-NO-WIKI Open‑plan office
+NO-WIKI Sleep Pills
+NO-WIKI Juice Cleanse
+NO-WIKI Probiotic Yogurt
+NO-WIKI Sugar‑Free Gum
+NO-STORY Mediterranean diet (2 markers)
+NO-STORY Dental floss (2 markers)
+NO-STORY Air purifier (2 markers)
+NO-STORY Vitamin D (1 markers)
+NO-WIKI Low‑Carb Diet
+SKIP-DUP-TITLE Herbal Tea
+NO-WIKI Foot Massage
+NO-STORY Vitamin B12 (1 markers)
+NO-STORY Nasal spray (2 markers)
+NO-STORY Yoga (1 markers)
+SKIP-DUP-TITLE Glucosamine
+NO-WIKI Hand Lotion
+SKIP-DUP-CANON Loyalty program
+NO-WIKI Cashback credit
+NO-STORY Anchoring effect (1 markers)
 NO-WIKI Buy one get one
-NO-WIKI Cash‑back rewards
-NO-WIKI Early bird discount
-NO-WIKI Zero‑interest financing
-NO-WIKI Buy in bulk
-NO-WIKI Free return policy
-NO-WIKI Seasonal produce
-NO-WIKI All‑you‑can‑eat buffet
-NO-WIKI Cashless checkout
-NO-WIKI Price tag rounding
-NO-WIKI Cash‑only discount
+NO-WIKI Impulse checkout
+SKIP-DUP-CANON Private label
+NO-WIKI Round‑up charity
+NO-WIKI Coupon clipping
+NO-WIKI Store layout
+NO-WIKI Shelf placement
+SKIP-DUP-CANON Loyalty program
+NO-WIKI Cash back app
+SKIP-DUP-CANON Buy now, pay later
+NO-WIKI Cash register beep
+NO-WIKI Receipt printing
+NO-WIKI Store loyalty card
+NO-WIKI Price ending 99
+NO-WIKI Cash register receipt tally
+NO-WIKI Credit limit increase
+NO-WIKI Bank overdraft
 NO-WIKI Multitasking
-NO-STORY Break (work) (0 markers)
-NO-WIKI Water cooler talk
+NO-WIKI Email etiquette
 NO-STORY Standing desk (0 markers)
-NO-STORY Power nap (2 markers)
-NO-WIKI Morning commute
-NO-STORY Agenda (meeting) (0 markers)
-NO-WIKI Open office
+NO-STORY Break (work) (0 markers)
 NO-STORY Casual Friday (The Office) (2 markers)
 NO-STORY Team building (0 markers)
-NO-STORY Annual leave (0 markers)
+SKIP-DUP-CANON Performance appraisal
 NO-STORY Sick leave (1 markers)
-NO-STORY Overtime (0 markers)
-NO-WIKI Deadline pressure
-NO-STORY Procrastination (1 markers)
-NO-STORY Goal setting (1 markers)
-NO-STORY Pomodoro Technique (1 markers)
-SKIP-DUP-TITLE Coffee break
-NO-WIKI Snack aisle
+NO-STORY Annual leave (0 markers)
+NO-WIKI Office birthday cake
+NO-WIKI Open office
+NO-WIKI Water cooler talk
+NO-STORY Power nap (2 markers)
+NO-WIKI Morning commute
+NO-WIKI Desk organizer
 NO-WIKI Office plants
 NO-WIKI Team lunch
-NO-WIKI Morning briefing
-NO-STORY Digital detox (2 markers)
-NO-WIKI Ergonomic chair
-NO-WIKI Brainstorming session
+NO-WIKI Weekly meeting
+NO-WIKI Work anniversary
 NO-WIKI Office thermostat
+NO-STORY Digital calendar (0 markers)
+NO-WIKI Whiteboard brainstorming
+NO-WIKI Snack drawer
+NO-WIKI Office playlist
+NO-WIKI End-of-day wrap-up
 NO-STORY Birthday cake (2 markers)
-NO-STORY New Year's resolution (2 markers)
-NO-STORY Knock on Wood (Eddie Floyd song) (2 markers)
-NO-STORY Black cat (2 markers)
-NO-WIKI Opening presents
-NO-WIKI Toast (drink)
-NO-STORY God bless you (0 markers)
-NO-STORY List of lucky symbols (2 markers)
-NO-WIKI Coasters
-NO-STORY Birthday Candles (1 markers)
-NO-WIKI Holiday cards
-NO-TOPIC Family Portrait (song) (page is not a brand, product or belief)
-NO-STORY Mistletoe (0 markers)
+NO-STORY Veil (2 markers)
 NO-WIKI Champagne toast
-NO-WIKI First bite
-NO-TOPIC Instant film (page is not a brand, product or belief)
-NO-STORY Secret Santa (2 markers)
-KEEP 0.605 Salt
-DROP 0.692 Fast food (history/bank)
-KEEP 0.597 Organic food
-DROP 0.647 Probiotic (new candidate)
-DROP 0.719 Energy drink (history/bank)
-DROP 0.672 Peanut butter (new candidate)
-DROP 0.620 Ice cream (new candidate)
-DROP 0.660 Pizza (new candidate)
-DROP 0.656 Sushi (new candidate)
-KEEP 0.617 Ketchup
-DROP 0.697 Mustard (condiment) (new candidate)
-DROP 0.643 Soy sauce (new candidate)
-DROP 0.675 Coffee (history/bank)
-DROP 0.630 Beer (history/bank)
-DROP 0.628 Wine (history/bank)
-DROP 0.753 Juice (history/bank)
-DROP 0.673 Whole grain (history/bank)
-DROP 0.665 Sugar substitute (history/bank)
-KEEP 0.583 Trans fat
-DROP 0.654 List of food labeling regulations (new candidate)
-KEEP 0.561 Meditation
-DROP 0.701 Aromatherapy (new candidate)
-KEEP 0.604 Herbal tea
-DROP 0.687 Mouthwash (history/bank)
-DROP 0.648 Sunscreen (history/bank)
-DROP 0.755 Deodorant (history/bank)
-KEEP 0.597 Shampoo
-KEEP 0.570 Cold Pizza
-DROP 0.709 Superfood (new candidate)
-DROP 0.682 Product sample (history/bank)
-KEEP 0.583 Special edition
-DROP 0.651 Deal-of-the-day (history/bank)
-KEEP 0.605 Loyalty program
-DROP 0.673 Price-based selling (history/bank)
-DROP 0.651 Discounts and allowances (new candidate)
-KEEP 0.573 Happy hour
-DROP 0.644 Local purchasing (history/bank)
-DROP 0.979 Loyalty program (new candidate)
-KEEP 0.600 Private label
-DROP 0.627 Free shipping (history/bank)
-DROP 0.645 Sales promotion (new candidate)
-DROP 0.636 Email (history/bank)
-DROP 0.672 Remote work (history/bank)
-KEEP 0.585 Performance appraisal
-DROP 0.633 Timesheet (history/bank)
-KEEP 0.573 Whiteboard
-DROP 0.692 Toothpaste (history/bank)
-KEEP 0.606 Handshake
-DROP 0.667 Toast (food) (new candidate)
-DROP 0.690 Thanksgiving (history/bank)
-DROP 0.627 Wedding cake (history/bank)
-DROP 0.688 Gift wrapping (history/bank)
-KEEP 0.578 Christmas lights
-DROP 0.688 Easter egg (history/bank)
-KEEP 0.606 Halloween costume
-KEEP 0.566 Cheers
-DROP 0.640 Napkin (new candidate)
-DROP 0.707 Fork (new candidate)
-KEEP 0.620 Ice cream cone
-DROP 0.685 Fireworks (new candidate)
-DROP 0.977 Christmas lights (new candidate)
-candidates 147, resolved with a real story 61, added 19, bank size 112
+NO-STORY Christmas stocking (2 markers)
+NO-STORY New Year's resolution (2 markers)
+NO-STORY Wedding ring (2 markers)
+NO-STORY Birthday Candles (1 markers)
+NO-WIKI Valentine's chocolates
+NO-STORY Wedding anniversary (2 markers)
+NO-WIKI Family photo album
+SKIP-DUP-CANON Christmas lights
+NO-STORY Christmas tree (2 markers)
+NO-STORY Birthday card (2 markers)
+NO-WIKI Holiday cards
+NO-WIKI Family dinner
+NO-WIKI Engagement photo
+NO-STORY Marriage vows (1 markers)
+NO-STORY Party (2 markers)
+NO-WIKI Holiday gift exchange
+NO-WIKI New baby shower
+NO-STORY Square academic cap (2 markers)
+SKIP-DUP-TITLE Wedding registry
+NO-WIKI Birthday balloons
+NO-WIKI Anniversary toast
+NO-WIKI Holiday mince pies
+NO-STORY Joint cracking (0 markers)
+NO-STORY Black tea (2 markers)
+NO-WIKI Morning jog
+NO-WIKI Gym membership
+SKIP-DUP-TITLE Bottled water
+NO-STORY Blindfold (2 markers)
+NO-WIKI Airplane peanuts
+NO-STORY Travel insurance (2 markers)
+NO-STORY Fitness tracker (2 markers)
+NO-STORY Meal preparation (1 markers)
+NO-STORY Pillow (2 markers)
+NO-STORY Selfie stick (1 markers)
+NO-WIKI Airline Wi‑Fi
+NO-WIKI Travel guidebook
+NO-WIKI Travel voucher
+NO-WIKI Board game night
+DROP 0.700 Coffee (history/bank)
+DROP 0.634 Soft drink (history/bank)
+DROP 0.710 Energy drink (history/bank)
+KEEP 0.620 Protein supplement
+KEEP 0.614 Low-carbohydrate diet
+KEEP 0.564 Food processing
+DROP 0.647 Fast food (new candidate)
+DROP 0.701 Juice (history/bank)
+KEEP 0.585 Kombucha
+DROP 0.659 Probiotic (new candidate)
+KEEP 0.587 Detoxification (alternative medicine)
+KEEP 0.566 Chewing gum
+KEEP 0.600 Electric toothbrush
+DROP 0.625 Hand dryer (new candidate)
+DROP 0.643 Cold-pressed juice (history/bank)
+KEEP 0.614 Tea bag
+KEEP 0.518 TechTV
+KEEP 0.596 Free shipping
+DROP 0.678 Sales promotion (new candidate)
+DROP 0.623 Discounts and allowances (new candidate)
+KEEP 0.617 Credit score
+DROP 0.682 Price-based selling (new candidate)
+DROP 0.659 Gift card (history/bank)
+DROP 0.678 Coupon (new candidate)
+DROP 0.661 Bulk purchasing (history/bank)
+DROP 0.636 Sales tax (new candidate)
+DROP 0.706 Product sample (new candidate)
+DROP 0.660 Shopping cart software (new candidate)
+KEEP 0.578 Remote work
+DROP 0.624 Post-it note (history/bank)
+DROP 0.632 Mug (history/bank)
+DROP 0.686 Coffeemaker (history/bank)
+DROP 0.641 Thanksgiving dinner (history/bank)
+DROP 0.687 Easter egg (history/bank)
+DROP 0.624 Wedding cake (history/bank)
+KEEP 0.586 Flower bouquet
+KEEP 0.576 Family reunion
+DROP 0.670 Sneakers (history/bank)
+DROP 0.649 Sneakers (history/bank)
+DROP 0.640 Sunscreen (history/bank)
+KEEP 0.537 Seat belt
+DROP 0.776 Protein bar (new candidate)
+KEEP 0.576 Airline meal
+DROP 0.690 Soft drink (new candidate)
+candidates 171, resolved with a real story 44, added 16, bank size 60

@@ -24,16 +24,8 @@
     "title": "Orange juice"
   },
   {
-    "q": "Why do people believe milk is needed for strong bones?",
-    "title": "Got Milk?"
-  },
-  {
     "q": "Why do people believe sweating is something that must be stopped?",
     "title": "Antiperspirant"
-  },
-  {
-    "q": "Why do people believe you must brush your teeth every single day?",
-    "title": "Pepsodent"
   },
   {
     "q": "How did a mouthwash invent a problem so it could sell the cure?",
@@ -52,14 +44,6 @@
     "title": "Pedometer"
   },
   {
-    "q": "Why do men and women think a razor must be bought again and again?",
-    "title": "Gillette"
-  },
-  {
-    "q": "Why do people believe a diamond means forever?",
-    "title": "De Beers"
-  },
-  {
     "q": "Why do people believe changing the clocks saves energy?",
     "title": "Daylight saving time"
   },
@@ -68,24 +52,8 @@
     "title": "Shopping cart"
   },
   {
-    "q": "Why do some light bulbs seem designed to burn out?",
-    "title": "Phoebus cartel"
-  },
-  {
-    "q": "Why did the first self-service grocery store have to teach shoppers how to shop?",
-    "title": "Piggly Wiggly"
-  },
-  {
-    "q": "Why do people believe a restaurant star means better food?",
-    "title": "Michelin Guide"
-  },
-  {
     "q": "Why do people believe Black Friday has the lowest prices of the year?",
     "title": "Black Friday (shopping)"
-  },
-  {
-    "q": "How did a single sentence sell deodorant to a whole country?",
-    "title": "Odorono"
   },
   {
     "q": "Why is a work break called a coffee break?",
@@ -94,10 +62,6 @@
   {
     "q": "Who taught you to count your own carbon footprint?",
     "title": "Carbon footprint"
-  },
-  {
-    "q": "Why do people believe a greeting card is how you show love?",
-    "title": "Hallmark Cards"
   },
   {
     "q": "Why do people believe a holiday exists for mothers and not for shops?",
@@ -120,184 +84,12 @@
     "title": "Pop-Tarts"
   },
   {
-    "q": "Why did consumers believe Coca‑Cola needed a new formula in 1985?",
-    "title": "New Coke"
-  },
-  {
-    "q": "Why do people associate Marlboro with rugged masculinity?",
-    "title": "Marlboro Man"
-  },
-  {
-    "q": "Why do people believe the green card means credit?",
-    "title": "American Express"
-  },
-  {
-    "q": "Why do advertisers trust TV audience numbers?",
-    "title": "Nielsen Media Research"
-  },
-  {
-    "q": "How did Henry Ford influence the standard workday?",
-    "title": "Henry Ford"
-  },
-  {
-    "q": "Why do people think Mickey Mouse was created for a cartoon series?",
-    "title": "Mickey Mouse"
-  },
-  {
-    "q": "Where did the idea of canned soup as comfort food originate?",
-    "title": "Campbell's Soup Cans"
-  },
-  {
     "q": "Why do people trust acetaminophen as a safe pain reliever?",
     "title": "Tylenol"
   },
   {
-    "q": "Why do shoppers trust an online service that started as a money‑transfer platform?",
-    "title": "PayPal"
-  },
-  {
-    "q": "How did Capital One’s “What's in Your Wallet?” campaign shape credit card perception?",
-    "title": "Capital One"
-  },
-  {
-    "q": "Why is shopping at Macy’s seen as a holiday rite?",
-    "title": "Macy's"
-  },
-  {
-    "q": "Why do people think this logo guarantees outdoor performance?",
-    "title": "The North Face"
-  },
-  {
-    "q": "Why do people believe this brand defines upscale athleisure?",
-    "title": "Lululemon"
-  },
-  {
-    "q": "Why do people think McDonald's fries are the gold standard of fast food?",
-    "title": "McDonald's"
-  },
-  {
-    "q": "Why do people think Chobani Greek yogurt is the healthiest yogurt?",
-    "title": "Chobani"
-  },
-  {
-    "q": "Where did the idea of menthol rub for colds originate?",
-    "title": "Vicks VapoRub"
-  },
-  {
-    "q": "How did aspirin become the default pain reliever?",
-    "title": "Bayer"
-  },
-  {
-    "q": "Why is Durex synonymous with safe sex protection?",
-    "title": "Durex"
-  },
-  {
-    "q": "Why do people associate Tiffany blue with luxury gifting?",
-    "title": "Tiffany & Co."
-  },
-  {
-    "q": "Why do people trust baby powder for dryness?",
-    "title": "Johnson & Johnson"
-  },
-  {
     "q": "Why do people believe adhesive bandages speed wound healing?",
     "title": "Band-Aid"
-  },
-  {
-    "q": "Why is the concept of just‑in‑time manufacturing so revered?",
-    "title": "Toyota Production System"
-  },
-  {
-    "q": "Where did the idea of task‑tracking software for teams begin?",
-    "title": "Asana"
-  },
-  {
-    "q": "Why is a board‑style app seen as the best way to organize work?",
-    "title": "Trello"
-  },
-  {
-    "q": "How did the concept of 15 GB free email shape expectations?",
-    "title": "Gmail"
-  },
-  {
-    "q": "Why did video‑call platforms become essential for remote work?",
-    "title": "Zoom (software)"
-  },
-  {
-    "q": "Why do professionals trust a social network for career advancement?",
-    "title": "LinkedIn"
-  },
-  {
-    "q": "What sparked the belief that gamified apps can teach languages?",
-    "title": "Duolingo"
-  },
-  {
-    "q": "Why do writers rely on AI for instant grammar correction?",
-    "title": "Grammarly"
-  },
-  {
-    "q": "How did PDF become the trusted format for digital documents?",
-    "title": "Adobe Acrobat"
-  },
-  {
-    "q": "What led to the acceptance of gig‑based ride‑sharing as a work model?",
-    "title": "Uber"
-  },
-  {
-    "q": "Why is short‑term home‑sharing seen as a viable income source?",
-    "title": "Airbnb"
-  },
-  {
-    "q": "How did version control platforms become essential for collaboration?",
-    "title": "GitHub"
-  },
-  {
-    "q": "Why do people believe electric cars are premium?",
-    "title": "Tesla Cybertruck"
-  },
-  {
-    "q": "Why are cork sandals seen as health footwear?",
-    "title": "Birkenstock"
-  },
-  {
-    "q": "Why do people think capsule coffee is the best?",
-    "title": "Nespresso"
-  },
-  {
-    "q": "Where did the flat‑pack furniture myth begin?",
-    "title": "IKEA"
-  },
-  {
-    "q": "Why is Patagonia linked to ethical outdoor wear?",
-    "title": "Patagonia"
-  },
-  {
-    "q": "Why do people view Chanel No.5 as the ultimate perfume?",
-    "title": "Chanel No. 5"
-  },
-  {
-    "q": "Why do people trust Glossier for minimalist beauty?",
-    "title": "Glossier"
-  },
-  {
-    "q": "Why are Airstream trailers seen as luxury road homes?",
-    "title": "Airstream"
-  },
-  {
-    "q": "Why do people believe Moleskine notebooks boost creativity?",
-    "title": "Moleskine"
-  },
-  {
-    "q": "Why is subscription sampling seen as essential beauty discovery?",
-    "title": "Birchbox"
-  },
-  {
-    "q": "Why are Swarovski crystals marketed as affordable glamour?",
-    "title": "Swarovski"
-  },
-  {
-    "q": "Why do people believe Lysol kills all germs?",
-    "title": "Lysol"
   },
   {
     "q": "Where did the idea of Thermos keeping food safe arise?",
@@ -308,20 +100,8 @@
     "title": "Glucosamine"
   },
   {
-    "q": "Where did the myth of the friendly neighborhood bank originate?",
-    "title": "Wells Fargo"
-  },
-  {
-    "q": "Where did the concept of consumer credit rights start?",
-    "title": "Fair Credit Reporting Act"
-  },
-  {
     "q": "Where did the belief that delayed payment is risk‑free arise?",
     "title": "Buy now, pay later"
-  },
-  {
-    "q": "Why do people believe storing food in Tupperware keeps it fresh longer?",
-    "title": "Tupperware"
   },
   {
     "q": "Where did the idea of Kwanzaa as a family holiday originate?",
@@ -338,38 +118,6 @@
   {
     "q": "Why do couples create a wedding registry for gifts?",
     "title": "Wedding registry"
-  },
-  {
-    "q": "Why is the blue ribbon seen as a mark of quality in contests?",
-    "title": "Blue ribbon"
-  },
-  {
-    "q": "Why do consumers trust cyclonic vacuum technology over traditional ones?",
-    "title": "Dyson (company)"
-  },
-  {
-    "q": "Where did the concept of adjustable firmness mattresses originate?",
-    "title": "Sleep Number"
-  },
-  {
-    "q": "How did skate shoes become mainstream casual wear?",
-    "title": "Vans"
-  },
-  {
-    "q": "Why does the brand evoke ideas of minimalist sensuality?",
-    "title": "Calvin Klein"
-  },
-  {
-    "q": "Where did the honey-infused skin care trend begin?",
-    "title": "Burt's Bees"
-  },
-  {
-    "q": "How did a German appliance brand become a symbol of durability?",
-    "title": "Miele"
-  },
-  {
-    "q": "Why do sheepskin boots symbolize cozy luxury?",
-    "title": "UGG (brand)"
   },
   {
     "q": "Why do people believe salt makes food taste better?",
@@ -404,28 +152,8 @@
     "title": "Cold Pizza"
   },
   {
-    "q": "Why do people believe limited‑edition items are more valuable?",
-    "title": "Special edition"
-  },
-  {
-    "q": "Why do people believe loyalty programs keep them saving money?",
-    "title": "Loyalty program"
-  },
-  {
     "q": "Where did the idea of happy hour promotions originate?",
     "title": "Happy hour"
-  },
-  {
-    "q": "Why do people believe store brands are lower quality than name brands?",
-    "title": "Private label"
-  },
-  {
-    "q": "Why do people believe performance reviews motivate employees?",
-    "title": "Performance appraisal"
-  },
-  {
-    "q": "Why do people believe using a whiteboard clarifies ideas?",
-    "title": "Whiteboard"
   },
   {
     "q": "Why do people believe a handshake shows trust?",
@@ -446,5 +174,69 @@
   {
     "q": "Why do people believe eating ice cream in a cone is more enjoyable?",
     "title": "Ice cream cone"
+  },
+  {
+    "q": "Where did the belief that protein shakes build muscle fast arise?",
+    "title": "Protein supplement"
+  },
+  {
+    "q": "Where did the idea that low‑carb eating leads to quick weight loss start?",
+    "title": "Low-carbohydrate diet"
+  },
+  {
+    "q": "Where did the idea that processed food equals junk originate?",
+    "title": "Food processing"
+  },
+  {
+    "q": "Why do people think kombucha improves gut health?",
+    "title": "Kombucha"
+  },
+  {
+    "q": "Where did the belief that detox diets cleanse the body start?",
+    "title": "Detoxification (alternative medicine)"
+  },
+  {
+    "q": "Why do people believe chewing gum aids concentration?",
+    "title": "Chewing gum"
+  },
+  {
+    "q": "Why do people believe electric toothbrushes clean teeth better?",
+    "title": "Electric toothbrush"
+  },
+  {
+    "q": "Why do people believe tea bags are more convenient than loose leaf?",
+    "title": "Tea bag"
+  },
+  {
+    "q": "Why do people believe over‑the‑counter eye drops relieve dryness?",
+    "title": "TechTV"
+  },
+  {
+    "q": "Why do people believe free shipping increases sales?",
+    "title": "Free shipping"
+  },
+  {
+    "q": "Why do people believe credit scores determine their worth?",
+    "title": "Credit score"
+  },
+  {
+    "q": "Where did the idea of work from home originate?",
+    "title": "Remote work"
+  },
+  {
+    "q": "Why do people believe catching the wedding bouquet predicts marriage?",
+    "title": "Flower bouquet"
+  },
+  {
+    "q": "Why do people believe family reunions strengthen bonds?",
+    "title": "Family reunion"
+  },
+  {
+    "q": "Why do people believe seat belts are always the safest option?",
+    "title": "Seat belt"
+  },
+  {
+    "q": "Why do people believe airline meals are low quality by design?",
+    "title": "Airline meal"
   }
 ]
