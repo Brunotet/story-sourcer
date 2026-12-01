@@ -1,16 +1,16 @@
-KEEP 0.519 Toyota Production System ~ Universal Product Code
-KEEP 0.535 Deodorant ~ Plastic wrap
-KEEP 0.541 Shampoo ~ Breakfast importance
-KEEP 0.575 Glucosamine ~ Listerine
-KEEP 0.562 The North Face ~ Carbon footprint
-KEEP 0.540 Vans ~ Lululemon
-KEEP 0.586 Easter Bunny ~ Piggly Wiggly
+KEEP 0.574 Tiffany & Co. ~ Gillette
+KEEP 0.510 Calvin Klein ~ Gillette
+KEEP 0.567 Special edition ~ Monopoly (game)
 KEEP 0.599 Glossier ~ Gillette
-KEEP 0.600 New Coke ~ Diet soda
+KEEP 0.515 Wells Fargo ~ credit cards
 KEEP 0.579 Campbell's Soup Cans ~ Nespresso
+KEEP 0.528 Phoebus cartel ~ Monopoly (game)
+KEEP 0.541 Wedding registry ~ Valentine's Day
+KEEP 0.567 GitHub ~ Break (work)
+KEEP 0.600 New Coke ~ Diet soda
+KEEP 0.559 Bayer ~ Listerine
+KEEP 0.571 Vacuum flask ~ Bottled water
 KEEP 0.508 Henry Ford ~ Consumerism
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.530 Nielsen Media Research ~ Carbon footprint
-KEEP 0.547 Tupperware ~ supermarket layout
-DROP 0.621 Capital One ~ credit cards
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.524 Mickey Mouse ~ Santa Claus
+KEEP 0.542 Sleep Number ~ Universal Product Code
+kept 15 of 15 (limit 3, threshold 0.62)
