@@ -1,16 +1,16 @@
-DROP 0.810 Breakfast ~ Breakfast importance
-KEEP 0.571 Vacuum flask ~ Bottled water
-KEEP 0.574 Grandparents' Day ~ Mother's Day
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.569 Christmas lights ~ Santa Claus
-KEEP 0.617 Credit score ~ credit cards
 KEEP 0.560 Chewing gum ~ Plastic wrap
-KEEP 0.575 Airline meal ~ Breakfast importance
-KEEP 0.507 Cold Pizza ~ Nespresso
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-KEEP 0.541 Wedding registry ~ Valentine's Day
-KEEP 0.525 Handshake ~ Breakfast importance
-KEEP 0.541 Shampoo ~ Breakfast importance
+KEEP 0.484 Meditation ~ Pepsodent
+KEEP 0.617 Credit score ~ credit cards
 KEEP 0.507 Seat belt ~ Plastic wrap
-KEEP 0.563 Band-Aid ~ Plastic wrap
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.516 Herbal tea ~ Bottled water
+KEEP 0.588 Buy now, pay later ~ impulse buying
+KEEP 0.571 Vacuum flask ~ Bottled water
+KEEP 0.570 Food processing ~ Spinach
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.525 Handshake ~ Breakfast importance
+KEEP 0.522 Tea bag ~ Lululemon
+KEEP 0.540 Electric toothbrush ~ Gillette
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+KEEP 0.580 Protein supplement ~ Calorie
+KEEP 0.586 Easter Bunny ~ Piggly Wiggly
+kept 13 of 15 (limit 3, threshold 0.62)
