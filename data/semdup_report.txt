@@ -1,16 +1,16 @@
-KEEP 0.570 Food processing ~ Spinach
-KEEP 0.588 Buy now, pay later ~ impulse buying
-KEEP 0.516 Herbal tea ~ Bottled water
-KEEP 0.560 Happy hour ~ Cocktail party effect
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.586 Easter Bunny ~ Piggly Wiggly
-KEEP 0.575 Glucosamine ~ Listerine
-DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.541 Shampoo ~ Breakfast importance
-KEEP 0.584 Orange juice ~ Breakfast importance
-KEEP 0.617 Credit score ~ credit cards
-KEEP 0.595 Ice cream cone ~ Corn flakes
-KEEP 0.560 Chewing gum ~ Plastic wrap
+KEEP 0.538 Remote work ~ Break (work)
+KEEP 0.541 Wedding registry ~ Valentine's Day
 DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.500 Halloween costume ~ Black Friday (shopping)
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.510 TechTV ~ Universal Product Code
+KEEP 0.570 Food processing ~ Spinach
+KEEP 0.575 Airline meal ~ Breakfast importance
+KEEP 0.584 Organic food ~ Carbon footprint
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+KEEP 0.507 Seat belt ~ Plastic wrap
+KEEP 0.579 Flower bouquet ~ Valentine's Day
+KEEP 0.569 Christmas lights ~ Santa Claus
+KEEP 0.522 Tea bag ~ Lululemon
+KEEP 0.574 Grandparents' Day ~ Mother's Day
+KEEP 0.595 Ice cream cone ~ Corn flakes
+KEEP 0.484 Meditation ~ Pepsodent
+kept 13 of 15 (limit 3, threshold 0.62)
