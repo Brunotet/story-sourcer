@@ -8,7 +8,11 @@ cands = json.loads(base64.b64decode(os.environ["CANDS_B64"]).decode())
 history = [h.strip() for h in os.environ.get("HISTORY", "").split(",") if h.strip()]
 # bank titles that were added by mistake (wrong Wikipedia match) are removed on every run
 BAD_TITLES = {"colgate university", "mountaineering", "casper (film)", "neomycin/polymyxin b/bacitracin"}
-remove = set(r.strip().lower() for r in os.environ.get("REMOVE", "").split("|") if r.strip()) | BAD_TITLES
+try:
+    BLOCKED = {x.lower() for x in json.load(open("data/blocked.json"))}   # topics the Brain rejected: never added back
+except Exception:
+    BLOCKED = set()
+remove = set(r.strip().lower() for r in os.environ.get("REMOVE", "").split("|") if r.strip()) | BAD_TITLES | BLOCKED
 bank = [b for b in json.load(open("data/topics.json")) if b["title"].lower() not in remove]
 THR = float(os.environ.get("THRESHOLD", "0.62"))
 MAXADD = int(os.environ.get("MAXADD", "120"))
