@@ -1,16 +1,16 @@
-KEEP 0.566 Detoxification (alternative medicine) ~ Diet soda
-KEEP 0.538 Remote work ~ Break (work)
-DROP 0.627 Gatorade ~ Diet soda
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.505 Family reunion ~ Breakfast importance
-KEEP 0.571 Vacuum flask ~ Bottled water
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-KEEP 0.516 Herbal tea ~ Bottled water
-KEEP 0.541 Shampoo ~ Breakfast importance
 KEEP 0.522 Tea bag ~ Lululemon
-KEEP 0.540 Electric toothbrush ~ Gillette
-KEEP 0.563 Band-Aid ~ Plastic wrap
-KEEP 0.588 Buy now, pay later ~ impulse buying
-KEEP 0.575 Kwanzaa ~ Mother's Day
+KEEP 0.538 Remote work ~ Break (work)
 KEEP 0.507 Cold Pizza ~ Nespresso
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.541 Shampoo ~ Breakfast importance
+KEEP 0.586 Easter Bunny ~ Piggly Wiggly
+KEEP 0.507 Seat belt ~ Plastic wrap
+KEEP 0.602 Salt ~ Carrot
+KEEP 0.584 Orange juice ~ Breakfast importance
+KEEP 0.525 Handshake ~ Breakfast importance
+KEEP 0.575 Glucosamine ~ Listerine
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.516 Herbal tea ~ Bottled water
+KEEP 0.505 Family reunion ~ Breakfast importance
+KEEP 0.541 Wedding registry ~ Valentine's Day
+KEEP 0.588 Buy now, pay later ~ impulse buying
+kept 14 of 15 (limit 3, threshold 0.62)
