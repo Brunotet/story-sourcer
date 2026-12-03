@@ -1,16 +1,16 @@
-KEEP 0.595 Ice cream cone ~ Corn flakes
-KEEP 0.540 Electric toothbrush ~ Gillette
-KEEP 0.516 Herbal tea ~ Bottled water
-KEEP 0.602 Salt ~ Carrot
-KEEP 0.541 Shampoo ~ Breakfast importance
-KEEP 0.484 Meditation ~ Pepsodent
-KEEP 0.580 Trans fat ~ Calorie
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.586 Easter Bunny ~ Piggly Wiggly
-KEEP 0.575 Glucosamine ~ Listerine
-KEEP 0.580 Protein supplement ~ Calorie
-KEEP 0.571 Vacuum flask ~ Bottled water
-KEEP 0.575 Airline meal ~ Breakfast importance
-DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.522 Tea bag ~ Lululemon
+KEEP 0.560 Happy hour ~ Cocktail party effect
+KEEP 0.519 Cold Pizza ~ Ice cream cone
 KEEP 0.570 Food processing ~ Spinach
-kept 13 of 15 (limit 3, threshold 0.62)
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.541 Wedding registry ~ Valentine's Day
+DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.535 Deodorant ~ Plastic wrap
+KEEP 0.584 Organic food ~ Carbon footprint
+KEEP 0.538 Remote work ~ Break (work)
+KEEP 0.505 Family reunion ~ Breakfast importance
+KEEP 0.571 Vacuum flask ~ Bottled water
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+KEEP 0.541 Shampoo ~ Breakfast importance
+KEEP 0.575 Airline meal ~ Breakfast importance
+kept 12 of 15 (limit 3, threshold 0.62)
