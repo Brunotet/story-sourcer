@@ -1,16 +1,16 @@
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.575 Airline meal ~ Breakfast importance
-KEEP 0.575 Kwanzaa ~ Mother's Day
-KEEP 0.617 Credit score ~ credit cards
+KEEP 0.507 Cold Pizza ~ Nespresso
 KEEP 0.584 Food processing ~ Organic food
-KEEP 0.582 Deodorant ~ Shampoo
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.579 Flower bouquet ~ Valentine's Day
-KEEP 0.586 Easter Bunny ~ Piggly Wiggly
+DROP 0.627 Infant formula ~ Got Milk?
 DROP 0.810 Breakfast ~ Breakfast importance
-KEEP 0.571 Vacuum flask ~ Bottled water
-KEEP 0.574 Grandparents' Day ~ Mother's Day
+KEEP 0.586 Easter Bunny ~ Piggly Wiggly
+KEEP 0.535 Deodorant ~ Plastic wrap
+KEEP 0.538 Remote work ~ Break (work)
 KEEP 0.484 Meditation ~ Pepsodent
-KEEP 0.535 Herbal tea ~ Glucosamine
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-kept 11 of 15 (limit 3, threshold 0.62)
+KEEP 0.579 Flower bouquet ~ Valentine's Day
+KEEP 0.507 Seat belt ~ Plastic wrap
+KEEP 0.580 Protein supplement ~ Calorie
+KEEP 0.500 Halloween costume ~ Black Friday (shopping)
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.617 Credit score ~ credit cards
+KEEP 0.571 Vacuum flask ~ Bottled water
+kept 12 of 15 (limit 3, threshold 0.62)
