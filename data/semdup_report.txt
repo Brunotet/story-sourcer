@@ -1,16 +1,16 @@
-KEEP 0.613 Herbal tea ~ Tea bag
-KEEP 0.560 Happy hour ~ Cocktail party effect
-KEEP 0.538 Remote work ~ Break (work)
-KEEP 0.580 Protein supplement ~ Calorie
-KEEP 0.584 Food processing ~ Organic food
-DROP 0.810 Breakfast ~ Breakfast importance
-KEEP 0.603 Salt ~ Carrot
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.588 Buy now, pay later ~ impulse buying
-KEEP 0.507 Cold Pizza ~ Nespresso
-KEEP 0.535 Deodorant ~ Plastic wrap
-KEEP 0.592 Free shipping ~ impulse buying
-DROP 0.627 Gatorade ~ Diet soda
 KEEP 0.579 Flower bouquet ~ Valentine's Day
+KEEP 0.584 Orange juice ~ Breakfast importance
+KEEP 0.507 Cold Pizza ~ Nespresso
+KEEP 0.584 Food processing ~ Organic food
+KEEP 0.592 Free shipping ~ impulse buying
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+KEEP 0.484 Meditation ~ Pepsodent
+KEEP 0.538 Remote work ~ Break (work)
+KEEP 0.571 Vacuum flask ~ Bottled water
+KEEP 0.541 Wedding registry ~ Valentine's Day
+KEEP 0.575 Kwanzaa ~ Mother's Day
 KEEP 0.574 Grandparents' Day ~ Mother's Day
+KEEP 0.602 Salt ~ Carrot
+DROP 0.810 Breakfast ~ Breakfast importance
+DROP 0.711 Breakfast cereal ~ Breakfast importance
 kept 12 of 15 (limit 3, threshold 0.62)
