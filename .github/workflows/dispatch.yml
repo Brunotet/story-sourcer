@@ -61,7 +61,7 @@ jobs:
           git config user.email "actions@github.com"
           git add data/latest.json data/semdup_report.txt data/topics.json data/blocked.json
           git diff --quiet --cached || git commit -m "New sourced batch"
-          git push
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break || sleep 5; done
 
       - name: Notify n8n (resume Wait node)
         if: env.CALLBACK_URL != ''
