@@ -1,16 +1,16 @@
-KEEP 0.592 Free shipping ~ impulse buying
-KEEP 0.484 Meditation ~ Pepsodent
-KEEP 0.563 Band-Aid ~ Plastic wrap
-KEEP 0.541 Wedding registry ~ Valentine's Day
-KEEP 0.507 Cold Pizza ~ Nespresso
-KEEP 0.617 Credit score ~ credit cards
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.580 Protein supplement ~ Calorie
-DROP 0.654 Low-carbohydrate diet ~ Spinach
 KEEP 0.574 Grandparents' Day ~ Mother's Day
-KEEP 0.535 Deodorant ~ Plastic wrap
-KEEP 0.579 Flower bouquet ~ Valentine's Day
+KEEP 0.580 Protein supplement ~ Calorie
 DROP 0.627 Gatorade ~ Diet soda
-DROP 0.711 Breakfast cereal ~ Breakfast importance
 DROP 0.810 Breakfast ~ Breakfast importance
-kept 10 of 15 (limit 3, threshold 0.62)
+KEEP 0.592 Free shipping ~ impulse buying
+KEEP 0.617 Credit score ~ credit cards
+KEEP 0.507 Cold Pizza ~ Nespresso
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.563 Band-Aid ~ Plastic wrap
+KEEP 0.584 Orange juice ~ Breakfast importance
+KEEP 0.535 Deodorant ~ Plastic wrap
+KEEP 0.541 Wedding registry ~ Valentine's Day
+KEEP 0.575 Kwanzaa ~ Mother's Day
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+KEEP 0.579 Flower bouquet ~ Valentine's Day
+kept 11 of 15 (limit 3, threshold 0.62)
