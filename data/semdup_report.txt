@@ -1,16 +1,16 @@
-KEEP 0.601 Water ionizer ~ Bottled water
-DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.521 Dress code ~ Universal Product Code
-KEEP 0.598 Smartwatch ~ Pedometer
-KEEP 0.563 Band-Aid ~ Plastic wrap
-KEEP 0.507 Cold Pizza ~ Nespresso
-KEEP 0.579 Flower bouquet ~ Valentine's Day
-KEEP 0.541 Wedding registry ~ Valentine's Day
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-KEEP 0.526 Air freshener ~ Breakfast importance
+KEEP 0.528 Brainstorming ~ Cocktail party effect
+KEEP 0.569 Shaving ~ Gillette
+KEEP 0.588 Buy now, pay later ~ impulse buying
 DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.535 Deodorant ~ Plastic wrap
+KEEP 0.563 Band-Aid ~ Plastic wrap
+KEEP 0.575 Kwanzaa ~ Mother's Day
+KEEP 0.521 Dress code ~ Universal Product Code
+KEEP 0.507 Cold Pizza ~ Nespresso
+KEEP 0.585 Meal kit ~ Breakfast importance
+KEEP 0.601 Water ionizer ~ Bottled water
+KEEP 0.545 Freeware ~ Universal Product Code
+KEEP 0.592 Free shipping ~ impulse buying
 KEEP 0.588 Self-checkout ~ Shopping cart
-KEEP 0.584 Cubicle ~ Break (work)
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.603 Timesheet ~ Pedometer
-kept 11 of 15 (limit 3, threshold 0.62)
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+kept 13 of 15 (limit 3, threshold 0.62)
