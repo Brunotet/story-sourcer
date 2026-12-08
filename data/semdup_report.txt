@@ -1,15 +1,16 @@
-KEEP 0.575 Kwanzaa ~ Mother's Day
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.579 Flower bouquet ~ Valentine's Day
-KEEP 0.584 Orange juice ~ Breakfast importance
 KEEP 0.588 Buy now, pay later ~ impulse buying
-KEEP 0.535 Deodorant ~ Plastic wrap
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.563 Band-Aid ~ Plastic wrap
-KEEP 0.592 Free shipping ~ impulse buying
-KEEP 0.507 Cold Pizza ~ Nespresso
+KEEP 0.510 Cold medicine ~ Bottled water
+KEEP 0.584 Cubicle ~ Break (work)
+KEEP 0.598 Smartwatch ~ Pedometer
+KEEP 0.588 Self-checkout ~ Shopping cart
+KEEP 0.603 Timesheet ~ Pedometer
+DROP 0.810 Breakfast ~ Breakfast importance
 KEEP 0.541 Wedding registry ~ Valentine's Day
 DROP 0.627 Infant formula ~ Got Milk?
-DROP 0.810 Breakfast ~ Breakfast importance
-kept 9 of 14 (limit 3, threshold 0.62)
+KEEP 0.528 Brainstorming ~ Cocktail party effect
+KEEP 0.585 Meal kit ~ Breakfast importance
+KEEP 0.507 Cold Pizza ~ Nespresso
+KEEP 0.569 Shaving ~ Gillette
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+KEEP 0.535 Deodorant ~ Plastic wrap
+kept 12 of 15 (limit 3, threshold 0.62)
