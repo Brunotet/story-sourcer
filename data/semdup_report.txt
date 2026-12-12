@@ -1,16 +1,15 @@
-KEEP 0.584 Cubicle ~ Break (work)
-KEEP 0.563 Band-Aid ~ Plastic wrap
-DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.575 Kwanzaa ~ Mother's Day
 DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.603 Timesheet ~ Pedometer
+KEEP 0.521 Dress code ~ Universal Product Code
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+KEEP 0.563 Band-Aid ~ Plastic wrap
+KEEP 0.592 Free shipping ~ impulse buying
 KEEP 0.601 Water ionizer ~ Bottled water
 DROP 0.627 Infant formula ~ Got Milk?
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-KEEP 0.592 Free shipping ~ impulse buying
-KEEP 0.521 Dress code ~ Universal Product Code
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.603 Timesheet ~ Pedometer
-KEEP 0.575 Kwanzaa ~ Mother's Day
-KEEP 0.588 Buy now, pay later ~ impulse buying
-KEEP 0.541 Wedding registry ~ Valentine's Day
 DROP 0.625 Air freshener ~ Deodorant
-kept 9 of 15 (limit 3, threshold 0.62)
+KEEP 0.541 Wedding registry ~ Valentine's Day
+KEEP 0.588 Buy now, pay later ~ impulse buying
+DROP 0.627 Gatorade ~ Diet soda
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+kept 8 of 14 (limit 3, threshold 0.62)
