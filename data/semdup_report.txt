@@ -1,9 +1,8 @@
-KEEP 0.541 Wedding registry ~ Valentine's Day
-DROP 0.810 Breakfast ~ Breakfast importance
-DROP 0.627 Gatorade ~ Diet soda
 DROP 0.711 Breakfast cereal ~ Breakfast importance
-DROP 0.625 Air freshener ~ Deodorant
-KEEP 0.592 Free shipping ~ impulse buying
 DROP 0.627 Infant formula ~ Got Milk?
+DROP 0.627 Gatorade ~ Diet soda
+DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.541 Wedding registry ~ Valentine's Day
 DROP 0.654 Low-carbohydrate diet ~ Spinach
-kept 2 of 8 (limit 3, threshold 0.62)
+DROP 0.625 Air freshener ~ Deodorant
+kept 1 of 7 (limit 3, threshold 0.62)
