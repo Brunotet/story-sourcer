@@ -1,7 +1,16 @@
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-DROP 0.627 Infant formula ~ Got Milk?
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.579 Peanut butter ~ Breakfast importance
 DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.561 Frozen pizza ~ Microwave oven
+KEEP 0.604 Timeblocking ~ Daylight saving time
+KEEP 0.556 Bullet journal ~ Brainstorming
+DROP 0.627 Infant formula ~ Got Milk?
+DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.496 Vaccines and autism ~ Listerine
+KEEP 0.505 Mentorship ~ Brainstorming
+KEEP 0.584 Whole wheat bread ~ Breakfast importance
+KEEP 0.551 Customer review ~ Shopping cart
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+KEEP 0.524 Blue Light (unit) ~ Christmas lights
 DROP 0.625 Air freshener ~ Deodorant
-kept 0 of 6 (limit 3, threshold 0.62)
+KEEP 0.526 Massage ~ Breakfast importance
+kept 10 of 15 (limit 3, threshold 0.62)
