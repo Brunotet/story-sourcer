@@ -1,147 +1,137 @@
 removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue ribbon, boeing 707, burt's bees, buy now pay later, calvin klein, campbell's soup cans, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, credit score, cubicle, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, flower bouquet, food processing, free shipping, freeware, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, salt, shampoo, shaving, sleep number, smartwatch, special edition, swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, water ionizer, wedding registry, wells fargo, whiteboard, youtube, zoom (software)
-NO-STORY Reactive hypoglycemia (0 markers)
-NO-WIKI Egg whites protein
-NO-WIKI Detox water
-NO-WIKI Fruit juice vitamins
-NO-WIKI Artificial sweetener safety
-NO-WIKI Breakfast cereal sugar
-NO-WIKI Energy drinks boost
-NO-WIKI Cold water weight loss
-NO-WIKI Midnight snack weight gain
-NO-WIKI Gluten free health
-NO-WIKI Protein shake muscle
-NO-WIKI Sodium and blood pressure
-NO-WIKI Coffee dehydrates
-NO-WIKI Spicy food metabolism
-NO-WIKI Vegan protein deficiency
-NO-WIKI Meal timing weight loss
-NO-WIKI Fruit as dessert
-NO-WIKI Salt substitutes safety
-NO-WIKI Breakfast skips metabolism
-NO-WIKI Low‑carb diet fat loss
-NO-WIKI Hydration prevents colds
-NO-WIKI Alkaline water health
-NO-WIKI Breakfast coffee productivity
-NO-WIKI Sugar free means calorie free
-NO-WIKI Egg cholesterol danger
-NO-WIKI Fast food causes obesity
-NO-WIKI Vitamin C prevents flu
-NO-WIKI Low‑sugar yogurt health
-NO-WIKI Meal replacement pills
-NO-STORY Multivitamin (2 markers)
-SKIP-DUP-TITLE Breakfast
 NO-STORY Sugar (0 markers)
-NO-STORY Joint cracking (0 markers)
-NO-STORY Hand washing (1 markers)
-NO-STORY Tooth brushing (2 markers)
-NO-WIKI Cold shower
-SKIP-DUP-CANON Detoxification (alternative medicine)
-SKIP-DUP-CANON Protein supplement
-NO-STORY Vitamin C (2 markers)
-NO-WIKI Probiotic yogurt
+NO-STORY Multivitamin (2 markers)
 NO-STORY Milk (1 markers)
-NO-STORY Dental floss (2 markers)
-NO-WIKI Skinny latte
-SKIP-DUP-CANON Chewing gum
-NO-STORY Standing desk (0 markers)
-NO-STORY Cold compression therapy (0 markers)
-SKIP-DUP-TITLE Organic food
+NO-WIKI Eggs
+NO-TOPIC Honey (page is not a brand, product or belief)
+NO-STORY Cereal (2 markers)
+NO-STORY Water (0 markers)
+NO-WIKI Protein Shake
 NO-STORY Low-fat diet (1 markers)
-NO-STORY Vitamin D (1 markers)
-NO-WIKI Probiotic supplement
-NO-STORY Cold turkey (0 markers)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-STORY Air purifier (1 markers)
-NO-STORY Glasses (2 markers)
-NO-WIKI Cold water rinse
-NO-STORY Stretching (1 markers)
-SKIP-DUP-CANON Shaving
-NO-WIKI Eight glasses water
-SKIP-DUP-CANON Carrot
-NO-WIKI Ten percent brain
+NO-WIKI Detox Juice
+SKIP-DUP-TITLE Organic Food
+SKIP-DUP-TITLE Kombucha
+NO-STORY Cold brew (1 markers)
+NO-STORY Banana (1 markers)
+NO-WIKI Spicy Food
+SKIP-DUP-TITLE Breakfast
+NO-WIKI Snacking
+NO-WIKI Meal Prep
+SKIP-DUP-CANON Chewing gum
+NO-WIKI Milk Before Bed
+NO-WIKI Fruit Juice
+NO-STORY Reactive hypoglycemia (0 markers)
+NO-WIKI Cold Shower
+NO-STORY Dental floss (2 markers)
+NO-STORY Hand washing (1 markers)
+NO-STORY Vitamin C (2 markers)
+NO-WIKI Detox Diet
+NO-STORY Morning Coffee (song) (2 markers)
+NO-WIKI Reading in Dim Light
+NO-WIKI Skipping Breakfast
+NO-WIKI Eating Late
+NO-WIKI Cracking Knuckles
+NO-WIKI Tooth Brushing Frequency
+NO-WIKI Stretching Before Exercise
+NO-WIKI Sitting Up After Eating
+NO-WIKI Drinking Warm Water
+NO-WIKI Wearing Hats Indoors
+NO-WIKI Using Mouthwash
+NO-WIKI Eggs Lower Cholesterol
+NO-WIKI Carbs Make You Fat
+NO-WIKI Salt Causes High Blood Pressure
+NO-WIKI Peanut Butter Weight Gain
+NO-WIKI Fast Food Unhealthy
+NO-WIKI Sunscreen Prevents All Skin Cancer
+NO-WIKI Yoga Improves Flexibility Instantly
+NO-WIKI Caffeine Dehydrates You
+NO-WIKI White Bread Causes Diabetes
+NO-WIKI Apple Cider Vinegar Detox
+NO-WIKI Lip Balm Prevents Chapped Lips
 NO-STORY Red wine (1 markers)
 NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-WIKI Eggs cholesterol
-NO-WIKI Late night snacking
+NO-WIKI Low‑fat dairy
+NO-WIKI Detox cleanse
 NO-STORY Hand sanitizer (1 markers)
-NO-STORY Influenza vaccine (1 markers)
-NO-STORY Microwave popcorn (2 markers)
-SKIP-DUP-CANON Credit score
-NO-WIKI Cashback credit cards
-SKIP-DUP-CANON Buy now, pay later
+NO-STORY Sleep tracking (1 markers)
+NO-WIKI Plant‑based meat
+NO-WIKI Coupon clipping
 SKIP-DUP-CANON Loyalty program
-NO-WIKI Sale tags
+NO-WIKI Cashback credit card
+SKIP-DUP-CANON Free shipping
 SKIP-DUP-CANON Special edition
-NO-STORY Morning Coffee (song) (2 markers)
-NO-STORY Power nap (2 markers)
 NO-WIKI Multitasking
-NO-WIKI Open office
-NO-WIKI Email etiquette
-SKIP-DUP-TITLE Coffee break
+NO-STORY Standing desk (0 markers)
+NO-STORY Power nap (2 markers)
 NO-STORY Water extraction (1 markers)
-NO-STORY Break (work) (0 markers)
-NO-WIKI Office birthday cake
+NO-WIKI Email etiquette
+NO-WIKI Open office
+SKIP-DUP-CANON Whiteboard
+NO-STORY Casual Friday (The Office) (2 markers)
 NO-STORY Team building (0 markers)
-NO-WIKI Friday casual
-NO-WIKI Desk plants
-NO-WIKI Whiteboard brainstorming
+NO-WIKI Morning meeting
+NO-STORY Break (work) (0 markers)
 NO-STORY Work from Home (song) (1 markers)
-NO-WIKI Office snacks
-NO-WIKI Standing meetings
-NO-WIKI Email subject lines
-NO-WIKI Weekly report
-NO-WIKI Coffee mug etiquette
-NO-WIKI Office temperature
-NO-STORY Noise regulation (0 markers)
-NO-WIKI Open‑plan office
+SKIP-DUP-TITLE Coffee break
+NO-WIKI Office plants
+NO-STORY Stand-up meeting (2 markers)
+NO-STORY Goal setting (1 markers)
+SKIP-DUP-TITLE Brainstorming
+NO-WIKI Office thermostat
 NO-STORY Work–life balance (1 markers)
-NO-STORY Digital detox (2 markers)
-NO-WIKI Coffee after lunch
-NO-WIKI Office birthday cards
-NO-WIKI Water cooler talk
-NO-WIKI Desk organization
-NO-WIKI Sick leave policy
-NO-WIKI Office karaoke
-NO-STORY Birthday cake (2 markers)
-NO-WIKI White wedding dress
-NO-STORY New Year's resolution (2 markers)
-NO-WIKI Black cat bad luck
-NO-WIKI Opening presents on Christmas Eve
-NO-WIKI Throwing rice at weddings
-NO-WIKI Four-leaf clover luck
-NO-WIKI Breaking a wishbone
-NO-WIKI Eating turkey on Thanksgiving
-NO-WIKI Chocolate Easter eggs
-NO-WIKI Leaving a tip
-NO-WIKI Wearing lucky socks
-NO-WIKI Putting a hat on a bed
-NO-WIKI Saying 'bless you'
-NO-STORY Crossed fingers (0 markers)
-NO-WIKI Opening umbrellas indoors
-NO-WIKI Washing hands after a funeral
-NO-WIKI Carrying a rabbit's foot
-NO-WIKI Putting money under a mat
-NO-WIKI Stirring tea clockwise
-NO-WIKI Leaving bread for the dead
-NO-WIKI Wearing red on New Year
-NO-WIKI Lighting candles for birthdays
-NO-WIKI Eating grapes at midnight
-NO-WIKI Putting shoes on a table
-NO-WIKI Wearing wedding veil
-NO-WIKI Giving clocks as gifts
-NO-WIKI Breaking a mirror
-NO-WIKI Throwing confetti at parties
-NO-WIKI Eating popcorn at movies
-KEEP 0.605 Fat content of milk
-KEEP 0.585 Whole wheat bread
-DROP 0.697 Organic certification (history/bank)
-DROP 0.709 Energy drink (history/bank)
-DROP 0.624 Green tea (history/bank)
+NO-STORY White noise (2 markers)
+NO-WIKI Office snacks
+NO-WIKI Water cooler chat
+NO-WIKI Eggs cholesterol
+NO-WIKI Milk strong bones
+NO-WIKI Chocolate acne
+NO-WIKI Cold causes colds
+NO-WIKI Hair grows faster wet
+NO-WIKI Eggs protein boost
+NO-WIKI Sugar hyper kids
+NO-WIKI Red wine heart
+NO-WIKI Spicy food warms
+NO-WIKI Left brain logic
+NO-WIKI Right brain creative
+NO-WIKI Breakfast metabolism boost
+NO-WIKI Milk lactose intolerance
+NO-WIKI Garlic repels vampires
+NO-WIKI Peanuts allergic
+NO-WIKI Sunscreen prevents skin aging
+NO-WIKI Caffeine dehydrates
+NO-WIKI Carrots improve night vision
+NO-WIKI Mints freshen breath forever
+NO-WIKI Apple a day health
+NO-WIKI Coffee stunts growth
+NO-WIKI Bananas cause insomnia
+NO-WIKI Fast food causes obesity
+NO-WIKI Organic always healthier
+NO-WIKI Hair loss from hats
+NO-WIKI Chewing gum stays in stomach
+NO-WIKI Shaving thickens hair
+NO-WIKI Eating after swimming dangerous
+NO-WIKI Cracking knuckles arthritis
+NO-WIKI Leftover pizza spoils fast
+NO-WIKI Water 8 glasses daily
+DROP 0.675 Coffee (history/bank)
+KEEP 0.609 Peanut butter
+DROP 0.639 Soft drink (history/bank)
+KEEP 0.567 Frozen pizza
+DROP 0.721 Energy drink (history/bank)
+DROP 0.642 Gluten (new candidate)
+DROP 0.627 Sugar substitute (new candidate)
+DROP 0.643 Soy milk (history/bank)
+DROP 0.673 Ice cream (new candidate)
 DROP 0.650 Sunscreen (history/bank)
-KEEP 0.555 Massage
-DROP 0.673 Coffee (history/bank)
-DROP 0.815 Diet soft drink (history/bank)
-DROP 0.665 Air conditioning (history/bank)
-DROP 0.713 Energy drink (history/bank)
-DROP 0.624 Spilling salt (history/bank)
-candidates 145, resolved with a real story 12, added 3, bank size 40
+DROP 0.661 Fast food (new candidate)
+DROP 0.699 Convection oven (history/bank)
+KEEP 0.553 Customer review
+DROP 0.672 Price-based selling (history/bank)
+KEEP 0.532 Blue Light (unit)
+KEEP 0.579 Bullet journal
+KEEP 0.571 Mentorship
+DROP 0.627 Mug (history/bank)
+KEEP 0.619 Timeblocking
+DROP 0.632 Coffee culture (history/bank)
+KEEP 0.584 Vaccines and autism
+candidates 135, resolved with a real story 21, added 8, bank size 48
