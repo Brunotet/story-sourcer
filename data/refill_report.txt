@@ -1,137 +1,152 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue ribbon, boeing 707, burt's bees, buy now pay later, calvin klein, campbell's soup cans, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, credit score, cubicle, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, flower bouquet, food processing, free shipping, freeware, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, salt, shampoo, shaving, sleep number, smartwatch, special edition, swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, water ionizer, wedding registry, wells fargo, whiteboard, youtube, zoom (software)
-NO-STORY Sugar (0 markers)
-NO-STORY Multivitamin (2 markers)
-NO-STORY Milk (1 markers)
-NO-WIKI Eggs
-NO-TOPIC Honey (page is not a brand, product or belief)
-NO-STORY Cereal (2 markers)
-NO-STORY Water (0 markers)
-NO-WIKI Protein Shake
-NO-STORY Low-fat diet (1 markers)
-NO-WIKI Detox Juice
-SKIP-DUP-TITLE Organic Food
-SKIP-DUP-TITLE Kombucha
-NO-STORY Cold brew (1 markers)
-NO-STORY Banana (1 markers)
-NO-WIKI Spicy Food
-SKIP-DUP-TITLE Breakfast
-NO-WIKI Snacking
-NO-WIKI Meal Prep
-SKIP-DUP-CANON Chewing gum
-NO-WIKI Milk Before Bed
-NO-WIKI Fruit Juice
+removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, burt's bees, buy now pay later, calvin klein, campbell's soup cans, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, salt, shampoo, shaving, sleep number, smartwatch, special edition, swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, water ionizer, wedding registry, wells fargo, whiteboard, youtube, zoom (software)
 NO-STORY Reactive hypoglycemia (0 markers)
-NO-WIKI Cold Shower
-NO-STORY Dental floss (2 markers)
-NO-STORY Hand washing (1 markers)
-NO-STORY Vitamin C (2 markers)
-NO-WIKI Detox Diet
-NO-STORY Morning Coffee (song) (2 markers)
-NO-WIKI Reading in Dim Light
-NO-WIKI Skipping Breakfast
-NO-WIKI Eating Late
-NO-WIKI Cracking Knuckles
-NO-WIKI Tooth Brushing Frequency
-NO-WIKI Stretching Before Exercise
-NO-WIKI Sitting Up After Eating
-NO-WIKI Drinking Warm Water
-NO-WIKI Wearing Hats Indoors
-NO-WIKI Using Mouthwash
-NO-WIKI Eggs Lower Cholesterol
-NO-WIKI Carbs Make You Fat
-NO-WIKI Salt Causes High Blood Pressure
-NO-WIKI Peanut Butter Weight Gain
-NO-WIKI Fast Food Unhealthy
-NO-WIKI Sunscreen Prevents All Skin Cancer
-NO-WIKI Yoga Improves Flexibility Instantly
-NO-WIKI Caffeine Dehydrates You
-NO-WIKI White Bread Causes Diabetes
-NO-WIKI Apple Cider Vinegar Detox
-NO-WIKI Lip Balm Prevents Chapped Lips
-NO-STORY Red wine (1 markers)
+SKIP-DUP-CANON Protein supplement
+NO-STORY Multivitamin (2 markers)
+NO-WIKI Cold shower
+SKIP-DUP-CANON Fat content of milk
+SKIP-DUP-CANON Detoxification (alternative medicine)
+SKIP-DUP-CANON Organic food
+SKIP-DUP-TITLE Breakfast cereal
 NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-WIKI Low‑fat dairy
-NO-WIKI Detox cleanse
+NO-STORY Vitamin C (2 markers)
+NO-STORY Egg white (0 markers)
+NO-WIKI Zero‑calorie sweetener
+NO-WIKI Low‑carb diet
+NO-STORY Meal preparation (1 markers)
+SKIP-DUP-TITLE Kombucha
+SKIP-DUP-TITLE Protein bar
+NO-WIKI Meal replacement shake
+NO-STORY Fasting (2 markers)
+NO-WIKI Low‑sodium soy sauce
+NO-WIKI Energy bar
+NO-STORY Pungency (1 markers)
+NO-WIKI Detox water
+NO-WIKI Sugar hyperactivity
+NO-STORY Joint cracking (0 markers)
+NO-WIKI Shaving thicker hair
+NO-WIKI Eight glasses water
+NO-WIKI Cold flu cure
+NO-WIKI Egg cholesterol
+NO-WIKI Detox diets
+NO-WIKI Hair growth vitamins
+NO-WIKI Cold shower immunity
+NO-WIKI Hand sanitizer safety
+NO-WIKI Vitamin C colds
+NO-WIKI Organic pesticide free
+NO-WIKI Spicy sweat
+NO-WIKI Chocolate causes acne
+NO-WIKI Coffee dehydrates
+NO-WIKI Sunscreen vitamin D
+NO-WIKI Milk calcium
+NO-WIKI Carbs cause weight gain
+NO-WIKI Low-fat foods
+NO-WIKI Fast food obesity
+NO-WIKI Tea stains teeth
+NO-WIKI Alcohol hydrates
+NO-WIKI Flu shot causes flu
+NO-WIKI Eating late weight gain
+NO-WIKI Sugar free weight loss
+NO-WIKI Bottled water purity
+NO-WIKI Gluten intolerance myth
+SKIP-DUP-CANON Detoxification (alternative medicine)
+NO-WIKI Artificial sweetener safety
+NO-WIKI Soda empties bones
+NO-WIKI Morning coffee metabolism
+NO-WIKI Hand dryer germs
+NO-WIKI Probiotic health
+NO-STORY Sugar (0 markers)
+SKIP-DUP-TITLE Breakfast
+NO-STORY Red meat (2 markers)
+NO-STORY Milk (1 markers)
+SKIP-DUP-TITLE Organic food
+NO-STORY Low-fat diet (1 markers)
 NO-STORY Hand sanitizer (1 markers)
-NO-STORY Sleep tracking (1 markers)
-NO-WIKI Plant‑based meat
-NO-WIKI Coupon clipping
-SKIP-DUP-CANON Loyalty program
-NO-WIKI Cashback credit card
+SKIP-DUP-CANON Seat belt
+NO-STORY Vaccination (2 markers)
+SKIP-DUP-CANON Credit score
+NO-WIKI Cash back
 SKIP-DUP-CANON Free shipping
-SKIP-DUP-CANON Special edition
+SKIP-DUP-CANON Loyalty program
+NO-WIKI Coupon clipping
+SKIP-DUP-CANON Black Friday (shopping)
+NO-WIKI Seasonal sales
 NO-WIKI Multitasking
-NO-STORY Standing desk (0 markers)
 NO-STORY Power nap (2 markers)
-NO-STORY Water extraction (1 markers)
-NO-WIKI Email etiquette
 NO-WIKI Open office
-SKIP-DUP-CANON Whiteboard
-NO-STORY Casual Friday (The Office) (2 markers)
-NO-STORY Team building (0 markers)
-NO-WIKI Morning meeting
-NO-STORY Break (work) (0 markers)
-NO-STORY Work from Home (song) (1 markers)
-SKIP-DUP-TITLE Coffee break
-NO-WIKI Office plants
-NO-STORY Stand-up meeting (2 markers)
-NO-STORY Goal setting (1 markers)
+NO-STORY Standing desk (0 markers)
 SKIP-DUP-TITLE Brainstorming
-NO-WIKI Office thermostat
+NO-STORY Procrastination (1 markers)
+NO-STORY Meeting (1 markers)
+SKIP-DUP-CANON Remote work
+NO-STORY Break (work) (0 markers)
+NO-STORY Water dispenser (2 markers)
+NO-STORY Overtime (0 markers)
+NO-TOPIC The To Do List (page is not a brand, product or belief)
+NO-STORY Goal setting (1 markers)
+SKIP-DUP-TITLE Coffee break
+NO-STORY Lark (person) (1 markers)
+NO-WIKI Weekly report
+NO-WIKI Office happy hour
+NO-STORY Team building (0 markers)
+NO-WIKI Lunch meeting
+NO-WIKI Time tracker
 NO-STORY Work–life balance (1 markers)
-NO-STORY White noise (2 markers)
-NO-WIKI Office snacks
-NO-WIKI Water cooler chat
-NO-WIKI Eggs cholesterol
-NO-WIKI Milk strong bones
-NO-WIKI Chocolate acne
-NO-WIKI Cold causes colds
-NO-WIKI Hair grows faster wet
-NO-WIKI Eggs protein boost
-NO-WIKI Sugar hyper kids
-NO-WIKI Red wine heart
-NO-WIKI Spicy food warms
-NO-WIKI Left brain logic
-NO-WIKI Right brain creative
-NO-WIKI Breakfast metabolism boost
-NO-WIKI Milk lactose intolerance
-NO-WIKI Garlic repels vampires
-NO-WIKI Peanuts allergic
-NO-WIKI Sunscreen prevents skin aging
-NO-WIKI Caffeine dehydrates
-NO-WIKI Carrots improve night vision
-NO-WIKI Mints freshen breath forever
-NO-WIKI Apple a day health
-NO-WIKI Coffee stunts growth
-NO-WIKI Bananas cause insomnia
-NO-WIKI Fast food causes obesity
-NO-WIKI Organic always healthier
-NO-WIKI Hair loss from hats
-NO-WIKI Chewing gum stays in stomach
-NO-WIKI Shaving thickens hair
-NO-WIKI Eating after swimming dangerous
-NO-WIKI Cracking knuckles arthritis
-NO-WIKI Leftover pizza spoils fast
-NO-WIKI Water 8 glasses daily
-DROP 0.675 Coffee (history/bank)
-KEEP 0.609 Peanut butter
-DROP 0.639 Soft drink (history/bank)
-KEEP 0.567 Frozen pizza
+NO-WIKI Inbox zero
+NO-WIKI Coffee refill
+NO-WIKI Weekly sprint
+NO-WIKI Office plant
+NO-WIKI Coffee aroma
+NO-STORY Birthday cake (2 markers)
+NO-WIKI White wedding dress
+NO-STORY Four-leaf clover (2 markers)
+NO-WIKI Saying "break a leg"
+NO-STORY Knocking on wood (2 markers)
+NO-STORY Crossed fingers (0 markers)
+NO-WIKI Throwing rice at weddings
+NO-WIKI Wedding cake cutting
+NO-WIKI First foot in a new house
+NO-STORY New Year's resolution (2 markers)
+NO-WIKI Black cat crossing path
+NO-WIKI Opening an umbrella indoors
+NO-WIKI Lucky number 7
+NO-WIKI Throwing coins in a fountain
+NO-WIKI Saying "bless you"
+NO-WIKI Knocking on a door twice
+NO-WIKI Wearing red on New Year’s Day
+NO-WIKI First bite of cake
+NO-WIKI Putting shoes on a table
+NO-WIKI Leaving a seat empty for the dead
+NO-WIKI Giving knives as gifts
+NO-WIKI Throwing bread over shoulder
+NO-WIKI Saying "breakfast is the most important meal"
+NO-WIKI Wearing shoes inside the house
+NO-WIKI Avoiding the number 13
+NO-WIKI Leaving the lights on for newborns
+NO-WIKI First milk for a baby
+NO-WIKI Saying "good luck" instead of "break a leg"
+NO-STORY Allspice (1 markers)
 DROP 0.721 Energy drink (history/bank)
-DROP 0.642 Gluten (new candidate)
-DROP 0.627 Sugar substitute (new candidate)
-DROP 0.643 Soy milk (history/bank)
-DROP 0.673 Ice cream (new candidate)
-DROP 0.650 Sunscreen (history/bank)
-DROP 0.661 Fast food (new candidate)
-DROP 0.699 Convection oven (history/bank)
-KEEP 0.553 Customer review
-DROP 0.672 Price-based selling (history/bank)
-KEEP 0.532 Blue Light (unit)
-KEEP 0.579 Bullet journal
-KEEP 0.571 Mentorship
-DROP 0.627 Mug (history/bank)
-KEEP 0.619 Timeblocking
-DROP 0.632 Coffee culture (history/bank)
-KEEP 0.584 Vaccines and autism
-candidates 135, resolved with a real story 21, added 8, bank size 48
+KEEP 0.638 Instant coffee
+KEEP 0.690 Almond milk
+DROP 0.734 Juice (history/bank)
+KEEP 0.668 Snack
+KEEP 0.686 Flavoring
+KEEP 0.672 Sugar substitute
+KEEP 0.635 Green tea
+KEEP 0.680 Smoothie
+DROP 0.803 Diet soft drink (history/bank)
+DROP 0.771 Coffee (new candidate)
+KEEP 0.662 Fast food
+KEEP 0.650 Sunscreen
+KEEP 0.651 Cashless society
+DROP 0.822 Impulse purchase (history/bank)
+KEEP 0.672 Price-based selling
+KEEP 0.587 Extended warranty
+KEEP 0.640 Email
+KEEP 0.655 Mug
+KEEP 0.615 Post-it note
+KEEP 0.694 Rabbit's foot
+KEEP 0.616 Friday the 13th
+KEEP 0.686 Spilling salt
+KEEP 0.617 Fortune cookie
+candidates 150, resolved with a real story 24, added 19, bank size 62
