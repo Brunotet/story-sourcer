@@ -1,150 +1,147 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, bayer, birchbox, birkenstock, blue ribbon, boeing 707, burt's bees, buy now pay later, calvin klein, campbell's soup cans, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, colgate university, credit score, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, food processing, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, linkedin, loyalty program, lululemon, lysol, macy's, marlboro man, mcdonald's, meditation, michelin guide, mickey mouse, miele, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, salt, shampoo, sleep number, special edition, swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, wells fargo, whiteboard, youtube, zoom (software)
+removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue ribbon, boeing 707, burt's bees, buy now pay later, calvin klein, campbell's soup cans, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, credit score, cubicle, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, flower bouquet, food processing, free shipping, freeware, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, salt, shampoo, shaving, sleep number, smartwatch, special edition, swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, water ionizer, wedding registry, wells fargo, whiteboard, youtube, zoom (software)
+NO-STORY Reactive hypoglycemia (0 markers)
+NO-WIKI Egg whites protein
+NO-WIKI Detox water
+NO-WIKI Fruit juice vitamins
+NO-WIKI Artificial sweetener safety
+NO-WIKI Breakfast cereal sugar
+NO-WIKI Energy drinks boost
+NO-WIKI Cold water weight loss
+NO-WIKI Midnight snack weight gain
+NO-WIKI Gluten free health
+NO-WIKI Protein shake muscle
+NO-WIKI Sodium and blood pressure
+NO-WIKI Coffee dehydrates
+NO-WIKI Spicy food metabolism
+NO-WIKI Vegan protein deficiency
+NO-WIKI Meal timing weight loss
+NO-WIKI Fruit as dessert
+NO-WIKI Salt substitutes safety
+NO-WIKI Breakfast skips metabolism
+NO-WIKI Low‑carb diet fat loss
+NO-WIKI Hydration prevents colds
+NO-WIKI Alkaline water health
+NO-WIKI Breakfast coffee productivity
+NO-WIKI Sugar free means calorie free
+NO-WIKI Egg cholesterol danger
+NO-WIKI Fast food causes obesity
+NO-WIKI Vitamin C prevents flu
+NO-WIKI Low‑sugar yogurt health
+NO-WIKI Meal replacement pills
 NO-STORY Multivitamin (2 markers)
-NO-WIKI Low‑fat milk
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Vitamin C supplement
-SKIP-DUP-TITLE Kombucha
-NO-WIKI Low‑carb diet
-NO-WIKI Smoothie detox
-NO-WIKI Sodium free
-NO-WIKI Plant‑based meat
-NO-WIKI Low‑sugar cereal
-SKIP-DUP-TITLE Cold pizza
-SKIP-DUP-TITLE Breakfast cereal
-NO-WIKI Energy bar
-SKIP-DUP-CANON Protein supplement
-NO-WIKI Low‑calorie snack
-NO-STORY Herbal medicine (2 markers)
-NO-WIKI Gluten‑free pizza
-NO-WIKI Sugar‑free gum
+SKIP-DUP-TITLE Breakfast
 NO-STORY Sugar (0 markers)
 NO-STORY Joint cracking (0 markers)
+NO-STORY Hand washing (1 markers)
+NO-STORY Tooth brushing (2 markers)
 NO-WIKI Cold shower
 SKIP-DUP-CANON Detoxification (alternative medicine)
+SKIP-DUP-CANON Protein supplement
 NO-STORY Vitamin C (2 markers)
-NO-STORY Milk (1 markers)
-NO-STORY Egg white (0 markers)
-NO-STORY White rice (1 markers)
-NO-STORY Hand sanitizer (1 markers)
-NO-STORY Dental floss (2 markers)
-NO-STORY Morning Coffee (song) (2 markers)
-NO-STORY Low-fat diet (1 markers)
-NO-WIKI Detox water
-NO-STORY Apple cider vinegar (2 markers)
-NO-STORY Vitamin D (1 markers)
-SKIP-DUP-CANON Chewing gum
-NO-STORY Pungency (1 markers)
-SKIP-DUP-CANON Meditation
 NO-WIKI Probiotic yogurt
-SKIP-DUP-CANON Herbal tea
-SKIP-DUP-TITLE Breakfast
-NO-STORY Red wine (1 markers)
-NO-WIKI Eggs
-SKIP-DUP-TITLE Organic food
-NO-WIKI Sleep 8 hours
-NO-WIKI Sunscreen SPF 30
-NO-STORY Low-fat diet (1 markers)
-NO-STORY Meal preparation (1 markers)
-NO-WIKI Cashback credit card
-SKIP-DUP-CANON Loyalty program
-NO-WIKI Multitasking
-NO-STORY Power nap (2 markers)
-NO-WIKI Open office
+NO-STORY Milk (1 markers)
+NO-STORY Dental floss (2 markers)
+NO-WIKI Skinny latte
+SKIP-DUP-CANON Chewing gum
 NO-STORY Standing desk (0 markers)
-SKIP-DUP-CANON Remote work
-NO-STORY Team building (0 markers)
-NO-WIKI Office happy hour
-NO-STORY Agenda (meeting) (0 markers)
-NO-WIKI Water cooler chat
-NO-STORY Break (work) (0 markers)
-SKIP-DUP-CANON Performance appraisal
-NO-WIKI Annual bonus
-NO-STORY Sick leave (1 markers)
-NO-WIKI Remote meeting
-NO-WIKI Slack messaging
-NO-WIKI Office plants
-NO-WIKI Ping‑pong table
-NO-WIKI Free snack
-NO-TOPIC Employee of the Month (2006 film) (page is not a brand, product or belief)
-NO-WIKI Mandatory overtime
-NO-WIKI Weekly report
-NO-STORY Goal setting (1 markers)
-NO-STORY Pomodoro Technique (1 markers)
-NO-WIKI Standing meetings
-NO-WIKI Office thermostat
-NO-WIKI Smartphone battery
-NO-WIKI Charging overnight
-NO-WIKI Wi‑Fi kills plants
-NO-WIKI 5G health risks
-NO-WIKI Bluetooth radiation
-NO-WIKI Screen time limits
-NO-WIKI Password expiration
-NO-WIKI QR code scams
-NO-WIKI USB‑C universal
-NO-WIKI E‑reader eye strain
-NO-WIKI Streaming bandwidth
-NO-WIKI Smartwatch health data
-NO-WIKI Laptop overheating
-NO-WIKI Social media detox
-NO-WIKI Email read receipts
-NO-WIKI Auto‑save safety
-NO-WIKI VPN anonymity
-NO-WIKI Cloud storage security
-NO-WIKI Bluetooth earbuds hygiene
-NO-WIKI Phone case protection
-NO-WIKI Facial recognition bias
-NO-WIKI Smart home security
-NO-WIKI Digital detox weekend
-NO-WIKI AI writing plagiarism
-NO-WIKI Battery saver mode
-NO-WIKI Streaming vs. download
-NO-WIKI E‑mail spam filters
-NO-WIKI Bluetooth pairing speed
-NO-WIKI Wi‑Fi password sharing
-NO-WIKI Smartphone radiation myths
-NO-WIKI Digital footprint permanence
-NO-STORY Reactive hypoglycemia (0 markers)
-NO-WIKI Gym membership
-NO-STORY Yoga (1 markers)
-NO-STORY Sleep tracking (1 markers)
-NO-WIKI Snack bar
-NO-STORY Fitness tracker (2 markers)
-SKIP-DUP-CANON Organic food
+NO-STORY Cold compression therapy (0 markers)
+SKIP-DUP-TITLE Organic food
+NO-STORY Low-fat diet (1 markers)
+NO-STORY Vitamin D (1 markers)
+NO-WIKI Probiotic supplement
+NO-STORY Cold turkey (0 markers)
+SKIP-DUP-CANON Detoxification (alternative medicine)
+NO-STORY Air purifier (1 markers)
+NO-STORY Glasses (2 markers)
+NO-WIKI Cold water rinse
+NO-STORY Stretching (1 markers)
+SKIP-DUP-CANON Shaving
+NO-WIKI Eight glasses water
+SKIP-DUP-CANON Carrot
+NO-WIKI Ten percent brain
+NO-STORY Red wine (1 markers)
+NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
+NO-WIKI Eggs cholesterol
+NO-WIKI Late night snacking
+NO-STORY Hand sanitizer (1 markers)
 NO-STORY Influenza vaccine (1 markers)
-NO-STORY Cold brew (1 markers)
-NO-WIKI Airplane peanuts
-NO-STORY Travel insurance (2 markers)
-DROP 0.714 Energy drink (history/bank)
-DROP 0.666 Sugar substitute (history/bank)
-KEEP 0.592 Protein bar
-DROP 0.693 Organic certification (history/bank)
-DROP 0.635 Cold brew coffee (history/bank)
-KEEP 0.602 Water ionizer
-KEEP 0.593 Meal kit
-DROP 0.647 Soy milk (history/bank)
-DROP 0.648 Sugar substitute (new candidate)
-DROP 0.677 Functional food (new candidate)
-DROP 0.643 Superfood (history/bank)
-DROP 0.736 Juice (history/bank)
-KEEP 0.571 Shaving
-DROP 0.675 Coffee (history/bank)
-DROP 0.661 Sneakers (history/bank)
-DROP 0.639 Sunscreen (history/bank)
-KEEP 0.600 Cold medicine
-DROP 0.807 Diet soft drink (history/bank)
-DROP 0.701 Convection oven (history/bank)
-KEEP 0.590 Smartwatch
-DROP 0.661 Reusable shopping bag (history/bank)
-KEEP 0.618 Freeware
-KEEP 0.554 Brainstorming
-KEEP 0.523 Dress code
-DROP 0.630 Open plan (new candidate)
-KEEP 0.584 Cubicle
-KEEP 0.614 Timesheet
-DROP 0.649 Bullet journal (new candidate)
-KEEP 0.606 Self-checkout
-DROP 0.651 Fast food (new candidate)
-KEEP 0.600 Air freshener
-DROP 0.685 Meat alternative (new candidate)
-candidates 148, resolved with a real story 32, added 13, bank size 51
+NO-STORY Microwave popcorn (2 markers)
+SKIP-DUP-CANON Credit score
+NO-WIKI Cashback credit cards
+SKIP-DUP-CANON Buy now, pay later
+SKIP-DUP-CANON Loyalty program
+NO-WIKI Sale tags
+SKIP-DUP-CANON Special edition
+NO-STORY Morning Coffee (song) (2 markers)
+NO-STORY Power nap (2 markers)
+NO-WIKI Multitasking
+NO-WIKI Open office
+NO-WIKI Email etiquette
+SKIP-DUP-TITLE Coffee break
+NO-STORY Water extraction (1 markers)
+NO-STORY Break (work) (0 markers)
+NO-WIKI Office birthday cake
+NO-STORY Team building (0 markers)
+NO-WIKI Friday casual
+NO-WIKI Desk plants
+NO-WIKI Whiteboard brainstorming
+NO-STORY Work from Home (song) (1 markers)
+NO-WIKI Office snacks
+NO-WIKI Standing meetings
+NO-WIKI Email subject lines
+NO-WIKI Weekly report
+NO-WIKI Coffee mug etiquette
+NO-WIKI Office temperature
+NO-STORY Noise regulation (0 markers)
+NO-WIKI Open‑plan office
+NO-STORY Work–life balance (1 markers)
+NO-STORY Digital detox (2 markers)
+NO-WIKI Coffee after lunch
+NO-WIKI Office birthday cards
+NO-WIKI Water cooler talk
+NO-WIKI Desk organization
+NO-WIKI Sick leave policy
+NO-WIKI Office karaoke
+NO-STORY Birthday cake (2 markers)
+NO-WIKI White wedding dress
+NO-STORY New Year's resolution (2 markers)
+NO-WIKI Black cat bad luck
+NO-WIKI Opening presents on Christmas Eve
+NO-WIKI Throwing rice at weddings
+NO-WIKI Four-leaf clover luck
+NO-WIKI Breaking a wishbone
+NO-WIKI Eating turkey on Thanksgiving
+NO-WIKI Chocolate Easter eggs
+NO-WIKI Leaving a tip
+NO-WIKI Wearing lucky socks
+NO-WIKI Putting a hat on a bed
+NO-WIKI Saying 'bless you'
+NO-STORY Crossed fingers (0 markers)
+NO-WIKI Opening umbrellas indoors
+NO-WIKI Washing hands after a funeral
+NO-WIKI Carrying a rabbit's foot
+NO-WIKI Putting money under a mat
+NO-WIKI Stirring tea clockwise
+NO-WIKI Leaving bread for the dead
+NO-WIKI Wearing red on New Year
+NO-WIKI Lighting candles for birthdays
+NO-WIKI Eating grapes at midnight
+NO-WIKI Putting shoes on a table
+NO-WIKI Wearing wedding veil
+NO-WIKI Giving clocks as gifts
+NO-WIKI Breaking a mirror
+NO-WIKI Throwing confetti at parties
+NO-WIKI Eating popcorn at movies
+KEEP 0.605 Fat content of milk
+KEEP 0.585 Whole wheat bread
+DROP 0.697 Organic certification (history/bank)
+DROP 0.709 Energy drink (history/bank)
+DROP 0.624 Green tea (history/bank)
+DROP 0.650 Sunscreen (history/bank)
+KEEP 0.555 Massage
+DROP 0.673 Coffee (history/bank)
+DROP 0.815 Diet soft drink (history/bank)
+DROP 0.665 Air conditioning (history/bank)
+DROP 0.713 Energy drink (history/bank)
+DROP 0.624 Spilling salt (history/bank)
+candidates 145, resolved with a real story 12, added 3, bank size 40
