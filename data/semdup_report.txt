@@ -1,16 +1,15 @@
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-KEEP 0.505 Mentorship ~ Brainstorming
-DROP 0.627 Gatorade ~ Diet soda
-DROP 0.627 Infant formula ~ Got Milk?
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.524 Blue Light (unit) ~ Christmas lights
 KEEP 0.584 Whole wheat bread ~ Breakfast importance
+KEEP 0.505 Mentorship ~ Brainstorming
+KEEP 0.551 Customer review ~ Shopping cart
+KEEP 0.526 Massage ~ Breakfast importance
+KEEP 0.609 Fat content of milk ~ Got Milk?
 KEEP 0.588 Buy now, pay later ~ impulse buying
 DROP 0.625 Air freshener ~ Deodorant
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+DROP 0.627 Gatorade ~ Diet soda
 KEEP 0.556 Bullet journal ~ Brainstorming
-KEEP 0.496 Vaccines and autism ~ Listerine
-KEEP 0.609 Fat content of milk ~ Got Milk?
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+DROP 0.627 Infant formula ~ Got Milk?
 DROP 0.810 Breakfast ~ Breakfast importance
-KEEP 0.526 Massage ~ Breakfast importance
-KEEP 0.551 Customer review ~ Shopping cart
-kept 9 of 15 (limit 3, threshold 0.62)
+KEEP 0.496 Vaccines and autism ~ Listerine
+kept 8 of 14 (limit 3, threshold 0.62)
