@@ -16,6 +16,14 @@ remove = set(r.strip().lower() for r in os.environ.get("REMOVE", "").split("|") 
 bank = [b for b in json.load(open("data/topics.json")) if b["title"].lower() not in remove]
 THR = float(os.environ.get("THRESHOLD", "0.62"))
 MAXADD = int(os.environ.get("MAXADD", "120"))
+# the bank never grows past this size (keeps the dedupe step fast and the file small); it only refills when there is room
+BANKCAP = int(os.environ.get("BANKCAP", "1500"))
+ROOM = BANKCAP - len(bank)
+if ROOM <= 0:
+    open("data/refill_report.txt", "w").write("bank has %d topics (cap %d): nothing added today" % (len(bank), BANKCAP) + chr(10))
+    print("bank full, nothing to do")
+    sys.exit(0)
+MAXADD = min(MAXADD, ROOM)
 # The gate reads the FULL article, not just the lead. Some leads are one short sentence (Pepsi: ~250 chars)
 # while the history further down is rich. The real story research happens later in the Brain (web dossier).
 MIN_CHARS = 1500
