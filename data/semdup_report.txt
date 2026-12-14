@@ -1,16 +1,16 @@
-DROP 0.631 Lottery ~ Monopoly (game)
-KEEP 0.588 Buy now, pay later ~ impulse buying
-DROP 0.638 Email ~ Gmail
+KEEP 0.605 Sunscreen ~ Deodorant
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.570 Yoga mat ~ Lululemon
+KEEP 0.526 Massage ~ Breakfast importance
+KEEP 0.618 Coffee ~ Nespresso
+KEEP 0.609 Fat content of milk ~ Got Milk?
 DROP 0.681 Smoothie ~ Orange juice
-DROP 0.703 Convection oven ~ Microwave oven
 DROP 0.671 Sugar substitute ~ Calorie
-KEEP 0.584 Whole wheat bread ~ Breakfast importance
-KEEP 0.601 Mug ~ 8 Glasses Water
-DROP 0.654 Low-carbohydrate diet ~ Spinach
+DROP 0.810 Breakfast ~ Breakfast importance
 KEEP 0.505 Mentorship ~ Brainstorming
-DROP 0.680 Low sodium diet ~ Diet soda
-KEEP 0.556 Bullet journal ~ Brainstorming
-DROP 0.652 Snack ~ Calorie
-KEEP 0.588 Green tea ~ Tea bag
-DROP 0.632 Tea (meal) ~ Breakfast importance
-kept 6 of 15 (limit 3, threshold 0.62)
+KEEP 0.555 Hair conditioner ~ Deodorant
+KEEP 0.604 Instant coffee ~ Nespresso
+DROP 0.625 Air freshener ~ Deodorant
+KEEP 0.594 Almond milk ~ Got Milk?
+DROP 0.627 Gatorade ~ Diet soda
+kept 9 of 15 (limit 3, threshold 0.62)
