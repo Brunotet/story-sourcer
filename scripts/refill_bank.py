@@ -4,8 +4,18 @@ from semdup import _embed
 import numpy as np
 UA = {"User-Agent": "story-sourcer-refill/1.1 (https://github.com/Brunotet/story-sourcer; automated topic bank refill)"}
 API = "https://en.wikipedia.org/w/api.php"
-cands = json.loads(base64.b64decode(os.environ["CANDS_B64"]).decode())
+T0 = time.time()
+try:
+    cands = json.loads(base64.b64decode(os.environ.get("CANDS_B64", "") or "W10=").decode())
+except Exception:
+    cands = []
 history = [h.strip() for h in os.environ.get("HISTORY", "").split(",") if h.strip()]
+try:
+    SEEN = set(json.load(open("data/seen.json")))   # every title ever offered: never evaluated twice
+except Exception:
+    SEEN = set()
+SEEN |= {h.lower() for h in history}
+GENERATE = os.environ.get("GENERATE", "1") == "1"
 # bank titles that were added by mistake (wrong Wikipedia match) are removed on every run
 BAD_TITLES = {"colgate university", "mountaineering", "casper (film)", "neomycin/polymyxin b/bacitracin"}
 try:
@@ -104,21 +114,39 @@ def resolve(title):
 existing = set(b["title"].lower() for b in bank)
 checked = []
 seen = set()
+# Candidates written by the n8n LLM step come first. When GENERATE is on, real Wikipedia misconception entries are added:
+# their titles are real article links, so they resolve; the question text is written afterwards, only for the ones that pass.
+generated = []
+if GENERATE:
+    try:
+        from wiki_candidates import generate
+        generated = generate(existing | remove, SEEN, want=900, log=report.append)
+    except Exception as e:
+        report.append("WIKI-GEN-ERR " + str(e)[:100])
+for g in generated:
+    cands.append({"title": g["title"], "q": "", "claim": g["claim"], "gen": True})
+LIMIT_SEC = int(os.environ.get("LIMIT_SEC", "1500"))     # stop looking after 25 minutes
+WANT_CHECKED = MAXADD * 3                                  # enough survivors for the similarity filter to still leave MAXADD
 for c in cands:
     t = str(c.get("title", "")).strip()
     q = str(c.get("q", "")).strip()
-    if not t or not q or len(q) > 140:
+    gen = bool(c.get("gen"))
+    if not t or (not gen and (not q or len(q) > 140)):
         continue
+    if gen and (len(checked) >= WANT_CHECKED or time.time() - T0 > LIMIT_SEC):
+        break
     if t.lower() in existing or t.lower() in seen:
         report.append("SKIP-DUP-TITLE " + t)
         continue
     seen.add(t.lower())
+    SEEN.add(t.lower())
     time.sleep(1.0)
     w, err = resolve(t)
     if not w:
         report.append(("ERR-WIKI %s (%s)" % (t, err)) if err else ("NO-WIKI " + t))
         continue
     canon, ex = w
+    SEEN.add(canon.lower())
     if canon.lower() in existing or canon.lower() in remove:
         report.append("SKIP-DUP-CANON " + canon)
         continue
@@ -130,7 +158,48 @@ for c in cands:
     if len(hits) < MIN_MARKERS:
         report.append("NO-STORY %s (%d markers)" % (canon, len(hits)))
         continue
-    checked.append({"title": canon, "q": q, "text": canon + ". " + q + " " + ex[:300]})
+    checked.append({"title": canon, "q": q, "claim": c.get("claim", ""), "ex": ex[:300]})
+    seen.add(canon.lower())
+
+# questions for the Wikipedia-sourced survivors: GitHub Models (free, uses the workflow token); template if it is unavailable
+def ask_llm(batch):
+    body = {"model": os.environ.get("LLM_MODEL", "openai/gpt-4.1-mini"), "temperature": 0.4, "messages": [
+        {"role": "system", "content": "You write video-topic questions. Reply with JSON only."},
+        {"role": "user", "content": "Each item is a Wikipedia article title plus a line from the list of common misconceptions that mentions it. "
+         "For each item write ONE question about the FALSE everyday belief (never the correction), at most 110 characters, plain words, starting with "
+         "'Why do people believe' or 'Where did the idea that' or 'How did'. Keep the belief specific and widely held. "
+         "If the item is not really a widely held belief, use q = ''. Return a JSON array [{\"i\":0,\"q\":\"...\"}].\n\n"
+         + json.dumps([{"i": i, "title": x["title"], "line": x["claim"][:300]} for i, x in enumerate(batch)], ensure_ascii=False)}]}
+    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
+                                 headers={"Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", ""), "Content-Type": "application/json",
+                                          "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
+    txt = json.load(urllib.request.urlopen(req, timeout=90))["choices"][0]["message"]["content"]
+    txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M).strip()
+    return {int(r["i"]): str(r.get("q", "")).strip() for r in json.loads(txt)}
+need = [c for c in checked if not c["q"]]
+llm_ok = 0
+for i in range(0, len(need), 20):
+    batch = need[i:i + 20]
+    try:
+        res = ask_llm(batch)
+        for j, c in enumerate(batch):
+            qq = res.get(j, "")
+            if qq and len(qq) <= 140:
+                c["q"] = qq
+                llm_ok += 1
+            elif j in res:
+                c["q"] = "-"          # model said: not a real belief
+    except Exception as e:
+        report.append("LLM-ERR " + str(e)[:100])
+    time.sleep(5)
+for c in need:
+    if not c["q"]:
+        c["q"] = "Why do people believe the common myths about %s?" % c["title"]
+checked = [c for c in checked if c["q"] != "-"]
+report.append("questions written by the model: %d of %d" % (llm_ok, len(need)))
+for c in checked:
+    c["text"] = c["title"] + ". " + c["q"] + " " + c.pop("ex", "")
+    c.pop("claim", None)
 base_texts = [b["title"] + ". " + b["q"] for b in bank] + history
 accepted = []
 if checked:
@@ -151,5 +220,8 @@ if checked:
             break
 bank2 = bank + accepted
 json.dump(bank2, open("data/topics.json", "w"), indent=2, ensure_ascii=False)
+# seen.json only holds titles (a few KB per thousand); it is what stops a topic from being offered, dropped and offered again forever
+SEEN |= {b["title"].lower() for b in bank2}
+json.dump(sorted(SEEN)[-20000:], open("data/seen.json", "w"), indent=0, ensure_ascii=False)
 open("data/refill_report.txt", "w").write(chr(10).join(report) + chr(10) + "candidates %d, resolved with a real story %d, added %d, bank size %d" % (len(cands), len(checked), len(accepted), len(bank2)) + chr(10))
 print(chr(10).join(report))

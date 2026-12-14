@@ -1,0 +1,99 @@
+"""Candidate generator that needs no LLM and no n8n: it reads Wikipedia's own
+"List of common misconceptions" pages and turns every linked article into a candidate topic.
+Each entry keeps its claim text, so a question can be written for it later."""
+import html, json, os, random, re, time, urllib.parse, urllib.request, urllib.error
+
+UA = {"User-Agent": "story-sourcer-refill/1.2 (https://github.com/Brunotet/story-sourcer; automated topic bank refill)"}
+API = "https://en.wikipedia.org/w/api.php"
+ORIGIN = ["origin", "popular", "myth", "marketing", "marketed", "advertis", "invented", "coined", "campaign", "brand",
+          "company", "tradition", "folklore", "legend", "originated", "century", "slogan", "propaganda", "believed",
+          "belief", "commonly", "widely", "stems", "misattribut", "urban"]
+SKIP_TITLE = re.compile(r"^(\d{1,4}(s)?( bc| ad)?|list of .*|wikipedia:.*|help:.*|file:.*|category:.*|portal:.*|template:.*)$", re.I)
+SKIP_PAGE = re.compile(r"(references|external links|see also|notes)$", re.I)
+
+
+def _get(url, tries=5):
+    last = None
+    for a in range(tries):
+        try:
+            return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40))
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code == 429 or e.code >= 500:
+                time.sleep(min(3 * (a + 1), 30))
+                continue
+            raise
+        except Exception as e:
+            last = e
+            time.sleep(2 * (a + 1))
+    raise last
+
+
+def list_pages(limit=40):
+    q = urllib.parse.urlencode({"action": "query", "list": "prefixsearch", "pssearch": "List of common misconceptions",
+                                "pslimit": str(limit), "format": "json"})
+    d = _get(API + "?" + q)
+    names = [p["title"] for p in (d.get("query") or {}).get("prefixsearch", [])]
+    return [n for n in names if n.lower().startswith("list of common misconceptions")]
+
+
+def page_html(title):
+    q = urllib.parse.urlencode({"action": "parse", "page": title, "prop": "text", "format": "json", "formatversion": "2",
+                                "disablelimitreport": "1", "disableeditsection": "1"})
+    d = _get(API + "?" + q)
+    return ((d.get("parse") or {}).get("text")) or ""
+
+
+def entries_from_html(htm):
+    out = []
+    for m in re.finditer(r"<li>(.*?)</li>", htm, re.S):
+        raw = m.group(1)
+        links = []
+        for a in re.finditer(r'<a href="/wiki/([^"#?]+)"[^>]*>', raw):
+            t = urllib.parse.unquote(a.group(1)).replace("_", " ").strip()
+            if ":" in t or SKIP_TITLE.match(t) or t in links:
+                continue
+            links.append((t, a.start()))
+        text = re.sub(r"<[^>]+>", "", raw)
+        text = re.sub(r"\[\d+\]|\[[a-z]\]|\[citation needed\]", "", html.unescape(text))
+        text = re.sub(r"\s+", " ", text).strip()
+        if len(text) < 45 or len(text) > 600 or not links:
+            continue
+        out.append((text, [t for t, _ in links][:4]))
+    return out
+
+
+def score(text):
+    low = text.lower()
+    return sum(1 for w in ORIGIN if w in low)
+
+
+def generate(skip, seen, want=700, log=print):
+    """skip/seen: sets of lowercase titles that must not come back. Returns candidates sorted by how much the entry talks about origins."""
+    try:
+        pages = list_pages()
+    except Exception as e:
+        log("WIKI-LIST-ERR " + str(e)[:80])
+        return []
+    random.shuffle(pages)
+    pool = {}
+    n_entries = 0
+    for p in pages:
+        try:
+            htm = page_html(p)
+        except Exception as e:
+            log("WIKI-PAGE-ERR %s %s" % (p, str(e)[:60]))
+            continue
+        time.sleep(1.0)
+        for text, links in entries_from_html(htm):
+            n_entries += 1
+            for t in links[:3]:
+                k = t.lower()
+                if k in skip or k in seen or k in pool:
+                    continue
+                pool[k] = {"title": t, "claim": text[:420], "score": score(text)}
+    log("wiki lists: %d pages, %d entries, %d fresh candidate titles" % (len(pages), n_entries, len(pool)))
+    items = list(pool.values())
+    random.shuffle(items)
+    items.sort(key=lambda c: -c["score"])
+    return items[:want]

@@ -1,10 +1,13 @@
 name: refill-bank
 on:
+  schedule:
+    - cron: "40 2 * * *"       # every day: adds up to 50 new topics from Wikipedia's misconception lists, no n8n needed
   workflow_dispatch:
     inputs:
       cands_b64:
-        description: "base64 JSON list of title and q candidates"
-        required: true
+        description: "base64 JSON list of title and q candidates (optional)"
+        required: false
+        default: ""
         type: string
       history:
         description: "comma separated topics already used"
@@ -18,23 +21,29 @@ on:
         type: string
       threshold:
         required: false
-        default: "0.62"
+        default: "0.70"
         type: string
       maxadd:
         required: false
-        default: "120"
+        default: "50"
         type: string
 permissions:
   contents: write
+  models: read
+concurrency:
+  group: refill-bank
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 50
     env:
       CANDS_B64: ${{ inputs.cands_b64 }}
       HISTORY: ${{ inputs.history }}
       REMOVE: ${{ inputs.remove }}
-      THRESHOLD: ${{ inputs.threshold }}
-      MAXADD: ${{ inputs.maxadd }}
+      THRESHOLD: ${{ inputs.threshold || '0.70' }}
+      MAXADD: ${{ inputs.maxadd || '50' }}
+      GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -47,6 +56,6 @@ jobs:
         run: |
           git config user.name "story-sourcer-bot"
           git config user.email "actions@github.com"
-          git add data/topics.json data/refill_report.txt
+          git add data/topics.json data/refill_report.txt data/seen.json
           git diff --quiet --cached || git commit -m "Refill topic bank"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && break || sleep 5; done
