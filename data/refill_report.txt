@@ -1,128 +1,444 @@
 removed from bank: airline meal, band-aid, blue light (unit), buy now pay later, casper (film), chewing gum, cold medicine, cold pizza, colgate university, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, meal kit, meditation, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, protein supplement, remote work, salt, shampoo, shaving, smartwatch, timeblocking, timesheet, trans fat, vacuum flask, water ionizer, wedding registry
-wiki lists: 6 pages, 439 entries, 125 fresh candidate titles
-NO-STORY Mirror writing (2 markers)
-NO-STORY Pacific tree frog (1 markers)
-NO-STORY European Association for the Teaching of Academic Writing (0 markers)
-NO-STORY Passport (1 markers)
-NO-STORY Heat lightning (1 markers)
-NO-STORY Antibiotic (0 markers)
-NO-STORY Contrail (1 markers)
-NO-STORY Quantum entanglement (1 markers)
-NO-STORY Earwig (1 markers)
-NO-STORY Isaac Newton (0 markers)
-NO-STORY Alan Turing (1 markers)
-NO-STORY Prefrontal cortex (1 markers)
-NO-STORY Adiabatic process (0 markers)
-NO-WIKI Phone repair with rice
-NO-STORY Monophyly (0 markers)
-NO-STORY American Mafia (2 markers)
-NO-TOPIC Catnip (page is not a brand, product or belief)
-NO-STORY Sympathy for the Devil (2 markers)
-NO-STORY Excitotoxicity (0 markers)
-NO-STORY Drinking horn (0 markers)
-NO-STORY Potassium-40 (0 markers)
-NO-STORY Puritans (2 markers)
-NO-STORY Headache (0 markers)
-NO-STORY Drowning (0 markers)
-NO-STORY Neuroplasticity (2 markers)
-NO-STORY Sexual penetration (0 markers)
-NO-STORY Duck Quacks Don't Echo (1 markers)
-NO-STORY Taste (1 markers)
-NO-STORY VRLA battery (2 markers)
-NO-STORY Terminal velocity (0 markers)
-NO-STORY Connective tissue (0 markers)
-NO-STORY Extraterritoriality (2 markers)
-NO-STORY Leif Erikson (1 markers)
-NO-STORY Clostridium tetani (1 markers)
-NO-STORY Mayfly (0 markers)
-NO-STORY Catarrhini (1 markers)
-NO-STORY Sistine Chapel (0 markers)
-NO-STORY Saliva (1 markers)
-NO-STORY Perry Mason moment (0 markers)
-NO-TOPIC The Wizard of Oz (page is not a brand, product or belief)
-NO-STORY Diarrhea (0 markers)
-NO-STORY Wrinkle (1 markers)
-NO-TOPIC Concept album (page is not a brand, product or belief)
-NO-STORY Chimpanzee–human last common ancestor (1 markers)
-NO-STORY Roman citizenship (2 markers)
-NO-STORY Thiamine (0 markers)
-NO-STORY Golf (2 markers)
-NO-STORY Skene's gland (0 markers)
-NO-STORY Colony collapse disorder (0 markers)
-NO-STORY Young–Laplace equation (0 markers)
-NO-STORY Luke the Evangelist (2 markers)
-NO-STORY Cat (1 markers)
-NO-STORY Diesel exhaust (2 markers)
-NO-STORY Snake (0 markers)
-NO-STORY Gettysburg Address (2 markers)
-NO-STORY Dermatitis (0 markers)
-NO-STORY DNA repair (0 markers)
-NO-STORY Hormone (1 markers)
-NO-STORY Biblical Magi (2 markers)
-NO-STORY Color vision (0 markers)
-NO-STORY Triangular corner flags in English football (2 markers)
-NO-STORY United States (1 markers)
-NO-STORY Allspice (1 markers)
-NO-STORY Receptor (biochemistry) (0 markers)
-NO-STORY Great Wall of China (2 markers)
-NO-STORY Atmospheric entry (0 markers)
-NO-STORY Instinctive drowning response (0 markers)
-NO-STORY 1 (1 markers)
-NO-STORY Yellow badge (1 markers)
-NO-STORY Mormonism and polygamy (1 markers)
-NO-STORY Power station (2 markers)
-NO-STORY Braising (0 markers)
-NO-TOPIC Duck (page is not a brand, product or belief)
-NO-STORY Vitamin C (2 markers)
-NO-STORY Emancipation Proclamation (1 markers)
-NO-WIKI Hamada
-NO-STORY Quantum nonlocality (0 markers)
-NO-STORY Hydrothermal explosion (0 markers)
-NO-STORY Grito de Dolores (1 markers)
-NO-STORY New York City (2 markers)
-NO-STORY Physiology of dinosaurs (1 markers)
-NO-STORY Visuospatial ability (1 markers)
-NO-STORY Cyanide (1 markers)
-NO-STORY Lightning (1 markers)
-NO-STORY Electromagnetic interference (0 markers)
-NO-STORY Vomitorium (1 markers)
-NO-STORY Corvidae (2 markers)
-NO-STORY Sexuality in older age (2 markers)
-NO-STORY Ichthyosauria (2 markers)
-NO-STORY Nasal congestion (0 markers)
-NO-STORY Night vision (2 markers)
-NO-STORY Hemoglobin (0 markers)
-NO-STORY Timeline of Cretaceous–Paleogene extinction event research (2 markers)
-NO-STORY Salem witch trials (2 markers)
-NO-STORY Wart (0 markers)
-PENDING 0.492 Sign language
-PENDING 0.607 Twinkie defense
-PENDING 0.655 Coffee roasting
-PENDING 0.650 John Harvey Kellogg
-PENDING 0.541 Caspar (magus)
-PENDING 0.585 George Smathers
-PENDING 0.519 The Beatles
-PENDING 0.561 Sexology
-PENDING 0.581 First Amendment to the United States Constitution
-PENDING 0.540 Central Park
-PENDING 0.620 James Cook
-PENDING 0.540 Wind turbine
-PENDING 0.568 Raymond Loewy
-DROP 0.701 King Cnut and the tide (new candidate)
-PENDING 0.563 Plato
-PENDING 0.613 Puff, the Magic Dragon
-PENDING 0.611 Rosa Parks
-PENDING 0.588 Haute cuisine
-PENDING 0.696 Eighteenth Amendment to the United States Constitution
-PENDING 0.667 Poisoned candy myths
-PENDING 0.544 Missing person
-PENDING 0.611 Teleology in biology
-PENDING 0.650 Wall Street crash of 1929
-PENDING 0.599 Net income
-PENDING 0.566 Dan (rank)
-PENDING 0.602 Embalming
-PENDING 0.570 Elephants' graveyard
-PENDING 0.589 Cape of Good Hope
-DROP 0.935 George Washington Carver (new candidate)
-PENDING 0.592 Henry Ford
-candidates 125, resolved with a real story 30, added 0, waiting for a question 111, bank size 79
+wiki lists: 6 pages, 439 entries, 0 fresh candidate titles
+wiki categories: 14 seeds, 56 categories read, 2015 fresh candidate titles
+NO-STORY Handbook of the Christian Knight (2 markers)
+NO-STORY Faux pas derived from Chinese pronunciation (2 markers)
+NO-STORY Kelp tea (2 markers)
+NO-STORY How Rude! (1 markers)
+NO-TOPIC Rudra Garuda Purana (page is not a brand, product or belief)
+NO-STORY N95 respirator (2 markers)
+NO-STORY Workplace bullying (1 markers)
+NO-STORY Accident triangle (2 markers)
+NO-STORY Video standards converter (0 markers)
+NO-STORY Public transit etiquette in the United States (1 markers)
+NO-STORY Sup'R'Mod (2 markers)
+NO-WIKI Rakuten Rewards
+NO-STORY Drug test (0 markers)
+NO-STORY Jessie De Priest tea at the White House (2 markers)
+NO-WIKI Wet cleaning
+NO-STORY Picture hat (2 markers)
+NO-STORY Dobhar-chú (2 markers)
+NO-STORY Eye protection (0 markers)
+NO-STORY Ethel's Club (1 markers)
+NO-WIKI EasyWay
+NO-STORY Brigitta Danuser (0 markers)
+NO-STORY Community resilience (1 markers)
+NO-STORY János Libényi (2 markers)
+NO-STORY Workplace harassment (2 markers)
+NO-STORY Button (1 markers)
+NO-TOPIC Pattabong Tea Garden (page is not a brand, product or belief)
+NO-STORY Abusive supervision (0 markers)
+NO-STORY Counterproductive work behavior (0 markers)
+NO-STORY Penpal (novel) (2 markers)
+NO-STORY Indoor air quality (0 markers)
+NO-WIKI Giribandhu Tea Estate
+NO-STORY Hybrid disc (1 markers)
+NO-STORY Treasure of Lima (2 markers)
+NO-STORY Karen Messing (1 markers)
+NO-STORY Hearing loss (1 markers)
+NO-WIKI Kittisol
+NO-STORY Health impacts of sawdust (0 markers)
+NO-STORY Kidskin (2 markers)
+NO-STORY Xiaomi Tag (0 markers)
+NO-WIKI Employee-driven growth
+NO-STORY Fulling (1 markers)
+NO-STORY Cow level (0 markers)
+NO-TOPIC Mercy Black (page is not a brand, product or belief)
+NO-STORY Flat-panel display (2 markers)
+NO-STORY Incineration (1 markers)
+NO-STORY Barometer question (1 markers)
+NO-STORY Undress code (2 markers)
+NO-WIKI SOL3
+NO-STORY Rope access (0 markers)
+NO-STORY Ependytes (1 markers)
+NO-STORY S. O. Johnson (1 markers)
+NO-STORY Miche (bag) (2 markers)
+NO-STORY Inhalation exposure (1 markers)
+NO-STORY Bloody Mary (folklore) (2 markers)
+NO-STORY Trevor Henderson (2 markers)
+NO-STORY Lockout–tagout (0 markers)
+NO-STORY Guegue (siren) (1 markers)
+NO-STORY Key finder (2 markers)
+NO-STORY Gifu umbrellas (2 markers)
+NO-STORY Durarara!! (2 markers)
+NO-WIKI Chaval Outdoor
+NO-STORY RSVP (0 markers)
+NO-WIKI Job creep
+NO-STORY International Display Works (2 markers)
+NO-STORY Industrial and organizational psychology (2 markers)
+NO-STORY Minhocão (legendary creature) (2 markers)
+NO-STORY Capulana (2 markers)
+NO-STORY Death of James Dean (0 markers)
+NO-STORY Sláinte (0 markers)
+NO-STORY Workplace health surveillance (0 markers)
+NO-STORY Manual de Carreño (0 markers)
+NO-WIKI Whole stuffed camel
+NO-STORY Speedpass (2 markers)
+NO-STORY Thou (1 markers)
+NO-WIKI Cheopji
+NO-STORY Extension cord (2 markers)
+NO-STORY Sports-related curses (2 markers)
+NO-STORY Betamovie (2 markers)
+NO-WIKI Rosetti (company)
+NO-STORY Please (2 markers)
+NO-STORY Network Data Envelopment Analysis (1 markers)
+NO-STORY Clothing insulation (0 markers)
+NO-STORY Centers for Agricultural Safety and Health (1 markers)
+NO-STORY Adalid (0 markers)
+NO-STORY Workplace bullying (1 markers)
+NO-STORY Employee turnover (2 markers)
+NO-STORY Kiss up, kick down (1 markers)
+NO-STORY Concho (ornament) (2 markers)
+NO-STORY Personal organizer (2 markers)
+NO-WIKI International Glove Workers' Union of America
+NO-STORY Home safety (0 markers)
+NO-STORY Embarrassing cheque (2 markers)
+NO-WIKI Oyster glove
+NO-WIKI Job-exposure matrix
+NO-WIKI Kazutaka Kogi
+NO-STORY Slender Man (1 markers)
+NO-STORY Bathing (2 markers)
+NO-STORY Portable DVD player (1 markers)
+NO-STORY Clothing (1 markers)
+NO-STORY Punkah (0 markers)
+NO-STORY Johann Eccarius (0 markers)
+NO-STORY Equestrian seal (2 markers)
+NO-STORY Diamond Is Unbreakable (0 markers)
+NO-STORY Hazards (magazine) (2 markers)
+NO-WIKI Violence and Harassment Convention
+NO-STORY Satellite navigation device (2 markers)
+NO-STORY Industrial robot (2 markers)
+NO-STORY Five-second rule (1 markers)
+NO-STORY Andretti curse (1 markers)
+NO-STORY Auncienty (1 markers)
+NO-WIKI Járngreipr
+NO-STORY Android Auto (0 markers)
+NO-STORY Cabaret service (2 markers)
+NO-STORY Occupational safety and health (2 markers)
+NO-WIKI Scottish Council for Women's Trades
+NO-WIKI Buy one, get one free
+NO-STORY Teaware (0 markers)
+NO-STORY Cloth modeling (0 markers)
+NO-STORY Digital data (0 markers)
+NO-STORY Causes of cancer (0 markers)
+NO-STORY Etiquette in Haiti (2 markers)
+NO-STORY Creamer (vessel) (2 markers)
+NO-STORY Sir (2 markers)
+NO-STORY Vulgarity (0 markers)
+NO-STORY Rebate card (2 markers)
+NO-WIKI Huangguanyin
+NO-STORY Teke Teke (1 markers)
+NO-WIKI Magalog
+NO-STORY Shiki (novel) (1 markers)
+NO-STORY Saint Valentine (2 markers)
+NO-STORY Risk assessment (0 markers)
+NO-WIKI Sejak
+NO-STORY International Tea Day (1 markers)
+NO-STORY John Mullett (1 markers)
+NO-STORY Demo mode (2 markers)
+NO-STORY Rubik's WOWCube (2 markers)
+NO-STORY John Morgan (etiquette expert) (2 markers)
+NO-STORY Needlestick injury (0 markers)
+NO-STORY Petscop (1 markers)
+NO-WIKI Ear protection
+NO-STORY Work in compressed air (1 markers)
+NO-STORY Grafton monster (2 markers)
+NO-WIKI Drop City (novel)
+NO-STORY Kediri curse (2 markers)
+NO-STORY Indian ethos in management (1 markers)
+NO-STORY Methods-time measurement (2 markers)
+NO-STORY McLeod Russel (2 markers)
+NO-STORY Factories Act 1961 (1 markers)
+NO-STORY The deputy from Lehistan has not arrived yet (1 markers)
+NO-WIKI Audio equipment
+NO-STORY Teacup (1 markers)
+NO-STORY Courtesy titles in the United Kingdom (2 markers)
+NO-STORY Dress hook (0 markers)
+NO-STORY Cattle mutilation (2 markers)
+NO-STORY Cuban link chain (2 markers)
+NO-STORY Participatory ergonomics (0 markers)
+NO-STORY Productivity-improving technologies (0 markers)
+NO-STORY Candle Cove (2 markers)
+NO-WIKI Hervé Chapelier
+NO-WIKI Kumi Lizard
+NO-STORY Valentine's Day in Iran (2 markers)
+NO-STORY Bedaux Unit (1 markers)
+NO-STORY Surge protector (2 markers)
+NO-STORY LeapFrog Tag (0 markers)
+NO-STORY ISO 3103 (2 markers)
+NO-STORY Environmental toxicants and fetal development (0 markers)
+NO-STORY Power harassment (1 markers)
+NO-WIKI Agloves
+NO-STORY Relational transgression (1 markers)
+NO-TOPIC Followed (film) (page is not a brand, product or belief)
+NO-STORY Fresno nightcrawler (2 markers)
+NO-WIKI Brew Dr. Kombucha
+NO-STORY Adab (Islam) (2 markers)
+NO-STORY An Essay on the Art of Ingeniously Tormenting (2 markers)
+NO-STORY Arm ring (1 markers)
+NO-STORY Bonbon spoon (2 markers)
+NO-STORY Great horse manure crisis of 1894 (2 markers)
+NO-STORY Curse of the Billy Goat (1 markers)
+NO-TOPIC Le Loyon (page is not a brand, product or belief)
+NO-WIKI Alan IV, Viscount of Rohan
+NO-STORY James Dallas Egbert III (2 markers)
+NO-STORY Kuchisake-onna (1 markers)
+NO-WIKI Gilda Texter
+NO-STORY Chase Vault (1 markers)
+NO-STORY Baby Train (1 markers)
+NO-STORY Messenger bag (1 markers)
+NO-WIKI Panda tea
+NO-STORY Aerial firefighting (2 markers)
+NO-STORY Dubbin (1 markers)
+NO-WIKI KTX Family Card
+NO-WIKI JC Vickery
+NO-STORY Latex allergy (0 markers)
+NO-STORY Semiotics of fashion (2 markers)
+NO-WIKI Hestra
+NO-WIKI Tea cup ballet
+NO-WIKI Chun Mee
+NO-WIKI Louis van Mauritius
+NO-WIKI Canepin
+NO-STORY The Brown Hand (0 markers)
+NO-STORY Snježana Kordić (2 markers)
+NO-STORY O-ring theory of economic development (0 markers)
+NO-STORY Eastern Air Lines Flight 401 (1 markers)
+NO-TOPIC Rhinoceros dolphin (page is not a brand, product or belief)
+NO-WIKI Dohwa-cha
+NO-STORY Display device (1 markers)
+NO-TOPIC Story from North America (page is not a brand, product or belief)
+NO-WIKI Dried lime tea
+NO-WIKI Collar day
+NO-STORY Pass by catastrophe (1 markers)
+NO-STORY Blu-ray Disc recordable (1 markers)
+NO-STORY Delusional Monthly Magazine (1 markers)
+NO-STORY Betahaus (1 markers)
+NO-STORY Sexual harassment (2 markers)
+NO-WIKI Upton Tea Imports
+NO-TOPIC Kazaam (page is not a brand, product or belief)
+NO-STORY Crybaby Bridge (1 markers)
+NO-STORY Occupational stress (1 markers)
+NO-WIKI Cordless
+NO-WIKI Ministry of Productivity Promotion
+NO-WIKI The Glove Collection
+NO-STORY Electronic tuner (0 markers)
+NO-STORY Gentlemen's agreement (0 markers)
+NO-WIKI Lena Strothmann
+NO-WIKI Fo Shou tea
+NO-WIKI Shui Jin Gui tea
+NO-WIKI Taxi Girl (urban legend)
+NO-WIKI Society Tea
+NO-STORY Productivity (2 markers)
+NO-STORY Safe-in-Sound Award (1 markers)
+NO-WIKI HY Tailor
+NO-STORY Anesthetic technician (0 markers)
+NO-STORY Workplace deviance (0 markers)
+NO-STORY Benjamin Nash (1 markers)
+NO-WIKI Benoist (tea)
+NO-STORY Hijabophobia (2 markers)
+NO-STORY Work spouse (2 markers)
+NO-STORY Andersen sampler (2 markers)
+NO-STORY Fall protection (0 markers)
+NO-STORY Snood (headgear) (2 markers)
+NO-WIKI Alghazaleen Tea
+NO-STORY Death of Kuang Zhijun (1 markers)
+NO-STORY Customs and etiquette in Japanese dining (2 markers)
+NO-STORY Spanish chivalry (1 markers)
+NO-STORY Air source heat pump (1 markers)
+NO-STORY American College of Occupational and Environmental Medicine (1 markers)
+NO-WIKI Γ-Glutamylmethylamide
+NO-STORY Praise (2 markers)
+NO-STORY Mercury (element) (2 markers)
+NO-STORY Packed lunch (2 markers)
+NO-STORY Leapster Explorer (2 markers)
+NO-STORY Guardian Cap (1 markers)
+NO-WIKI Forbrugsforeningen
+NO-STORY Radar detector (1 markers)
+NO-STORY Electric Jukebox (2 markers)
+NO-STORY Department of Productivity (0 markers)
+NO-WIKI Bu Zhi Chun tea
+NO-TOPIC Spirit DataCine (page is not a brand, product or belief)
+NO-STORY Sutton Hoo purse-lid (0 markers)
+NO-STORY Leymann Inventory of Psychological Terror (1 markers)
+NO-WIKI Freezy Freakies
+NO-STORY Shoehorn (1 markers)
+NO-STORY Asbestos law in the United States (2 markers)
+NO-STORY Jewels of Diana, Princess of Wales (2 markers)
+NO-TOPIC Camellia sinensis (page is not a brand, product or belief)
+NO-STORY Great Tea Race of 1872 (2 markers)
+NO-STORY Jewellery cleaning (1 markers)
+NO-STORY Personal protective equipment (2 markers)
+NO-STORY ESSE Purse Museum (0 markers)
+NO-STORY Tetrix Robotics Kit (2 markers)
+NO-STORY Soft skills (2 markers)
+NO-WIKI XOXO (brand)
+NO-TOPIC Intimacy coordinator (page is not a brand, product or belief)
+NO-STORY Gambo (cryptid) (2 markers)
+NO-STORY Exposure action value (0 markers)
+NO-WIKI Kujiejun
+NO-STORY Catsuits and bodysuits in popular media (2 markers)
+NO-STORY Basic Occupational Health Services (1 markers)
+NO-WIKI Kinchaku
+NO-STORY Mitten (1 markers)
+NO-WIKI Paper wrapped cake
+NO-STORY Hierarchy of hazard controls (2 markers)
+NO-STORY Cocktail umbrella (2 markers)
+NO-WIKI Reimiro
+NO-STORY Mine safety (0 markers)
+NO-STORY Twisted pair (1 markers)
+NO-WIKI Gucci Diana
+NO-STORY Madam Koi Koi (2 markers)
+NO-WIKI Green gifting
+NO-WIKI Mushroom tea
+NO-STORY Accolade (1 markers)
+PENDING 0.544 Firefighting
+PENDING 0.579 Employee surveys
+PENDING 0.558 Patten (shoe)
+PENDING 0.581 Pepsi Stuff
+PENDING 0.511 1-bit DAC
+PENDING 0.574 Prodege
+PENDING 0.637 Emotions in the workplace
+PENDING 0.503 Gloucester sea serpent
+PENDING 0.547 Mate cocido
+PENDING 0.595 IGraal
+PENDING 0.646 Eierkoek
+PENDING 0.562 Tiger Electronics
+PENDING 0.628 Handkerchief
+PENDING 0.574 Li (Confucianism)
+PENDING 0.567 Finnigans
+PENDING 0.610 Dorset button
+PENDING 0.598 Diversity (business)
+PENDING 0.527 Skinwalker Ranch
+PENDING 0.616 Rakuten.com
+PENDING 0.614 Consumer electronics store
+PENDING 0.598 Sergio Rossi
+PENDING 0.632 Coworking
+PENDING 0.654 Lanvin
+PENDING 0.661 Lancel (company)
+PENDING 0.514 List of creepypastas
+PENDING 0.652 Parrot Automotive
+PENDING 0.607 Discount Home Shoppers' Club
+PENDING 0.579 T–V distinction in the world's languages
+PENDING 0.479 Gavin Williamson
+PENDING 0.591 Trading stamp
+PENDING 0.591 Tirant lo Blanch
+PENDING 0.655 Rebate (marketing)
+PENDING 0.681 Speak & Spell (toy)
+PENDING 0.625 Zulily
+PENDING 0.582 Lyoness
+PENDING 0.653 HitClips
+PENDING 0.665 Dominic Raab
+PENDING 0.664 U-28 creature
+PENDING 0.577 Icom IC-V82
+PENDING 0.565 Coffeehouse culture of Baghdad
+PENDING 0.623 Sugar bowl
+DROP 0.721 Celine (brand) (new candidate)
+PENDING 0.603 Yaupon tea
+PENDING 0.567 Video sculpture
+PENDING 0.604 Valentine Phantom
+PENDING 0.677 Psychopathy in the workplace
+PENDING 0.612 Dybbuk box
+PENDING 0.566 Jackie Chan
+PENDING 0.650 Set-top box
+DROP 0.719 Workplace politics (new candidate)
+PENDING 0.559 Intel Viiv
+PENDING 0.644 Manbang
+PENDING 0.582 Incivility
+PENDING 0.615 Brilliant Labs
+PENDING 0.622 Sermoneta Gloves
+PENDING 0.598 Rainbow Laces
+PENDING 0.631 Strawberry cake
+PENDING 0.666 S&H Green Stamps
+PENDING 0.677 Rubber glove
+PENDING 0.659 Wallet
+PENDING 0.643 BuyWithMe
+PENDING 0.615 Lady Dior
+PENDING 0.683 Headphone amplifier
+PENDING 0.631 Peinetón
+DROP 0.722 Sales promotion (new candidate)
+PENDING 0.697 Cashrewards
+PENDING 0.591 Metal clay
+DROP 0.741 Talk 'n Play (new candidate)
+PENDING 0.676 Hong Kong–style milk tea
+DROP 0.728 Loudspeaker (new candidate)
+PENDING 0.588 Avion Pirata
+PENDING 0.673 Cigarette holder
+DROP 0.762 Cleat (shoe) (new candidate)
+PENDING 0.582 Taco Tuesday
+PENDING 0.631 Aeroméxico Rewards
+PENDING 0.547 Julie Spira
+PENDING 0.624 Fada (social group)
+PENDING 0.580 Dimensional stability (fabric)
+PENDING 0.631 Showbag
+PENDING 0.606 Jeff the Killer
+PENDING 0.661 Kooba
+PENDING 0.595 Herobrine
+PENDING 0.593 Naked Maja (postage stamps)
+PENDING 0.555 Ponyride
+PENDING 0.683 Missing sock
+PENDING 0.625 Cosmetics
+PENDING 0.653 Wearable technology
+PENDING 0.690 Carcinogen
+PENDING 0.621 Loyalty business model
+PENDING 0.561 Irish Army deafness claims
+PENDING 0.657 InteracTV
+PENDING 0.523 The War Between the Classes
+PENDING 0.581 Ann Vansteenkiste
+PENDING 0.636 Deal-of-the-day
+PENDING 0.606 Time and motion study
+DROP 0.776 Talkboy (new candidate)
+PENDING 0.520 Suicide of Gleb Korablyov
+PENDING 0.699 Tea chest
+PENDING 0.571 Hong Kong Productivity Council
+PENDING 0.591 False etymology
+PENDING 0.684 Compact disc
+PENDING 0.658 Lusca
+PENDING 0.616 Day of the Tentacle
+DROP 0.735 Archival Disc (new candidate)
+PENDING 0.591 Simon Jones Memorial Campaign
+PENDING 0.615 Zenith Radio Nurse
+DROP 0.706 Premium (marketing) (new candidate)
+PENDING 0.512 Zebulon C. Bishop
+DROP 0.732 Compressed tea (new candidate)
+PENDING 0.652 360-degree feedback
+DROP 0.763 HD DVD (new candidate)
+PENDING 0.647 Braun (company)
+PENDING 0.691 Newegg
+PENDING 0.658 Zibellino
+PENDING 0.626 Hazards Campaign
+PENDING 0.599 Weightlessness
+PENDING 0.656 WagJag
+PENDING 0.672 Digibox
+PENDING 0.645 Flip Video
+PENDING 0.549 Combat of the Thirty
+PENDING 0.689 Cha chaan teng
+PENDING 0.631 Omunanansi
+PENDING 0.682 Shoe polish
+PENDING 0.653 Social shopping
+PENDING 0.687 Cup plate
+PENDING 0.672 Red velvet cake
+PENDING 0.567 Duluth pack
+PENDING 0.668 Wowcher
+PENDING 0.553 International Marine Contractors Association
+PENDING 0.658 Chessie (sea monster)
+PENDING 0.673 Great Tea Race of 1866
+PENDING 0.647 Sariwangi
+PENDING 0.577 2012 phenomenon
+PENDING 0.640 Love Tester
+PENDING 0.648 Club Nintendo
+PENDING 0.576 General Butt Naked
+PENDING 0.618 Next Jump
+PENDING 0.644 Prada
+PENDING 0.616 Apple TV (device)
+PENDING 0.640 Lite-Brite
+PENDING 0.674 Satchel
+PENDING 0.660 Pepsi Number Fever
+PENDING 0.611 Samovar
+PENDING 0.612 Brionvega
+PENDING 0.636 Hidesign
+PENDING 0.597 Unidentified flying object
+PENDING 0.658 Anasyrma
+PENDING 0.642 Nike, Inc.
+DROP 0.798 DVD (new candidate)
+PENDING 0.639 Ensogo
+candidates 900, resolved with a real story 150, added 0, waiting for a question 249, bank size 79
