@@ -1,16 +1,16 @@
-KEEP 0.603 Rubber glove ~ Plastic wrap
-DROP 0.810 Breakfast ~ Breakfast importance
-KEEP 0.570 Yoga mat ~ Lululemon
-DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.596 Fermentation in food processing ~ Orange juice
+KEEP 0.605 Brand loyalty ~ Consumerism
+KEEP 0.493 Puff, the Magic Dragon ~ Easter Bunny
+KEEP 0.580 420 (cannabis culture) ~ Dress code
 KEEP 0.584 Whole wheat bread ~ Breakfast importance
-KEEP 0.594 Almond milk ~ Got Milk?
-DROP 0.638 Raw foodism ~ Organic food
-KEEP 0.557 Coffee roasting ~ Nespresso
+KEEP 0.553 S&H Green Stamps ~ Shopping cart
 KEEP 0.566 Tooth fairy ~ Easter Bunny
-KEEP 0.567 Post-it note ~ Plastic wrap
-KEEP 0.604 Instant coffee ~ Nespresso
-DROP 0.638 Email ~ Gmail
-KEEP 0.527 Noise-cancelling headphones ~ Deodorant
-DROP 0.652 Snack ~ Calorie
-KEEP 0.555 Hair conditioner ~ Deodorant
-kept 10 of 15 (limit 3, threshold 0.62)
+KEEP 0.562 Club Nintendo ~ Monopoly (game)
+KEEP 0.601 Price-based selling ~ impulse buying
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.588 Buy now, pay later ~ impulse buying
+KEEP 0.570 Absinthe ~ Spirulina (dietary supplement)
+KEEP 0.580 Rabbit's foot ~ Easter Bunny
+KEEP 0.574 Fast food ~ Calorie
+KEEP 0.565 Cashless society ~ Consumerism
+kept 14 of 15 (limit 3, threshold 0.62)
