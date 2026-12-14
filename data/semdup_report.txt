@@ -1,14 +1,16 @@
-KEEP 0.496 Vaccines and autism ~ Listerine
-KEEP 0.584 Whole wheat bread ~ Breakfast importance
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-DROP 0.627 Infant formula ~ Got Milk?
-DROP 0.625 Air freshener ~ Deodorant
-DROP 0.810 Breakfast ~ Breakfast importance
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.505 Mentorship ~ Brainstorming
-KEEP 0.556 Bullet journal ~ Brainstorming
-KEEP 0.526 Massage ~ Breakfast importance
-KEEP 0.609 Fat content of milk ~ Got Milk?
+DROP 0.631 Lottery ~ Monopoly (game)
 KEEP 0.588 Buy now, pay later ~ impulse buying
-DROP 0.627 Gatorade ~ Diet soda
-kept 7 of 13 (limit 3, threshold 0.62)
+DROP 0.638 Email ~ Gmail
+DROP 0.681 Smoothie ~ Orange juice
+DROP 0.703 Convection oven ~ Microwave oven
+DROP 0.671 Sugar substitute ~ Calorie
+KEEP 0.584 Whole wheat bread ~ Breakfast importance
+KEEP 0.601 Mug ~ 8 Glasses Water
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+KEEP 0.505 Mentorship ~ Brainstorming
+DROP 0.680 Low sodium diet ~ Diet soda
+KEEP 0.556 Bullet journal ~ Brainstorming
+DROP 0.652 Snack ~ Calorie
+KEEP 0.588 Green tea ~ Tea bag
+DROP 0.632 Tea (meal) ~ Breakfast importance
+kept 6 of 15 (limit 3, threshold 0.62)
