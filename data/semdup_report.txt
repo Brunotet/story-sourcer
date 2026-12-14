@@ -1,16 +1,16 @@
-KEEP 0.556 Bullet journal ~ Brainstorming
-DROP 0.671 Sugar substitute ~ Calorie
-KEEP 0.592 Spirulina (dietary supplement) ~ Carrot
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-KEEP 0.601 Price-based selling ~ impulse buying
-KEEP 0.609 Fat content of milk ~ Got Milk?
-KEEP 0.574 Fast food ~ Calorie
-KEEP 0.552 Set-top box ~ Universal Product Code
-KEEP 0.605 Brand loyalty ~ Consumerism
-DROP 0.680 Low sodium diet ~ Diet soda
-DROP 0.625 Air freshener ~ Deodorant
-DROP 0.638 Raw foodism ~ Organic food
-KEEP 0.555 Hair conditioner ~ Deodorant
+KEEP 0.603 Rubber glove ~ Plastic wrap
+DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.570 Yoga mat ~ Lululemon
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.584 Whole wheat bread ~ Breakfast importance
 KEEP 0.594 Almond milk ~ Got Milk?
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-kept 9 of 15 (limit 3, threshold 0.62)
+DROP 0.638 Raw foodism ~ Organic food
+KEEP 0.557 Coffee roasting ~ Nespresso
+KEEP 0.566 Tooth fairy ~ Easter Bunny
+KEEP 0.567 Post-it note ~ Plastic wrap
+KEEP 0.604 Instant coffee ~ Nespresso
+DROP 0.638 Email ~ Gmail
+KEEP 0.527 Noise-cancelling headphones ~ Deodorant
+DROP 0.652 Snack ~ Calorie
+KEEP 0.555 Hair conditioner ~ Deodorant
+kept 10 of 15 (limit 3, threshold 0.62)
