@@ -1,7 +1,7 @@
 name: refill-bank
 on:
   schedule:
-    - cron: "40 2 * * *"       # every day: adds up to 50 new topics from Wikipedia's misconception lists, no n8n needed
+    - cron: "10 0 * * *"       # every day: finds fresh topic candidates on Wikipedia's misconception lists; the n8n refill (03:00) writes their questions
   workflow_dispatch:
     inputs:
       cands_b64:
@@ -27,14 +27,8 @@ on:
         required: false
         default: "50"
         type: string
-      llm_test:
-        description: "1 = only test the question-writing model and stop"
-        required: false
-        default: "0"
-        type: string
 permissions:
   contents: write
-  models: read
 concurrency:
   group: refill-bank
   cancel-in-progress: false
@@ -49,7 +43,6 @@ jobs:
       THRESHOLD: ${{ inputs.threshold || '0.70' }}
       MAXADD: ${{ inputs.maxadd || '50' }}
       GITHUB_TOKEN: ${{ github.token }}
-      LLM_TEST: ${{ inputs.llm_test || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -62,6 +55,6 @@ jobs:
         run: |
           git config user.name "story-sourcer-bot"
           git config user.email "actions@github.com"
-          git add data/topics.json data/refill_report.txt data/seen.json
+          git add data/topics.json data/refill_report.txt data/seen.json data/pending_topics.json
           git diff --quiet --cached || git commit -m "Refill topic bank"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && break || sleep 5; done

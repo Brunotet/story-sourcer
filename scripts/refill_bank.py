@@ -4,38 +4,6 @@ from semdup import _embed
 import numpy as np
 UA = {"User-Agent": "story-sourcer-refill/1.1 (https://github.com/Brunotet/story-sourcer; automated topic bank refill)"}
 API = "https://en.wikipedia.org/w/api.php"
-# questions for the Wikipedia-sourced survivors: GitHub Models (free, uses the workflow token); template if it is unavailable
-def ask_llm(batch):
-    body = {"model": os.environ.get("LLM_MODEL", "openai/gpt-4.1-mini"), "temperature": 0.4, "messages": [
-        {"role": "system", "content": "You write video-topic questions. Reply with JSON only."},
-        {"role": "user", "content": "Each item is a Wikipedia article title plus a line from the list of common misconceptions that mentions it. "
-         "For each item write ONE question about the FALSE everyday belief (never the correction), at most 110 characters, plain words, starting with "
-         "'Why do people believe' or 'Where did the idea that' or 'How did'. Keep the belief specific and widely held. "
-         "If the item is not really a widely held belief, use q = ''. Return a JSON array [{\"i\":0,\"q\":\"...\"}].\n\n"
-         + json.dumps([{"i": i, "title": x["title"], "line": x["claim"][:300]} for i, x in enumerate(batch)], ensure_ascii=False)}]}
-    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
-                                 headers={"Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", ""), "Content-Type": "application/json",
-                                          "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
-    try:
-        resp = urllib.request.urlopen(req, timeout=90)
-        raw = resp.read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        raise RuntimeError("HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:160]))
-    try:
-        txt = json.loads(raw)["choices"][0]["message"]["content"] or ""
-    except Exception:
-        raise RuntimeError("bad reply: status %s url %s type %s body %s" % (resp.status, resp.geturl(), resp.headers.get("content-type"), raw[:160]))
-    m = re.search(r"\[.*\]", txt, re.S)
-    if not m:
-        raise RuntimeError("no json in: " + txt[:160])
-    return {int(r["i"]): str(r.get("q", "")).strip() for r in json.loads(m.group(0))}
-
-if os.environ.get("LLM_TEST") == "1":
-    try:
-        print(ask_llm([{"title": "Fortune cookie", "claim": "Fortune cookies originated in China."}, {"title": "Napoleon", "claim": "Napoleon was not unusually short."}]))
-    except Exception as e:
-        print("LLM-TEST-ERR", e)
-    sys.exit(0)
 T0 = time.time()
 try:
     cands = json.loads(base64.b64decode(os.environ.get("CANDS_B64", "") or "W10=").decode())
@@ -47,7 +15,7 @@ try:
 except Exception:
     SEEN = set()
 SEEN |= {h.lower() for h in history}
-GENERATE = os.environ.get("GENERATE", "1") == "1"
+GENERATE = os.environ.get("GENERATE", "0" if cands else "1") == "1"   # a run that brings its own candidates (n8n) does not generate more
 # bank titles that were added by mistake (wrong Wikipedia match) are removed on every run
 BAD_TITLES = {"colgate university", "mountaineering", "casper (film)", "neomycin/polymyxin b/bacitracin"}
 try:
@@ -56,6 +24,15 @@ except Exception:
     BLOCKED = set()
 remove = set(r.strip().lower() for r in os.environ.get("REMOVE", "").split("|") if r.strip()) | BAD_TITLES | BLOCKED
 bank = [b for b in json.load(open("data/topics.json")) if b["title"].lower() not in remove]
+# topics that were added without a real question (template text) go back to the pending list: the n8n step writes the question
+TEMPLATE_Q = re.compile(r"^Why do people believe the common myths about ")
+moved = [b for b in bank if TEMPLATE_Q.match(b.get("q", ""))]
+bank = [b for b in bank if not TEMPLATE_Q.match(b.get("q", ""))]
+try:
+    PENDING = json.load(open("data/pending_topics.json"))
+except Exception:
+    PENDING = []
+PENDING = [{"title": b["title"], "claim": ""} for b in moved] + PENDING
 THR = float(os.environ.get("THRESHOLD", "0.62"))
 MAXADD = int(os.environ.get("MAXADD", "120"))
 # the bank never grows past this size (keeps the dedupe step fast and the file small); it only refills when there is room
@@ -193,32 +170,12 @@ for c in cands:
     checked.append({"title": canon, "q": q, "claim": c.get("claim", ""), "ex": ex[:300]})
     seen.add(canon.lower())
 
-need = [c for c in checked if not c["q"]]
-llm_ok = 0
-for i in range(0, len(need), 20):
-    batch = need[i:i + 20]
-    try:
-        res = ask_llm(batch)
-        for j, c in enumerate(batch):
-            qq = res.get(j, "")
-            if qq and len(qq) <= 140:
-                c["q"] = qq
-                llm_ok += 1
-            elif j in res:
-                c["q"] = "-"          # model said: not a real belief
-    except Exception as e:
-        report.append("LLM-ERR " + str(e)[:100])
-    time.sleep(5)
-for c in need:
-    if not c["q"]:
-        c["q"] = "Why do people believe the common myths about %s?" % c["title"]
-checked = [c for c in checked if c["q"] != "-"]
-report.append("questions written by the model: %d of %d" % (llm_ok, len(need)))
+# n8n candidates (they come with a question written by the model) are added to the bank; Wikipedia-sourced ones have no question yet:
+# they wait in data/pending_topics.json, where the n8n step judges them (everyday belief or not) and writes the question
 for c in checked:
-    c["text"] = c["title"] + ". " + c["q"] + " " + c.pop("ex", "")
-    c.pop("claim", None)
+    c["text"] = c["title"] + ". " + (c["q"] or c.get("claim", "")[:200]) + " " + c.get("ex", "")
 base_texts = [b["title"] + ". " + b["q"] for b in bank] + history
-accepted = []
+accepted, fresh_pending = [], []
 if checked:
     vc = _embed([c["text"] for c in checked])
     vb = _embed(base_texts) if base_texts else None
@@ -230,15 +187,29 @@ if checked:
         if sc >= THR:
             report.append("DROP %.3f %s (%s)" % (sc, c["title"], "history/bank" if sb >= sk else "new candidate"))
             continue
-        accepted.append({"q": c["q"], "title": c["title"]})
+        if c["q"]:
+            if len(accepted) >= MAXADD:
+                continue
+            accepted.append({"q": c["q"], "title": c["title"]})
+            report.append("KEEP %.3f %s" % (sc, c["title"]))
+        else:
+            fresh_pending.append({"title": c["title"], "claim": c.get("claim", "")[:300], "about": c.get("ex", "")[:160]})
+            report.append("PENDING %.3f %s" % (sc, c["title"]))
         kept.append(vc[i])
-        report.append("KEEP %.3f %s" % (sc, c["title"]))
-        if len(accepted) >= MAXADD:
-            break
+# pending list: new Wikipedia candidates first, minus everything that is in the bank now; capped so the file stays small
+taken = {b["title"].lower() for b in bank + accepted}
+PENDING = [x for x in fresh_pending + PENDING if x["title"].lower() not in taken]
+seen_p, uniq = set(), []
+for x in PENDING:
+    if x["title"].lower() not in seen_p:
+        seen_p.add(x["title"].lower())
+        uniq.append(x)
+PENDING = uniq[:400]
+json.dump(PENDING, open("data/pending_topics.json", "w"), indent=0, ensure_ascii=False)
 bank2 = bank + accepted
 json.dump(bank2, open("data/topics.json", "w"), indent=2, ensure_ascii=False)
 # seen.json only holds titles (a few KB per thousand); it is what stops a topic from being offered, dropped and offered again forever
 SEEN |= {b["title"].lower() for b in bank2}
 json.dump(sorted(SEEN)[-20000:], open("data/seen.json", "w"), indent=0, ensure_ascii=False)
-open("data/refill_report.txt", "w").write(chr(10).join(report) + chr(10) + "candidates %d, resolved with a real story %d, added %d, bank size %d" % (len(cands), len(checked), len(accepted), len(bank2)) + chr(10))
+open("data/refill_report.txt", "w").write(chr(10).join(report) + chr(10) + "candidates %d, resolved with a real story %d, added %d, waiting for a question %d, bank size %d" % (len(cands), len(checked), len(accepted), len(PENDING), len(bank2)) + chr(10))
 print(chr(10).join(report))
