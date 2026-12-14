@@ -24,7 +24,7 @@ def ask_llm(batch):
     try:
         txt = json.loads(raw)["choices"][0]["message"]["content"] or ""
     except Exception:
-        raise RuntimeError("bad reply: " + raw[:160])
+        raise RuntimeError("bad reply: status %s url %s type %s body %s" % (resp.status, resp.geturl(), resp.headers.get("content-type"), raw[:160]))
     m = re.search(r"\[.*\]", txt, re.S)
     if not m:
         raise RuntimeError("no json in: " + txt[:160])
