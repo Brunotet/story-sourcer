@@ -1,16 +1,16 @@
-DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.570 Yoga mat ~ Lululemon
-KEEP 0.609 Fat content of milk ~ Got Milk?
-KEEP 0.525 Wind turbine ~ Carbon footprint
-KEEP 0.569 Fortune cookie ~ Breakfast importance
-KEEP 0.565 Cashless society ~ Consumerism
-DROP 0.681 Smoothie ~ Orange juice
-KEEP 0.570 Absinthe ~ Spirulina (dietary supplement)
-KEEP 0.566 Instant noodles ~ Breakfast importance
-KEEP 0.545 Pencil ~ Break (work)
-KEEP 0.605 Coupon ~ Brand loyalty
-KEEP 0.557 Coffee roasting ~ Nespresso
-KEEP 0.584 Whole wheat bread ~ Breakfast importance
-DROP 0.625 Air freshener ~ Deodorant
 KEEP 0.553 S&H Green Stamps ~ Shopping cart
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.566 Tooth fairy ~ Easter Bunny
+DROP 0.810 Breakfast ~ Breakfast importance
+DROP 0.632 Tea (meal) ~ Breakfast importance
+KEEP 0.527 Noise-cancelling headphones ~ Deodorant
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.560 Subscription box ~ Universal Product Code
+KEEP 0.604 Instant coffee ~ Nespresso
+DROP 0.627 Infant formula ~ Got Milk?
+DROP 0.652 Snack ~ Calorie
+KEEP 0.615 Medium-chain triglyceride ~ Calorie
+KEEP 0.557 Coffee roasting ~ Nespresso
+KEEP 0.588 Green tea ~ Tea bag
+DROP 0.703 Convection oven ~ Microwave oven
+KEEP 0.512 Comic Relief ~ Disposable diapers
+kept 9 of 15 (limit 3, threshold 0.62)
