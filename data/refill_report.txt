@@ -1,152 +1,311 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, burt's bees, buy now pay later, calvin klein, campbell's soup cans, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, salt, shampoo, shaving, sleep number, smartwatch, special edition, swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, water ionizer, wedding registry, wells fargo, whiteboard, youtube, zoom (software)
-NO-STORY Reactive hypoglycemia (0 markers)
-SKIP-DUP-CANON Protein supplement
-NO-STORY Multivitamin (2 markers)
-NO-WIKI Cold shower
-SKIP-DUP-CANON Fat content of milk
-SKIP-DUP-CANON Detoxification (alternative medicine)
-SKIP-DUP-CANON Organic food
-SKIP-DUP-TITLE Breakfast cereal
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-STORY Vitamin C (2 markers)
-NO-STORY Egg white (0 markers)
-NO-WIKI Zero‑calorie sweetener
-NO-WIKI Low‑carb diet
-NO-STORY Meal preparation (1 markers)
-SKIP-DUP-TITLE Kombucha
-SKIP-DUP-TITLE Protein bar
-NO-WIKI Meal replacement shake
-NO-STORY Fasting (2 markers)
-NO-WIKI Low‑sodium soy sauce
-NO-WIKI Energy bar
-NO-STORY Pungency (1 markers)
-NO-WIKI Detox water
-NO-WIKI Sugar hyperactivity
-NO-STORY Joint cracking (0 markers)
-NO-WIKI Shaving thicker hair
-NO-WIKI Eight glasses water
-NO-WIKI Cold flu cure
-NO-WIKI Egg cholesterol
-NO-WIKI Detox diets
-NO-WIKI Hair growth vitamins
-NO-WIKI Cold shower immunity
-NO-WIKI Hand sanitizer safety
-NO-WIKI Vitamin C colds
-NO-WIKI Organic pesticide free
-NO-WIKI Spicy sweat
-NO-WIKI Chocolate causes acne
-NO-WIKI Coffee dehydrates
-NO-WIKI Sunscreen vitamin D
-NO-WIKI Milk calcium
-NO-WIKI Carbs cause weight gain
-NO-WIKI Low-fat foods
-NO-WIKI Fast food obesity
-NO-WIKI Tea stains teeth
-NO-WIKI Alcohol hydrates
-NO-WIKI Flu shot causes flu
-NO-WIKI Eating late weight gain
-NO-WIKI Sugar free weight loss
-NO-WIKI Bottled water purity
-NO-WIKI Gluten intolerance myth
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Artificial sweetener safety
-NO-WIKI Soda empties bones
-NO-WIKI Morning coffee metabolism
-NO-WIKI Hand dryer germs
-NO-WIKI Probiotic health
-NO-STORY Sugar (0 markers)
-SKIP-DUP-TITLE Breakfast
-NO-STORY Red meat (2 markers)
-NO-STORY Milk (1 markers)
-SKIP-DUP-TITLE Organic food
-NO-STORY Low-fat diet (1 markers)
-NO-STORY Hand sanitizer (1 markers)
-SKIP-DUP-CANON Seat belt
-NO-STORY Vaccination (2 markers)
-SKIP-DUP-CANON Credit score
-NO-WIKI Cash back
-SKIP-DUP-CANON Free shipping
-SKIP-DUP-CANON Loyalty program
-NO-WIKI Coupon clipping
-SKIP-DUP-CANON Black Friday (shopping)
-NO-WIKI Seasonal sales
-NO-WIKI Multitasking
-NO-STORY Power nap (2 markers)
-NO-WIKI Open office
-NO-STORY Standing desk (0 markers)
-SKIP-DUP-TITLE Brainstorming
-NO-STORY Procrastination (1 markers)
-NO-STORY Meeting (1 markers)
-SKIP-DUP-CANON Remote work
-NO-STORY Break (work) (0 markers)
-NO-STORY Water dispenser (2 markers)
-NO-STORY Overtime (0 markers)
-NO-TOPIC The To Do List (page is not a brand, product or belief)
-NO-STORY Goal setting (1 markers)
-SKIP-DUP-TITLE Coffee break
-NO-STORY Lark (person) (1 markers)
-NO-WIKI Weekly report
-NO-WIKI Office happy hour
-NO-STORY Team building (0 markers)
-NO-WIKI Lunch meeting
-NO-WIKI Time tracker
-NO-STORY Work–life balance (1 markers)
-NO-WIKI Inbox zero
-NO-WIKI Coffee refill
-NO-WIKI Weekly sprint
-NO-WIKI Office plant
-NO-WIKI Coffee aroma
-NO-STORY Birthday cake (2 markers)
-NO-WIKI White wedding dress
-NO-STORY Four-leaf clover (2 markers)
-NO-WIKI Saying "break a leg"
-NO-STORY Knocking on wood (2 markers)
-NO-STORY Crossed fingers (0 markers)
-NO-WIKI Throwing rice at weddings
-NO-WIKI Wedding cake cutting
-NO-WIKI First foot in a new house
-NO-STORY New Year's resolution (2 markers)
-NO-WIKI Black cat crossing path
-NO-WIKI Opening an umbrella indoors
-NO-WIKI Lucky number 7
-NO-WIKI Throwing coins in a fountain
-NO-WIKI Saying "bless you"
-NO-WIKI Knocking on a door twice
-NO-WIKI Wearing red on New Year’s Day
-NO-WIKI First bite of cake
-NO-WIKI Putting shoes on a table
-NO-WIKI Leaving a seat empty for the dead
-NO-WIKI Giving knives as gifts
-NO-WIKI Throwing bread over shoulder
-NO-WIKI Saying "breakfast is the most important meal"
-NO-WIKI Wearing shoes inside the house
-NO-WIKI Avoiding the number 13
-NO-WIKI Leaving the lights on for newborns
-NO-WIKI First milk for a baby
-NO-WIKI Saying "good luck" instead of "break a leg"
-NO-STORY Allspice (1 markers)
-DROP 0.721 Energy drink (history/bank)
-KEEP 0.638 Instant coffee
-KEEP 0.690 Almond milk
-DROP 0.734 Juice (history/bank)
-KEEP 0.668 Snack
-KEEP 0.686 Flavoring
-KEEP 0.672 Sugar substitute
-KEEP 0.635 Green tea
-KEEP 0.680 Smoothie
-DROP 0.803 Diet soft drink (history/bank)
-DROP 0.771 Coffee (new candidate)
-KEEP 0.662 Fast food
-KEEP 0.650 Sunscreen
-KEEP 0.651 Cashless society
-DROP 0.822 Impulse purchase (history/bank)
-KEEP 0.672 Price-based selling
-KEEP 0.587 Extended warranty
-KEEP 0.640 Email
-KEEP 0.655 Mug
-KEEP 0.615 Post-it note
-KEEP 0.694 Rabbit's foot
-KEEP 0.616 Friday the 13th
-KEEP 0.686 Spilling salt
-KEEP 0.617 Fortune cookie
-candidates 150, resolved with a real story 24, added 19, bank size 62
+removed from bank: airline meal, band-aid, blue light (unit), buy now pay later, casper (film), chewing gum, cold medicine, cold pizza, colgate university, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, meal kit, meditation, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, protein supplement, remote work, salt, shampoo, shaving, smartwatch, timeblocking, timesheet, trans fat, vacuum flask, water ionizer, wedding registry
+wiki lists: 6 pages, 439 entries, 928 fresh candidate titles
+NO-STORY Housewife (1 markers)
+NO-STORY Women in the workforce (1 markers)
+NO-STORY Edo period (2 markers)
+NO-STORY Invasion of Poland (2 markers)
+NO-TOPIC Pacu (page is not a brand, product or belief)
+NO-STORY Richter scale (0 markers)
+NO-STORY Death of Wolfgang Amadeus Mozart (2 markers)
+NO-WIKI Capotain
+NO-STORY Earthquake (1 markers)
+NO-STORY Democracy (1 markers)
+NO-STORY Polish cavalry (2 markers)
+NO-STORY Alexander Cumming (2 markers)
+NO-STORY Mahatma Gandhi (2 markers)
+NO-STORY Trap (plumbing) (1 markers)
+NO-TOPIC Cooperstown, New York (page is not a brand, product or belief)
+NO-STORY Modified Mercalli intensity scale (0 markers)
+NO-TOPIC White Wilderness (film) (page is not a brand, product or belief)
+NO-STORY Antonio Salieri (1 markers)
+NO-STORY Wolfgang Amadeus Mozart (1 markers)
+NO-STORY Øresund (0 markers)
+NO-STORY Assassination of Archduke Franz Ferdinand (1 markers)
+NO-STORY Shouting fire in a crowded theater (2 markers)
+NO-STORY Conversion to Christianity (1 markers)
+NO-STORY Book of Leviticus (1 markers)
+NO-STORY Tzaraath (0 markers)
+NO-STORY Neurotoxicity (0 markers)
+NO-STORY Chi Rho (2 markers)
+NO-STORY Hallucinogen (1 markers)
+NO-STORY Lisp (2 markers)
+NO-STORY Dogma (1 markers)
+NO-STORY Immaculate Conception (2 markers)
+NO-TOPIC Wedding Crashers (page is not a brand, product or belief)
+NO-STORY Antimony trichloride (1 markers)
+NO-TOPIC Echinacea (page is not a brand, product or belief)
+NO-STORY Christian Petzold (composer) (0 markers)
+NO-STORY Gavrilo Princip (1 markers)
+NO-STORY Egyptian pyramids (1 markers)
+NO-STORY Gull (0 markers)
+NO-STORY Names of Iceland (1 markers)
+NO-STORY Seven deadly sins (2 markers)
+NO-STORY Herodotus (2 markers)
+NO-STORY François Vatel (2 markers)
+NO-STORY Phonological history of Spanish coronal fricatives (2 markers)
+NO-STORY Minuets in G major and G minor (1 markers)
+NO-STORY Chi (letter) (0 markers)
+NO-STORY Sagas of Icelanders (1 markers)
+NO-STORY Revelation (1 markers)
+NO-STORY Abiogenesis (0 markers)
+NO-STORY Inflammation (2 markers)
+NO-STORY Leprosy (0 markers)
+NO-STORY Taj Mahal (1 markers)
+NO-STORY Legal opinion (2 markers)
+NO-STORY Tartar sauce (1 markers)
+NO-STORY Rambo (franchise) (1 markers)
+NO-STORY Style guide (1 markers)
+NO-STORY Red-tailed hawk (0 markers)
+NO-STORY Bald eagle (0 markers)
+NO-STORY Steak tartare (2 markers)
+NO-STORY Rule of thumb (0 markers)
+NO-STORY List of emperors of the Mughal Empire (2 markers)
+NO-STORY Missionary position (1 markers)
+NO-STORY Pope Gregory I (2 markers)
+NO-STORY The War of the Worlds (1938 radio drama) (1 markers)
+NO-STORY Château de Chantilly (1 markers)
+NO-STORY Marco Polo (1 markers)
+NO-STORY Columbidae (0 markers)
+NO-STORY Dodo (2 markers)
+NO-STORY First Council of Nicaea (1 markers)
+NO-STORY Charles H. Kahn (0 markers)
+NO-STORY Pterosaur (2 markers)
+NO-STORY Aerobic organism (0 markers)
+NO-STORY The Sound of Music (1 markers)
+NO-STORY Frederick Muhlenberg (0 markers)
+NO-STORY Muhlenberg legend (2 markers)
+NO-STORY James Watt (2 markers)
+NO-STORY Mary Magdalene (2 markers)
+NO-STORY Public bathing (2 markers)
+NO-STORY Regurgitation (digestion) (0 markers)
+NO-STORY Teleprinter (1 markers)
+NO-STORY Urethra (0 markers)
+NO-STORY Potassium cyanide (1 markers)
+NO-STORY Quicksand (1 markers)
+NO-STORY Fair coin (2 markers)
+NO-TOPIC Bee Movie (page is not a brand, product or belief)
+NO-STORY Big Bang (0 markers)
+NO-STORY Avemetatarsalia (1 markers)
+NO-STORY Luddites (2 markers)
+NO-STORY Mammal (2 markers)
+NO-STORY Minute Waltz (1 markers)
+NO-STORY Mexican–American War (2 markers)
+NO-STORY Joseph Swan (2 markers)
+NO-STORY Roman sculpture (2 markers)
+NO-STORY White power skinhead (1 markers)
+NO-STORY Hunt–Lenox Globe (1 markers)
+NO-STORY Here be dragons (2 markers)
+NO-STORY Independence (probability theory) (0 markers)
+NO-STORY California Penal Code (1 markers)
+NO-STORY Marcel Proust (0 markers)
+NO-STORY Volcanic pipe (0 markers)
+NO-STORY Bulldog (2 markers)
+NO-STORY Minute (1 markers)
+NO-STORY Languages of the United States (0 markers)
+NO-STORY Development of the New Testament canon (1 markers)
+NO-STORY Moral panic (1 markers)
+NO-STORY Geocentrism (1 markers)
+NO-STORY May you live in interesting times (2 markers)
+NO-STORY Negative feedback (1 markers)
+NO-STORY Chaos theory (1 markers)
+NO-STORY Coriolis force (1 markers)
+NO-STORY Assassination of Julius Caesar (1 markers)
+NO-STORY Fever (0 markers)
+NO-WIKI Giant dog breeds
+NO-STORY Curse of the pharaohs (2 markers)
+NO-STORY Aptronym (2 markers)
+NO-STORY Mongolian barbecue (2 markers)
+NO-STORY Moscow–Washington hotline (1 markers)
+NO-STORY Ulama (2 markers)
+NO-STORY Flatulence (0 markers)
+NO-STORY Hippocratic Oath (2 markers)
+NO-TOPIC Ben-Hur (1959 film) (page is not a brand, product or belief)
+NO-STORY Miasma theory (2 markers)
+NO-STORY Guappo (1 markers)
+NO-STORY Lateralization of brain function (0 markers)
+NO-STORY Back-formation (1 markers)
+NO-STORY Ellis Island (1 markers)
+NO-STORY Great Chicago Fire (2 markers)
+NO-STORY Mantle convection (0 markers)
+NO-STORY Most recent common ancestor (1 markers)
+NO-STORY Febrile seizure (0 markers)
+NO-STORY Anointing of Jesus (1 markers)
+NO-STORY Dead zone (ecology) (0 markers)
+NO-STORY Internal structure of Earth (0 markers)
+NO-STORY Bamboo (0 markers)
+NO-STORY Rayleigh number (0 markers)
+NO-STORY Jimi Hendrix (2 markers)
+NO-STORY Feng Menglong (2 markers)
+NO-STORY Color blindness (0 markers)
+NO-STORY Date of the birth of Jesus (1 markers)
+NO-STORY Thomas Newcomen (2 markers)
+NO-STORY Greek to me (2 markers)
+NO-STORY San Rafael High School (0 markers)
+NO-STORY Ellis Island Special (2 markers)
+NO-TOPIC Kazaam (page is not a brand, product or belief)
+NO-STORY Inflection point (0 markers)
+NO-STORY Common Era (2 markers)
+NO-STORY Edelweiss (song) (2 markers)
+NO-STORY Postpartum period (0 markers)
+NO-STORY Population growth (0 markers)
+NO-STORY Incapacitating agent (1 markers)
+NO-STORY Human overpopulation (2 markers)
+NO-STORY Mary of Bethany (2 markers)
+NO-STORY Severe combined immunodeficiency (0 markers)
+NO-STORY Catherine O'Leary (2 markers)
+NO-STORY Rossby number (0 markers)
+NO-STORY Golden ratio (1 markers)
+NO-STORY Dominance hierarchy (1 markers)
+NO-STORY Life expectancy (1 markers)
+NO-STORY Plague doctor costume (2 markers)
+NO-STORY Dandruff (0 markers)
+NO-STORY Randomness (1 markers)
+NO-STORY Gringo (2 markers)
+NO-STORY Miss America protest (2 markers)
+NO-STORY Cosmogony (1 markers)
+NO-STORY Redskin (subculture) (1 markers)
+NO-STORY Neuron (0 markers)
+NO-STORY Fatwa (1 markers)
+NO-STORY Newcomen atmospheric engine (1 markers)
+NO-STORY In Search of Lost Time (1 markers)
+NO-STORY False memory (0 markers)
+NO-STORY Opisthokont (0 markers)
+NO-STORY Hematopoietic stem cell transplantation (0 markers)
+NO-STORY Coprolalia (1 markers)
+SKIP-DUP-TITLE Thomas Edison
+NO-STORY Lead (1 markers)
+NO-STORY Apollo program (2 markers)
+NO-STORY Synapsida (1 markers)
+NO-STORY Production set (1 markers)
+NO-STORY Base rate fallacy (0 markers)
+NO-STORY Malware (1 markers)
+NO-STORY Last words of Julius Caesar (2 markers)
+NO-STORY Schizophrenia (0 markers)
+NO-STORY Nicolaus Copernicus (0 markers)
+NO-STORY Dimetrodon (2 markers)
+NO-STORY Ancient Greek sculpture (2 markers)
+NO-STORY Draft-card burning (0 markers)
+NO-STORY Tourette syndrome (1 markers)
+NO-STORY Apollo 11 (1 markers)
+NO-WIKI Terminal hair
+NO-STORY Stocks (1 markers)
+NO-STORY Hernán Cortés (2 markers)
+NO-STORY Nativity of Jesus (2 markers)
+NO-STORY Candiru (fish) (2 markers)
+NO-STORY Parthenon (2 markers)
+NO-STORY Quarantine (2 markers)
+NO-STORY Lump of labour fallacy (0 markers)
+NO-STORY John F. Kennedy (2 markers)
+NO-STORY Wop (0 markers)
+NO-STORY Et tu, Brute? (2 markers)
+NO-STORY Galley (1 markers)
+NO-STORY Kremlin (2 markers)
+NO-STORY Primum non nocere (2 markers)
+NO-STORY Sharia (2 markers)
+NO-STORY Uncontrolled decompression (0 markers)
+NO-STORY Pteropodidae (1 markers)
+NO-STORY Sharks Don't Get Cancer (2 markers)
+NO-STORY Thirteenth Amendment to the United States Constitution (1 markers)
+NO-STORY Monosodium glutamate (2 markers)
+NO-STORY Ernest Rupolo (0 markers)
+NO-STORY Rust (1 markers)
+NO-STORY Tetrapod (0 markers)
+NO-STORY Swimming pool (2 markers)
+NO-STORY Hymen (1 markers)
+NO-STORY Carthage (2 markers)
+NO-STORY Thunder (0 markers)
+NO-STORY P-value (0 markers)
+NO-STORY Nuclear power (0 markers)
+NO-STORY Disappearing blonde gene (1 markers)
+NO-STORY Olfactory fatigue (1 markers)
+NO-STORY Mosasaur (0 markers)
+NO-STORY Eye strain (0 markers)
+NO-STORY Autonomic nervous system (0 markers)
+NO-STORY Dragon Quest (2 markers)
+NO-STORY Minoan civilization (2 markers)
+NO-STORY Drinking water (1 markers)
+NO-STORY In the Air Tonight (1 markers)
+NO-STORY Chemtrail conspiracy theory (2 markers)
+NO-STORY Tuberculosis (1 markers)
+NO-STORY Lactic acid (2 markers)
+NO-WIKI Hipposudoric acid
+NO-STORY Speed of light (1 markers)
+NO-STORY Heavy metals (1 markers)
+NO-STORY Parasitoid wasp (0 markers)
+NO-STORY Extreme poverty (1 markers)
+NO-STORY Giles Corey (0 markers)
+NO-STORY Dinosaur (2 markers)
+NO-STORY Vernacular (2 markers)
+NO-STORY Bicycle and motorcycle geometry (1 markers)
+NO-STORY Sputum (0 markers)
+NO-STORY Deferred adjudication (0 markers)
+NO-STORY Human penis size (0 markers)
+LLM-ERR Expecting value: line 1 column 1 (char 0)
+LLM-ERR Expecting value: line 1 column 1 (char 0)
+LLM-ERR Expecting value: line 1 column 1 (char 0)
+LLM-ERR Expecting value: line 1 column 1 (char 0)
+LLM-ERR Expecting value: line 1 column 1 (char 0)
+LLM-ERR Expecting value: line 1 column 1 (char 0)
+LLM-ERR Expecting value: line 1 column 1 (char 0)
+LLM-ERR Expecting value: line 1 column 1 (char 0)
+questions written by the model: 0 of 150
+KEEP 0.566 George Speck
+KEEP 0.544 Cornelius Vanderbilt
+KEEP 0.523 Gender roles in agriculture
+KEEP 0.545 Ninja
+KEEP 0.574 The Coca-Cola Company
+KEEP 0.574 Doubleday myth
+KEEP 0.619 Bowler hat
+KEEP 0.563 Pilgrims (Plymouth Colony)
+KEEP 0.576 Nuclear Gandhi
+KEEP 0.591 Thomas Crapper
+DROP 0.700 Cowboy hat (new candidate)
+KEEP 0.610 Fan death
+KEEP 0.609 American frontier
+KEEP 0.526 Piranha
+DROP 0.856 Plymouth Colony (new candidate)
+KEEP 0.676 The Walt Disney Company
+DROP 0.777 Origins of baseball (new candidate)
+KEEP 0.577 Charge at Krojanty
+KEEP 0.529 Assault rifle
+KEEP 0.612 Book of Genesis
+KEEP 0.603 Hydrox
+KEEP 0.611 Xmas
+KEEP 0.634 Voyages of Christopher Columbus
+KEEP 0.591 French invasion of Egypt and Syria
+KEEP 0.626 Japan
+KEEP 0.634 Myth of the spat-on Vietnam veteran
+KEEP 0.602 Iron maiden
+KEEP 0.560 H. G. Wells
+KEEP 0.655 Tertullian
+KEEP 0.537 Arabic numerals
+KEEP 0.586 Christian mission
+DROP 0.747 AR-15–style rifle (new candidate)
+KEEP 0.545 Michael Nesmith
+KEEP 0.650 Forbidden fruit
+KEEP 0.630 Pasta
+KEEP 0.633 War of the currents
+KEEP 0.613 Papal infallibility
+KEEP 0.595 Slavery in ancient Egypt
+KEEP 0.618 Visine
+KEEP 0.658 American Chinese cuisine
+KEEP 0.565 Shah Jahan
+DROP 0.816 Chinese cuisine (new candidate)
+KEEP 0.594 Oliver Wendell Holmes Jr.
+KEEP 0.596 Johann Sebastian Bach
+KEEP 0.591 100 yen coin
+KEEP 0.574 Space Invaders
+KEEP 0.600 Orson Welles
+KEEP 0.615 Betsy Ross
+KEEP 0.585 Absinthe
+DROP 0.745 Oreo (new candidate)
+DROP 0.826 Betsy Ross flag (new candidate)
+KEEP 0.573 The Rolling Stones
+DROP 0.714 Pliny the Elder (new candidate)
+KEEP 0.612 Craft
+KEEP 0.637 Peter of Castile
+DROP 0.926 Christopher Columbus (new candidate)
+KEEP 0.652 Catholic Church
+KEEP 0.624 ArmaLite
+KEEP 0.578 Great Sphinx of Giza
+candidates 900, resolved with a real story 150, added 50, bank size 112
