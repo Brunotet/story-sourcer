@@ -27,6 +27,11 @@ on:
         required: false
         default: "50"
         type: string
+      llm_test:
+        description: "1 = only test the question-writing model and stop"
+        required: false
+        default: "0"
+        type: string
 permissions:
   contents: write
   models: read
@@ -44,6 +49,7 @@ jobs:
       THRESHOLD: ${{ inputs.threshold || '0.70' }}
       MAXADD: ${{ inputs.maxadd || '50' }}
       GITHUB_TOKEN: ${{ github.token }}
+      LLM_TEST: ${{ inputs.llm_test || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

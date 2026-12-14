@@ -4,6 +4,38 @@ from semdup import _embed
 import numpy as np
 UA = {"User-Agent": "story-sourcer-refill/1.1 (https://github.com/Brunotet/story-sourcer; automated topic bank refill)"}
 API = "https://en.wikipedia.org/w/api.php"
+# questions for the Wikipedia-sourced survivors: GitHub Models (free, uses the workflow token); template if it is unavailable
+def ask_llm(batch):
+    body = {"model": os.environ.get("LLM_MODEL", "openai/gpt-4.1-mini"), "temperature": 0.4, "messages": [
+        {"role": "system", "content": "You write video-topic questions. Reply with JSON only."},
+        {"role": "user", "content": "Each item is a Wikipedia article title plus a line from the list of common misconceptions that mentions it. "
+         "For each item write ONE question about the FALSE everyday belief (never the correction), at most 110 characters, plain words, starting with "
+         "'Why do people believe' or 'Where did the idea that' or 'How did'. Keep the belief specific and widely held. "
+         "If the item is not really a widely held belief, use q = ''. Return a JSON array [{\"i\":0,\"q\":\"...\"}].\n\n"
+         + json.dumps([{"i": i, "title": x["title"], "line": x["claim"][:300]} for i, x in enumerate(batch)], ensure_ascii=False)}]}
+    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
+                                 headers={"Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", ""), "Content-Type": "application/json",
+                                          "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
+    try:
+        resp = urllib.request.urlopen(req, timeout=90)
+        raw = resp.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("HTTP %s %s" % (e.code, e.read().decode("utf-8", "replace")[:160]))
+    try:
+        txt = json.loads(raw)["choices"][0]["message"]["content"] or ""
+    except Exception:
+        raise RuntimeError("bad reply: " + raw[:160])
+    m = re.search(r"\[.*\]", txt, re.S)
+    if not m:
+        raise RuntimeError("no json in: " + txt[:160])
+    return {int(r["i"]): str(r.get("q", "")).strip() for r in json.loads(m.group(0))}
+
+if os.environ.get("LLM_TEST") == "1":
+    try:
+        print(ask_llm([{"title": "Fortune cookie", "claim": "Fortune cookies originated in China."}, {"title": "Napoleon", "claim": "Napoleon was not unusually short."}]))
+    except Exception as e:
+        print("LLM-TEST-ERR", e)
+    sys.exit(0)
 T0 = time.time()
 try:
     cands = json.loads(base64.b64decode(os.environ.get("CANDS_B64", "") or "W10=").decode())
@@ -161,21 +193,6 @@ for c in cands:
     checked.append({"title": canon, "q": q, "claim": c.get("claim", ""), "ex": ex[:300]})
     seen.add(canon.lower())
 
-# questions for the Wikipedia-sourced survivors: GitHub Models (free, uses the workflow token); template if it is unavailable
-def ask_llm(batch):
-    body = {"model": os.environ.get("LLM_MODEL", "openai/gpt-4.1-mini"), "temperature": 0.4, "messages": [
-        {"role": "system", "content": "You write video-topic questions. Reply with JSON only."},
-        {"role": "user", "content": "Each item is a Wikipedia article title plus a line from the list of common misconceptions that mentions it. "
-         "For each item write ONE question about the FALSE everyday belief (never the correction), at most 110 characters, plain words, starting with "
-         "'Why do people believe' or 'Where did the idea that' or 'How did'. Keep the belief specific and widely held. "
-         "If the item is not really a widely held belief, use q = ''. Return a JSON array [{\"i\":0,\"q\":\"...\"}].\n\n"
-         + json.dumps([{"i": i, "title": x["title"], "line": x["claim"][:300]} for i, x in enumerate(batch)], ensure_ascii=False)}]}
-    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
-                                 headers={"Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", ""), "Content-Type": "application/json",
-                                          "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
-    txt = json.load(urllib.request.urlopen(req, timeout=90))["choices"][0]["message"]["content"]
-    txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M).strip()
-    return {int(r["i"]): str(r.get("q", "")).strip() for r in json.loads(txt)}
 need = [c for c in checked if not c["q"]]
 llm_ok = 0
 for i in range(0, len(need), 20):
