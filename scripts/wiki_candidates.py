@@ -68,6 +68,56 @@ def score(text):
     return sum(1 for w in ORIGIN if w in low)
 
 
+# Wikipedia categories that hold everyday beliefs, habits, products and traditions with a persuasion or profit story.
+# Each run samples some of them and one level of their subcategories, so the pool is far larger than the misconception lists.
+SEED_CATS = [
+    "Superstitions", "Urban legends", "Folk beliefs", "Health fads", "Fad diets", "Diets", "Dietary supplements",
+    "Advertising slogans", "Advertising campaigns", "Marketing techniques", "Consumer behaviour", "Planned obsolescence",
+    "Wedding traditions", "Christmas traditions", "Easter traditions", "Halloween", "Valentine's Day", "Gift giving",
+    "Etiquette", "Social conventions", "Cultural conventions", "Superfoods", "Breakfast cereals", "Soft drinks",
+    "Energy drinks", "Sports drinks", "Fast food", "Snack foods", "Candy", "Chewing gum", "Toys", "Board games",
+    "Cleaning products", "Personal hygiene products", "Cosmetics", "Hair care", "Oral hygiene", "Sleep", "Coffee",
+    "Tea", "Alcoholic drinks", "Cocktails", "Fashion accessories", "Clothing", "Jewellery", "Perfumes", "Sunscreens",
+    "Productivity", "Time management", "Education reform", "School traditions", "Workplace", "Money", "Credit cards",
+    "Loyalty programs", "Retail", "Shopping", "Sales promotion", "Product placement", "Branding", "Consumer electronics",
+    "Video game culture", "Fitness", "Exercise", "Weight loss", "Vitamins", "Sports traditions", "Birthday",
+    "Greeting cards", "Holiday foods", "Kitchen utensils", "Home appliances", "Furniture", "Baby products", "Pet food",
+]
+BAD_CAT_TITLE = re.compile(r"^(list|lists|timeline|outline|index|glossary|comparison|history) of |\(disambiguation\)|^category:|^template:", re.I)
+
+
+def members(cat, kind, limit):
+    q = urllib.parse.urlencode({"action": "query", "list": "categorymembers", "cmtitle": "Category:" + cat.replace("Category:", ""),
+                                "cmtype": kind, "cmlimit": str(limit), "format": "json", "cmnamespace": "0" if kind == "page" else "14"})
+    d = _get(API + "?" + q)
+    return [m["title"] for m in (d.get("query") or {}).get("categorymembers", [])]
+
+
+def category_candidates(skip, seen, n_seeds=14, log=print):
+    pool = {}
+    seeds = random.sample(SEED_CATS, min(n_seeds, len(SEED_CATS)))
+    used = 0
+    for c in seeds:
+        try:
+            subs = members(c, "subcat", 60)
+            time.sleep(0.5)
+            cats = [c] + random.sample(subs, min(5, len(subs)))
+            for cat in cats:
+                for t in members(cat, "page", 200):
+                    k = t.lower()
+                    if BAD_CAT_TITLE.search(t) or SKIP_TITLE.match(t) or k in skip or k in seen or k in pool:
+                        continue
+                    pool[k] = {"title": t, "claim": "", "score": 0}
+                used += 1
+                time.sleep(0.4)
+        except Exception as e:
+            log("WIKI-CAT-ERR %s %s" % (c, str(e)[:60]))
+    log("wiki categories: %d seeds, %d categories read, %d fresh candidate titles" % (len(seeds), used, len(pool)))
+    items = list(pool.values())
+    random.shuffle(items)
+    return items
+
+
 def generate(skip, seen, want=700, log=print):
     """skip/seen: sets of lowercase titles that must not come back. Returns candidates sorted by how much the entry talks about origins."""
     try:
@@ -96,4 +146,9 @@ def generate(skip, seen, want=700, log=print):
     items = list(pool.values())
     random.shuffle(items)
     items.sort(key=lambda c: -c["score"])
-    return items[:want]
+    items = items[:want]
+    try:
+        items += category_candidates(skip | {i["title"].lower() for i in items}, seen, log=log)[:want]
+    except Exception as e:
+        log("WIKI-CAT-ERR " + str(e)[:80])
+    return items
