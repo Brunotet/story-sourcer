@@ -1,16 +1,16 @@
-KEEP 0.506 Mobile phone ~ Microwave oven
-DROP 0.638 Email ~ Gmail
-KEEP 0.584 Whole wheat bread ~ Breakfast importance
-KEEP 0.588 Green tea ~ Tea bag
-KEEP 0.596 Fermentation in food processing ~ Orange juice
-KEEP 0.568 Club Nintendo ~ Brand loyalty
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.570 Yoga mat ~ Lululemon
+KEEP 0.609 Fat content of milk ~ Got Milk?
+KEEP 0.525 Wind turbine ~ Carbon footprint
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+KEEP 0.565 Cashless society ~ Consumerism
 DROP 0.681 Smoothie ~ Orange juice
-KEEP 0.555 Hair conditioner ~ Deodorant
-DROP 0.639 Handkerchief ~ Rubber glove
-KEEP 0.567 Post-it note ~ Plastic wrap
-KEEP 0.615 Medium-chain triglyceride ~ Calorie
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.568 Compact disc ~ Special edition
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.552 Set-top box ~ Universal Product Code
-kept 10 of 15 (limit 3, threshold 0.62)
+KEEP 0.570 Absinthe ~ Spirulina (dietary supplement)
+KEEP 0.566 Instant noodles ~ Breakfast importance
+KEEP 0.545 Pencil ~ Break (work)
+KEEP 0.605 Coupon ~ Brand loyalty
+KEEP 0.557 Coffee roasting ~ Nespresso
+KEEP 0.584 Whole wheat bread ~ Breakfast importance
+DROP 0.625 Air freshener ~ Deodorant
+KEEP 0.553 S&H Green Stamps ~ Shopping cart
+kept 12 of 15 (limit 3, threshold 0.62)
