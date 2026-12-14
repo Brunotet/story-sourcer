@@ -129,13 +129,13 @@ generated = []
 if GENERATE:
     try:
         from wiki_candidates import generate
-        generated = generate(existing | remove, SEEN, want=900, log=report.append)
+        generated = generate(existing | remove, SEEN, want=1600, log=report.append)
     except Exception as e:
         report.append("WIKI-GEN-ERR " + str(e)[:100])
 for g in generated:
     cands.append({"title": g["title"], "q": "", "claim": g["claim"], "gen": True})
-LIMIT_SEC = int(os.environ.get("LIMIT_SEC", "1500"))     # stop looking after 25 minutes
-WANT_CHECKED = MAXADD * 3                                  # enough survivors for the similarity filter to still leave MAXADD
+LIMIT_SEC = int(os.environ.get("LIMIT_SEC", "2400"))     # stop looking after 40 minutes
+WANT_CHECKED = max(MAXADD * 3, int(os.environ.get("WANT_CHECKED", "450")))   # Wikipedia-sourced survivors: they feed the pending list, which n8n turns into ~50 bank topics a day
 for c in cands:
     t = str(c.get("title", "")).strip()
     q = str(c.get("q", "")).strip()
@@ -204,7 +204,7 @@ for x in PENDING:
     if x["title"].lower() not in seen_p:
         seen_p.add(x["title"].lower())
         uniq.append(x)
-PENDING = uniq[:400]
+PENDING = uniq[:600]
 json.dump(PENDING, open("data/pending_topics.json", "w"), indent=0, ensure_ascii=False)
 bank2 = bank + accepted
 json.dump(bank2, open("data/topics.json", "w"), indent=2, ensure_ascii=False)
