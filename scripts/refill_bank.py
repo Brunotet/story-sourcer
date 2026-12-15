@@ -51,6 +51,9 @@ MIN_MARKERS = 3
 MARKERS = ["advertis", "campaign", "marketing", "marketed", "slogan", "brand", "promot", "profit", "sold", "sales", "company", "invented", "popular", "tradition", "myth", "claim", "lobby", "consumer", "customers", "founded"]
 # a wrong match (a university, a film, a village) is rejected by what the first sentence says the page IS
 OFFTOPIC = re.compile(r"^[^.]{0,120}\bis (a|an|the) [^.]{0,60}\b(film|album|village|species|genus|university|college|mountain|mountains)\b", re.I)
+# a topic has to be something a stranger knows: the average daily page views of its Wikipedia article over the last 30 days is the check
+MINVIEWS = int(os.environ.get("MINVIEWS", "500"))
+PERSON = re.compile(r"\(born |\([A-Z][a-z]+ \d{1,2}, \d{4}\s*[–—-]|\(\d{1,2} [A-Z][a-z]+ \d{4}\s*[–—-]")
 report = []
 if remove:
     report.append("removed from bank: " + ", ".join(sorted(remove)))
@@ -74,6 +77,14 @@ def get(url, tries=6):
             last = e
             time.sleep(2 * (a + 1))
     raise last
+def daily_views(title):
+    try:
+        d = get(API + "?" + urllib.parse.urlencode({"action": "query", "prop": "pageviews", "pvipdays": "30", "redirects": "1", "format": "json", "titles": title}), tries=3)
+        pg = next(iter(((d.get("query") or {}).get("pages") or {}).values()), None)
+        vals = [v for v in ((pg or {}).get("pageviews") or {}).values() if v is not None]
+        return sum(vals) / len(vals) if vals else None
+    except Exception:
+        return None            # unknown: do not block the topic
 def wiki(title):
     q = urllib.parse.urlencode({"action": "query", "prop": "extracts|pageprops", "ppprop": "disambiguation", "explaintext": "1", "redirects": "1", "format": "json", "titles": title})
     d = get(API + "?" + q)
@@ -161,6 +172,14 @@ for c in cands:
         continue
     if OFFTOPIC.search(ex[:300]):
         report.append("NO-TOPIC %s (page is not a brand, product or belief)" % canon)
+        continue
+    if PERSON.search(ex[:160]):
+        report.append("NO-TOPIC %s (a person)" % canon)
+        continue
+    time.sleep(0.3)
+    views = daily_views(canon)
+    if views is not None and views < MINVIEWS:
+        report.append("NO-FAME %s (%d page views a day)" % (canon, views))
         continue
     low = ex.lower()
     hits = [m for m in MARKERS if m in low]

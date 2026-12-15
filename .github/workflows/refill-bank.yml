@@ -57,4 +57,4 @@ jobs:
           git config user.email "actions@github.com"
           git add data/topics.json data/refill_report.txt data/seen.json data/pending_topics.json
           git diff --quiet --cached || git commit -m "Refill topic bank"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break || sleep 5; done
+          python scripts/push_merge.py
