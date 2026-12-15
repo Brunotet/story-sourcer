@@ -1,210 +1,195 @@
 removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, shampoo, shaving, sleep number, smartwatch, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, water ionizer, wedding registry, wells fargo, whiteboard, wind turbine, youtube, zoom (software)
-NO-FAME Reactive hypoglycemia (86 page views a day)
-NO-WIKI Milk bone health
-NO-WIKI Egg cholesterol
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-WIKI Detox cleanse
-NO-FAME Low-fat diet (17 page views a day)
-NO-WIKI Fruit juice sugar
-NO-FAME Energy drink (292 page views a day)
-SKIP-DUP-CANON Protein supplement
-NO-WIKI Zero calorie sweetener
-NO-FAME Superfood (40 page views a day)
-NO-WIKI Breakfast cereal sugar
-NO-WIKI Artificial sweetener cancer
-NO-FAME Organic certification (26 page views a day)
-NO-WIKI Vegan protein
-NO-FAME Fruit snack (30 page views a day)
-SKIP-DUP-TITLE Low sodium diet
-NO-FAME Meal preparation (36 page views a day)
-NO-WIKI Coffee detox
-NO-WIKI Snack size
-NO-WIKI Fruit vs. veg
-NO-WIKI Breakfast skipping
-SKIP-DUP-TITLE Protein bar
-NO-WIKI Fruit juice vitamins
-SKIP-DUP-CANON Low-carbohydrate diet
-NO-WIKI Sugar free gum
-NO-WIKI Plant based milk
-NO-WIKI Vitamin C immunity
-NO-FAME Whole grain (112 page views a day)
-NO-WIKI Cold water metabolism
-NO-WIKI Breakfast cereal marketing
-NO-WIKI Salt cravings
-NO-FAME Sugar Rush (British TV series) (67 page views a day)
-NO-FAME Joint cracking (126 page views a day)
-SKIP-DUP-CANON Shaving
-NO-WIKI Carrots and night vision
-NO-WIKI Eight glasses of water
-NO-WIKI Cold shower and colds
-NO-WIKI Red meat and heart disease
-NO-WIKI Milk and calcium
 NO-FAME Multivitamin (54 page views a day)
-NO-FAME Diet soft drink (46 page views a day)
-NO-WIKI Coffee and productivity
-SKIP-DUP-TITLE Breakfast
 NO-STORY Sugar (0 markers)
-SKIP-DUP-CANON Black Friday (shopping)
-NO-WIKI Coupon clipping
-SKIP-DUP-TITLE Extended warranty
-NO-FAME Impulse purchase (23 page views a day)
-SKIP-DUP-CANON Buy now, pay later
-SKIP-DUP-TITLE Cashless society
-NO-FAME Anchoring effect (162 page views a day)
-SKIP-DUP-CANON Free shipping
-SKIP-DUP-CANON Loyalty program
-SKIP-DUP-CANON Coupon
-SKIP-DUP-TITLE Organic food
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-WIKI Detox diets
-SKIP-DUP-TITLE Bottled water
-NO-FAME Reusable shopping bag (15 page views a day)
-SKIP-DUP-CANON Credit score
-NO-FAME Signage (52 page views a day)
-SKIP-DUP-CANON Special edition
-NO-FAME Wedding cake (75 page views a day)
-NO-FAME Gift card (64 page views a day)
-NO-WIKI Champagne toast
-NO-WIKI Family photo
-NO-FAME New Year's resolution (23 page views a day)
-NO-FAME Birthday cake (126 page views a day)
-NO-FAME Baby shower (205 page views a day)
-NO-FAME Engagement ring (165 page views a day)
-NO-WIKI Valentine's card
-SKIP-DUP-TITLE Christmas lights
-NO-FAME Egg hunt (26 page views a day)
-NO-FAME Marriage vows (247 page views a day)
-NO-FAME Gift (138 page views a day)
-NO-FAME Square academic cap (128 page views a day)
-SKIP-DUP-CANON Wedding registry
-NO-WIKI New baby name ceremony
-NO-WIKI Anniversary flowers
-NO-WIKI Mother's Day brunch
-NO-WIKI Father's Day tie
-NO-FAME Christmas card (206 page views a day)
-SKIP-DUP-CANON Flower bouquet
-NO-FAME Birthday Candles (7 page views a day)
-NO-FAME Wedding ring (197 page views a day)
-NO-WIKI Baby gender reveal
-NO-WIKI New Year fireworks
-NO-WIKI Wedding first dance
-NO-FAME Party (261 page views a day)
-NO-WIKI Thanksgiving leftovers
-NO-FAME Christmas stocking (244 page views a day)
-NO-FAME Morning Coffee (song) (3 page views a day)
-NO-TOPIC Cold Showers (page is not a brand, product or belief)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Sunscreen SPF 30
-SKIP-DUP-TITLE Air freshener
-NO-FAME Green cleaning (5 page views a day)
-NO-WIKI Wearing hats indoors
-NO-FAME Dental floss (107 page views a day)
-NO-FAME Pillow (146 page views a day)
-SKIP-DUP-TITLE Hair conditioner
-NO-FAME Moisturizer (93 page views a day)
-NO-FAME Tin foil hat (236 page views a day)
-NO-FAME Seat belt legislation (44 page views a day)
-NO-WIKI Left‑handedness
-NO-WIKI Morning stretch
-NO-WIKI Car perfume
-SKIP-DUP-CANON Electric toothbrush
-NO-STORY Vitamin C (2 markers)
-NO-WIKI Weight‑watching
-NO-TOPIC White Shoes (page is not a brand, product or belief)
-NO-WIKI Nighttime moisturizer
-NO-FAME Car seat (25 page views a day)
-NO-FAME Hand sanitizer (93 page views a day)
-NO-WIKI Weight‑lifting for women
-NO-WIKI Bamboo toothbrush
-NO-WIKI Silicone phone case
-NO-FAME Candle (264 page views a day)
-NO-WIKI DIY face mask
-NO-FAME Cold brew coffee (212 page views a day)
-NO-FAME Yoga pants (69 page views a day)
-NO-FAME Omunanansi (1 page views a day)
-NO-FAME Sugar bowl (11 page views a day)
-NO-FAME Squash (drink) (183 page views a day)
-NO-FAME Flip Video (45 page views a day)
-NO-FAME SABA (hygiene products) (2 page views a day)
-NO-FAME NOCCO (18 page views a day)
-NO-FAME Semtex (drink) (8 page views a day)
-NO-FAME Taco Liberty Bell (9 page views a day)
-NO-FAME Barber chair (10 page views a day)
-NO-FAME Mitchum (15 page views a day)
-NO-FAME Scouring powder (12 page views a day)
-SKIP-DUP-CANON Chanel No. 5
-NO-FAME Arm & Hammer (119 page views a day)
-NO-FAME Dollar Shave Club (70 page views a day)
-NO-FAME Medical glove (27 page views a day)
-NO-FAME Pin-back button (31 page views a day)
-NO-FAME Pimp Juice (drink) (12 page views a day)
-NO-FAME CRON-diet (5 page views a day)
-NO-FAME Juice fasting (20 page views a day)
-NO-FAME Fog Cutter (19 page views a day)
-NO-FAME Proraso (18 page views a day)
-NO-FAME Good Girl (fragrance) (10 page views a day)
-NO-FAME Vault (drink) (45 page views a day)
-NO-FAME Missing sock (19 page views a day)
-NO-FAME Naturopathy (243 page views a day)
-NO-FAME Shoe polish (73 page views a day)
-NO-FAME Ensogo (1 page views a day)
-NO-FAME Shower gel (41 page views a day)
-NO-FAME Office chair (45 page views a day)
-NO-FAME Taco Tuesday (54 page views a day)
-NO-FAME Acqua di Giò (8 page views a day)
-NO-FAME Toupée (139 page views a day)
-NO-FAME Newegg (118 page views a day)
-NO-FAME Consumer electronics store (12 page views a day)
+NO-FAME Joint cracking (126 page views a day)
+SKIP-DUP-TITLE Breakfast
+NO-FAME Diet soft drink (46 page views a day)
 SKIP-DUP-TITLE Red Bull
-NO-FAME Blue Hawaii (cocktail) (63 page views a day)
-NO-FAME Hai Karate (52 page views a day)
-NO-FAME Formula 409 (24 page views a day)
-NO-FAME Daz (detergent) (11 page views a day)
-NO-FAME Activated charcoal cleanse (13 page views a day)
+SKIP-DUP-CANON Black Friday (shopping)
+NO-FAME Engagement ring (165 page views a day)
+NO-FAME Greeting card (63 page views a day)
+NO-STORY Milk (1 markers)
+NO-FAME Tooth brushing (63 page views a day)
+SKIP-DUP-CANON Carrot
+NO-WIKI Eight‑hour workday
+SKIP-DUP-CANON Pedometer
+SKIP-DUP-TITLE Organic food
+SKIP-DUP-TITLE Kale
+SKIP-DUP-TITLE Protein bar
+SKIP-DUP-TITLE Green tea
+SKIP-DUP-TITLE Smoothie
+SKIP-DUP-TITLE Fast food
+SKIP-DUP-TITLE Sunscreen
+SKIP-DUP-TITLE Cashless society
+NO-WIKI Low‑carb diet
+SKIP-DUP-TITLE Kombucha
+SKIP-DUP-CANON Protein supplement
+SKIP-DUP-CANON Convection oven
+NO-WIKI Detox cleanse
+NO-STORY Vitamin C (2 markers)
+NO-FAME Low-fat diet (17 page views a day)
+NO-FAME Juice (178 page views a day)
+NO-FAME Energy drink (292 page views a day)
+NO-WIKI Meal skipping
+NO-FAME Morning Coffee (song) (3 page views a day)
+NO-FAME Sugar Rush (British TV series) (67 page views a day)
+NO-FAME White bread (81 page views a day)
+NO-FAME Low-fat diet (17 page views a day)
+NO-FAME Energy drink (292 page views a day)
+SKIP-DUP-CANON Organic food
+NO-FAME Reusable shopping bag (15 page views a day)
+NO-WIKI Cash back credit
+SKIP-DUP-CANON Freeware
+SKIP-DUP-CANON Special edition
+NO-WIKI Coupon stacking
+SKIP-DUP-CANON Loyalty program
+SKIP-DUP-CANON Private label
+NO-FAME Impulse purchase (23 page views a day)
+NO-FAME Discounts and allowances (29 page views a day)
+NO-WIKI Zero‑interest financing
+NO-FAME Bulk purchasing (12 page views a day)
+SKIP-DUP-CANON Subscription business model
+NO-WIKI Credit score myth
+NO-WIKI Cash‑only discount
+NO-WIKI Cash‑back app
+NO-WIKI Price gouging myth
+NO-FAME Birthday cake (126 page views a day)
+NO-FAME New Year's resolution (23 page views a day)
+NO-FAME Veil (195 page views a day)
+NO-WIKI Toast at weddings
+NO-FAME First-foot (39 page views a day)
+NO-FAME Lucky Penny (18 page views a day)
+NO-FAME Wedding (275 page views a day)
+NO-WIKI White wedding dress
+SKIP-DUP-TITLE Christmas lights
+NO-FAME Hangover remedies (35 page views a day)
+NO-WIKI Cold shower
+NO-WIKI Left‑handedness
+SKIP-DUP-CANON Snack
+NO-WIKI Red wine health
+NO-WIKI Chocolate cravings
+NO-WIKI Sunscreen SPF
+NO-STORY White elephant gift exchange (0 markers)
+NO-FAME Secret Santa (436 page views a day)
+SKIP-DUP-CANON Rabbit's foot
+NO-WIKI Breaking a wishbone
+NO-FAME Saying Grace (Chardin) (10 page views a day)
+NO-FAME Academic year (156 page views a day)
+NO-WIKI Leaving a house through the front door
+NO-WIKI Saying “bless you”
+NO-WIKI Cutting hair on a full moon
+NO-WIKI Wearing red on holidays
+NO-WIKI Opening umbrellas indoors
+NO-WIKI White toothpaste
+SKIP-DUP-TITLE Seat belt
+NO-FAME Hair coloring (124 page views a day)
+NO-FAME Candle (264 page views a day)
+NO-FAME Leather jacket (117 page views a day)
+NO-FAME Dry shampoo (43 page views a day)
+NO-FAME Glasses (417 page views a day)
+NO-FAME Fitbit (236 page views a day)
+NO-FAME Air purifier (144 page views a day)
+SKIP-DUP-CANON Electric toothbrush
+NO-FAME Flannel (407 page views a day)
+NO-FAME High-heeled shoe (204 page views a day)
+NO-FAME Compression stockings (125 page views a day)
+NO-WIKI Silicone bakeware
+NO-WIKI Bamboo toothbrush
+NO-FAME Meal preparation (36 page views a day)
+NO-TOPIC Cold Showers (page is not a brand, product or belief)
+NO-WIKI Detox teas
+SKIP-DUP-CANON Smoothie
+NO-FAME Cold brew (7 page views a day)
+NO-FAME Lip balm (84 page views a day)
+NO-FAME Facial mask (23 page views a day)
+NO-FAME Dry cleaning (265 page views a day)
+NO-FAME Home Office (252 page views a day)
+NO-WIKI Reusable straws
+NO-WIKI Smart thermostats
+NO-WIKI Standing desks
+NO-WIKI Minimalist wardrobe
+SKIP-DUP-CANON Convection oven
+NO-FAME Cufflink (77 page views a day)
+NO-FAME Vegetarianism (388 page views a day)
+NO-FAME Ready-to-assemble furniture (29 page views a day)
+NO-FAME Foreo (6 page views a day)
+NO-FAME Persil (94 page views a day)
+NO-FAME Rebate (marketing) (38 page views a day)
+NO-FAME Semtex (drink) (8 page views a day)
+NO-FAME Just Do It (144 page views a day)
+NO-FAME Ajax (cleaning product) (62 page views a day)
+NO-FAME Dollar Shave Club (70 page views a day)
+NO-FAME 5-hour Energy (68 page views a day)
+NO-FAME Carabao Energy Drink (93 page views a day)
+NO-FAME Squash (drink) (183 page views a day)
+NO-FAME Noom (33 page views a day)
+NO-FAME Life Alert Emergency Response (21 page views a day)
+NO-FAME Pin-back button (31 page views a day)
+NO-FAME Ambronite (1 page views a day)
 NO-FAME Impulse (body mist) (15 page views a day)
 NO-FAME Tripp Trapp (25 page views a day)
-NO-FAME Coca Colla (15 page views a day)
-NO-FAME American Eagle Outfitters (301 page views a day)
-NO-FAME Zulily (29 page views a day)
-NO-FAME Bon Ami (35 page views a day)
-NO-FAME Twinkie (252 page views a day)
-NO-FAME Snuggle (27 page views a day)
-NO-FAME Ginger ale (279 page views a day)
+NO-FAME Razor (128 page views a day)
+NO-FAME Cigarette holder (135 page views a day)
 NO-FAME Hype Energy Drinks (12 page views a day)
-NO-FAME Wowcher (15 page views a day)
-NO-FAME Digibox (12 page views a day)
-NO-FAME Laundry ball (19 page views a day)
-NO-FAME Eierkoek (8 page views a day)
-NO-FAME The Man Your Man Could Smell Like (57 page views a day)
-NO-FAME Smokeless tobacco (67 page views a day)
-NO-FAME Rebate (marketing) (38 page views a day)
-NO-FAME Crayola (236 page views a day)
-NO-FAME Toilet roll holder (12 page views a day)
-NO-FAME Rickey (cocktail) (101 page views a day)
-NO-FAME Milo (drink) (465 page views a day)
-NO-FAME Spic and Span (38 page views a day)
-NO-FAME Aqua Velva (37 page views a day)
-NO-FAME Scrub Daddy (330 page views a day)
-NO-FAME Hand dryer (14 page views a day)
-NO-FAME Twinkie defense (170 page views a day)
-NO-FAME Castile soap (117 page views a day)
-NO-FAME Noom (33 page views a day)
-NO-FAME Ecover (17 page views a day)
-NO-FAME Air Wick (31 page views a day)
-NO-FAME African black soap (71 page views a day)
-NO-FAME Pocket protector (29 page views a day)
-NO-FAME Demon Energy (4 page views a day)
-NO-FAME G Fuel (48 page views a day)
-NO-FAME Money clip (15 page views a day)
-NO-FAME Tampon (312 page views a day)
-NO-FAME Hair bleaching (59 page views a day)
-NO-FAME Lite-Brite (105 page views a day)
-NO-FAME Showbag (9 page views a day)
+NO-FAME David Beckham Homme (6 page views a day)
+NO-FAME Miss Dior Chérie (18 page views a day)
+NO-FAME 111 Navy Chair (2 page views a day)
+NO-FAME Proraso (18 page views a day)
+NO-FAME Garter (224 page views a day)
+NO-FAME 360-degree feedback (38 page views a day)
+NO-FAME Colon cleansing (55 page views a day)
+NO-FAME Filing cabinet (36 page views a day)
+NO-FAME Academic dress in the United Kingdom (28 page views a day)
+NO-FAME Whole30 (11 page views a day)
+NO-FAME Juice fasting (20 page views a day)
+NO-FAME Sani Flush (7 page views a day)
+NO-FAME Vault (drink) (45 page views a day)
+NO-FAME Barber chair (10 page views a day)
+NO-FAME Earplug (45 page views a day)
 NO-FAME Tom Collins (328 page views a day)
+NO-FAME Barbasol (31 page views a day)
+NO-FAME Activated charcoal cleanse (13 page views a day)
+NO-FAME Taco Tuesday (54 page views a day)
 NO-FAME Tonic water (474 page views a day)
-KEEP 0.633 Thanksgiving dinner
-KEEP 0.571 Sega Genesis
-KEEP 0.575 Nike (mythology)
-KEEP 0.635 Four Loko
-KEEP 0.619 Fan death
-candidates 208, resolved with a real story 5, added 5, waiting for a question 571, bank size 99
+NO-FAME Ecover (17 page views a day)
+NO-FAME Blue Hawaii (cocktail) (63 page views a day)
+NO-FAME Aqua Velva (37 page views a day)
+NO-FAME Hay diet (40 page views a day)
+NO-FAME Laundry ball (19 page views a day)
+NO-FAME Mitchum (15 page views a day)
+NO-FAME Hong Kong–style milk tea (81 page views a day)
+NO-FAME Poisoned candy myths (99 page views a day)
+NO-FAME Eighteenth Amendment to the United States Constitution (441 page views a day)
+NO-FAME Shoe polish (73 page views a day)
+NO-FAME Tampon (312 page views a day)
+NO-FAME Arm & Hammer (119 page views a day)
+NO-FAME Scouring powder (12 page views a day)
+NO-FAME Pepsi Stuff (20 page views a day)
+NO-FAME Formula 409 (24 page views a day)
+NO-FAME Pepsi Challenge (80 page views a day)
+NO-FAME Haute cuisine (408 page views a day)
+NO-FAME Rickey (cocktail) (101 page views a day)
+NO-TOPIC John Harvey Kellogg (a person)
+NO-FAME Ginger ale (279 page views a day)
+NO-FAME Lite-Brite (105 page views a day)
+NO-FAME CRON-diet (5 page views a day)
+NO-FAME Cigarette case (33 page views a day)
+NO-FAME Flextime (24 page views a day)
+NO-FAME Cardmaking (10 page views a day)
+NO-FAME Sparks (drink) (79 page views a day)
+NO-FAME Light Blue (fragrance) (27 page views a day)
+NO-FAME SABA (hygiene products) (2 page views a day)
+NO-FAME Fine to Flush (5 page views a day)
+NO-FAME Hair bleaching (59 page views a day)
+NO-FAME Hand dryer (14 page views a day)
+NO-FAME Trading stamp (27 page views a day)
+NO-FAME Baby sling (27 page views a day)
+NO-FAME Wallet (90 page views a day)
+NO-FAME Money clip (15 page views a day)
+NO-FAME Strawberry Shortcake (370 page views a day)
+NO-FAME Deal-of-the-day (6 page views a day)
+NO-FAME Hydrox (491 page views a day)
+NO-FAME Slipcover (6 page views a day)
+NO-FAME Sugar bowl (11 page views a day)
+KEEP 0.587 Lye
+candidates 193, resolved with a real story 1, added 1, waiting for a question 570, bank size 100
