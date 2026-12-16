@@ -1,9 +1,27 @@
 removed from bank: airline meal, band-aid, blue light (unit), brand loyalty, buy now pay later, casper (film), chewing gum, cold medicine, cold pizza, colgate university, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, meal kit, meditation, mobile phone, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, protein supplement, remote work, rubber glove, salt, shampoo, shaving, smartwatch, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, water ionizer, wedding registry, wind turbine
-SKIP-DUP-TITLE Wowcher
-SKIP-DUP-TITLE Ensogo
-SKIP-DUP-TITLE Lite-Brite
-NO-FAME Wedding (288 page views a day)
-SKIP-DUP-TITLE Pasta
-NO-FAME Placebo (314 page views a day)
-NO-FAME Hangover (290 page views a day)
-candidates 7, resolved with a real story 0, added 0, waiting for a question 596, bank size 104
+NO-FAME Five-second rule (73 page views a day)
+NO-STORY Flat Earth (2 markers)
+NO-STORY Great Wall of China (2 markers)
+NO-STORY Opossum (0 markers)
+NO-STORY Ostrich (1 markers)
+NO-STORY Vitamin C (2 markers)
+NO-STORY Sugar (0 markers)
+SKIP-DUP-TITLE Carrot
+SKIP-DUP-TITLE Spinach
+NO-FAME Joint cracking (130 page views a day)
+NO-FAME Hair (482 page views a day)
+NO-STORY Sleep (1 markers)
+SKIP-DUP-TITLE Santa Claus
+NO-FAME Handedness (385 page views a day)
+NO-FAME Eierkoek (10 page views a day)
+SKIP-DUP-TITLE Daylight saving time
+NO-STORY Lightning (1 markers)
+NO-STORY Chameleon (0 markers)
+NO-STORY Bat (2 markers)
+NO-FAME Penny (173 page views a day)
+NO-FAME Mozart effect (61 page views a day)
+NO-STORY Brain (0 markers)
+SKIP-DUP-CANON Salt
+SKIP-DUP-TITLE Coffee
+KEEP 0.475 Bermuda Triangle
+candidates 30, resolved with a real story 6, added 1, waiting for a question 596, bank size 105
