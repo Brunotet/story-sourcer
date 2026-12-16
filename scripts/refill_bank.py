@@ -87,6 +87,8 @@ def daily_views(title):
         d = get(url, tries=3)
         return d["items"][0]["views"] / 30.0
     except Exception as e:
+        if getattr(e, "code", None) != 404:
+            print("  page views of %s unknown: %s" % (title, str(e)[:100]))
         return 0 if getattr(e, "code", None) == 404 else None      # 404 = no data = (almost) nobody reads it; any other problem: unknown, do not block the topic
 def wiki(title):
     q = urllib.parse.urlencode({"action": "query", "prop": "extracts|pageprops", "ppprop": "disambiguation", "explaintext": "1", "redirects": "1", "format": "json", "titles": title})
@@ -181,6 +183,7 @@ for c in cands:
         continue
     time.sleep(0.3)
     views = daily_views(canon)
+    print("  page views of %s: %s a day" % (canon, "unknown" if views is None else int(views)))
     if views is not None and views < MINVIEWS:
         report.append("NO-FAME %s (%d page views a day)" % (canon, views))
         continue
