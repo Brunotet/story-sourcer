@@ -1,16 +1,16 @@
-KEEP 0.581 Ajax (cleaning product) ~ Deodorant
-KEEP 0.568 Compact disc ~ Special edition
-KEEP 0.605 Pepsi Challenge ~ Diet soda
-KEEP 0.581 Coupon ~ Black Friday (shopping)
-DROP 0.637 Dollar Shave Club ~ Gillette
-KEEP 0.574 Fast food ~ Calorie
-KEEP 0.584 Whole wheat bread ~ Breakfast importance
-DROP 0.652 Snack ~ Calorie
-DROP 0.810 Breakfast ~ Breakfast importance
-KEEP 0.522 Virtual reality headset ~ Pedometer
-DROP 0.632 Tea (meal) ~ Breakfast importance
-KEEP 0.602 Vegetarianism ~ Consumerism
-KEEP 0.537 Bud Light boycott ~ Black Friday (shopping)
+KEEP 0.576 Chop suey ~ Organic food
+KEEP 0.569 Video on demand ~ Compact disc
+KEEP 0.552 Cinco de Mayo ~ Black Friday (shopping)
+DROP 0.624 Sparks (drink) ~ Orange juice
+DROP 0.638 Email ~ Gmail
+DROP 0.632 Grits ~ Corn flakes
+DROP 0.686 Reuse of bottles ~ Bottled water
+KEEP 0.578 Thanksgiving dinner ~ Black Friday (shopping)
 DROP 0.620 5-hour Energy ~ Breakfast importance
-KEEP 0.590 Crayola ~ Tiffany & Co.
+KEEP 0.538 Subscription business model ~ impulse buying
+KEEP 0.605 Pepsi Challenge ~ Diet soda
+KEEP 0.578 Soy sauce ~ Orange juice
+KEEP 0.583 Rickey (cocktail) ~ Spinach
+KEEP 0.591 Crayola ~ Tiffany & Co.
+KEEP 0.580 Rabbit's foot ~ Easter Bunny
 kept 10 of 15 (limit 3, threshold 0.62)
