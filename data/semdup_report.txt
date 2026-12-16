@@ -1,16 +1,16 @@
-KEEP 0.560 Lite-Brite ~ Easter Bunny
-KEEP 0.531 Video on demand ~ impulse buying
-KEEP 0.551 Wienerschnitzel ~ Nespresso
-KEEP 0.611 Sales promotion ~ impulse buying
-KEEP 0.545 Candle ~ Deodorant
-DROP 0.645 Satchel ~ Tea bag
+KEEP 0.590 Crayola ~ Tiffany & Co.
+KEEP 0.616 Hong Kong–style milk tea ~ Tea bag
+DROP 0.671 Sugar substitute ~ Calorie
 KEEP 0.558 Coffee roasting ~ Fat content of milk
-KEEP 0.521 Naturopathy ~ Massage
-KEEP 0.564 Poisoned candy myths ~ Corn flakes
-KEEP 0.557 Friday the 13th ~ Daylight saving time
+KEEP 0.539 Hair bleaching ~ Massage
+DROP 0.620 5-hour Energy ~ Breakfast importance
+KEEP 0.552 Set-top box ~ Universal Product Code
+KEEP 0.548 Smokeless tobacco ~ Deodorant
 KEEP 0.567 Himalayan salt ~ Carrot
-KEEP 0.578 Soy sauce ~ Orange juice
-KEEP 0.588 Green tea ~ Tea bag
-DROP 0.681 Smoothie ~ Orange juice
-KEEP 0.512 Comic Relief ~ Disposable diapers
+KEEP 0.558 Gyros ~ Spinach
+KEEP 0.568 Compact disc ~ Special edition
+KEEP 0.578 Thanksgiving dinner ~ Black Friday (shopping)
+KEEP 0.557 Friday the 13th ~ Daylight saving time
+KEEP 0.537 Bud Light boycott ~ Black Friday (shopping)
+KEEP 0.538 Castile soap ~ Absinthe
 kept 13 of 15 (limit 3, threshold 0.62)
