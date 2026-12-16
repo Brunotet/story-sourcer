@@ -1,16 +1,16 @@
-KEEP 0.553 S&H Green Stamps ~ Shopping cart
-KEEP 0.566 Tooth fairy ~ Easter Bunny
-DROP 0.810 Breakfast ~ Breakfast importance
-DROP 0.632 Tea (meal) ~ Breakfast importance
-KEEP 0.527 Noise-cancelling headphones ~ Deodorant
-DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.560 Subscription box ~ Universal Product Code
-KEEP 0.604 Instant coffee ~ Nespresso
-DROP 0.627 Infant formula ~ Got Milk?
+DROP 0.638 Email ~ Gmail
+KEEP 0.580 420 (cannabis culture) ~ Dress code
 DROP 0.652 Snack ~ Calorie
-KEEP 0.615 Medium-chain triglyceride ~ Calorie
-KEEP 0.557 Coffee roasting ~ Nespresso
+KEEP 0.574 Fast food ~ Calorie
+KEEP 0.561 Absinthe ~ Deodorant
+DROP 0.680 Low sodium diet ~ Diet soda
+KEEP 0.475 Fan death ~ Red Bull
+KEEP 0.605 Sunscreen ~ Deodorant
+KEEP 0.596 Fermentation in food processing ~ Orange juice
+KEEP 0.552 Set-top box ~ Universal Product Code
+KEEP 0.545 Pencil ~ Break (work)
+KEEP 0.542 Extended warranty ~ Universal Product Code
+KEEP 0.568 Compact disc ~ Special edition
 KEEP 0.588 Green tea ~ Tea bag
-DROP 0.703 Convection oven ~ Microwave oven
-KEEP 0.512 Comic Relief ~ Disposable diapers
-kept 9 of 15 (limit 3, threshold 0.62)
+KEEP 0.578 Soy sauce ~ Orange juice
+kept 12 of 15 (limit 3, threshold 0.62)
