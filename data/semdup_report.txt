@@ -1,16 +1,16 @@
-KEEP 0.531 Video on demand ~ impulse buying
-DROP 0.681 Smoothie ~ Orange juice
-KEEP 0.552 Set-top box ~ Universal Product Code
-KEEP 0.609 Fat content of milk ~ Got Milk?
+DROP 0.686 Reuse of bottles ~ Bottled water
+DROP 0.632 Tea (meal) ~ Breakfast importance
+DROP 0.625 Air freshener ~ Deodorant
+DROP 0.620 5-hour Energy ~ Breakfast importance
+KEEP 0.590 Wowcher ~ Black Friday (shopping)
+DROP 0.810 Breakfast ~ Breakfast importance
+DROP 0.671 Sugar substitute ~ Calorie
+KEEP 0.562 Pepsi Number Fever ~ Diet soda
+KEEP 0.564 Poisoned candy myths ~ Corn flakes
+DROP 0.680 Low sodium diet ~ Diet soda
 KEEP 0.570 Yoga mat ~ Lululemon
-KEEP 0.523 Password strength ~ Pepsodent
-KEEP 0.558 Gyros ~ Spinach
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-KEEP 0.537 Bud Light boycott ~ Black Friday (shopping)
-KEEP 0.589 Haute cuisine ~ Michelin Guide
-KEEP 0.470 Cloud storage ~ Shopping cart
-KEEP 0.565 Cashless society ~ Consumerism
-KEEP 0.505 Mentorship ~ Brainstorming
-DROP 0.652 Snack ~ Calorie
-KEEP 0.578 Lye ~ Absinthe
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.525 Amusement park ~ Monopoly (game)
+KEEP 0.553 S&H Green Stamps ~ Shopping cart
+KEEP 0.605 Sunscreen ~ Deodorant
+KEEP 0.602 Vegetarianism ~ Consumerism
+kept 8 of 15 (limit 3, threshold 0.62)
