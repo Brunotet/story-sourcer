@@ -96,7 +96,9 @@ def daily_views(title):
     err = None
     for m in months:
         try:
-            r = get(base % (t, m, m), tries=3)
+            md = datetime.datetime.strptime(m, "%Y%m%d").date()
+            end = (md.replace(day=28) + datetime.timedelta(days=4)).replace(day=1).strftime("%Y%m%d")   # the API wants whole months: first day of the next month as the end
+            r = get(base % (t, m, end), tries=3)
             if not _VM:
                 _VM.append(m)
                 print("  page views are read for the month starting %s" % m)
@@ -116,7 +118,7 @@ def daily_views(title):
                     body = e.read()[:300].decode("utf-8", "replace")
                 except Exception:
                     body = "?"
-                print("  [diag] first 400 for %s: %s" % (base % (t, m, m), body))
+                print("  [diag] first 400 for %s: %s" % (base % (t, m, end), body))
     print("  page views of %s unknown: %s" % (title, str(err)[:100]))
     return None                              # unknown: do not block the topic
 def wiki(title):
