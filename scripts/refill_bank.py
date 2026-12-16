@@ -78,13 +78,16 @@ def get(url, tries=6):
             time.sleep(2 * (a + 1))
     raise last
 def daily_views(title):
+    """average daily page views of the English Wikipedia article in the last full month (human readers only), from the official Wikimedia REST API"""
     try:
-        d = get(API + "?" + urllib.parse.urlencode({"action": "query", "prop": "pageviews", "pvipdays": "30", "redirects": "1", "format": "json", "titles": title}), tries=3)
-        pg = next(iter(((d.get("query") or {}).get("pages") or {}).values()), None)
-        vals = [v for v in ((pg or {}).get("pageviews") or {}).values() if v is not None]
-        return sum(vals) / len(vals) if vals else None
-    except Exception:
-        return None            # unknown: do not block the topic
+        import datetime
+        last = datetime.date.today().replace(day=1) - datetime.timedelta(days=1)
+        m = last.strftime("%Y%m") + "01"
+        url = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/%s/monthly/%s/%s" % (urllib.parse.quote(title.replace(" ", "_"), safe=""), m, m)
+        d = get(url, tries=3)
+        return d["items"][0]["views"] / 30.0
+    except Exception as e:
+        return 0 if getattr(e, "code", None) == 404 else None      # 404 = no data = (almost) nobody reads it; any other problem: unknown, do not block the topic
 def wiki(title):
     q = urllib.parse.urlencode({"action": "query", "prop": "extracts|pageprops", "ppprop": "disambiguation", "explaintext": "1", "redirects": "1", "format": "json", "titles": title})
     d = get(API + "?" + q)
