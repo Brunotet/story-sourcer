@@ -1,9 +1,6 @@
 removed from bank: airline meal, band-aid, blue light (unit), brand loyalty, buy now pay later, casper (film), chewing gum, cold medicine, cold pizza, colgate university, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, meal kit, meditation, mobile phone, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, protein supplement, remote work, rubber glove, salt, shampoo, shaving, smartwatch, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, water ionizer, wedding registry, wind turbine
 NO-STORY Wedding (2 markers)
-NO-STORY Birthday cake (2 markers)
-NO-TOPIC John Harvey Kellogg (a person)
-DROP 0.730 Energy drink (history/bank)
 KEEP 0.612 Wowcher
 KEEP 0.658 Ensogo
 KEEP 0.555 Lite-Brite
-candidates 7, resolved with a real story 4, added 3, waiting for a question 597, bank size 103
+candidates 5, resolved with a real story 4, added 3, waiting for a question 597, bank size 103
