@@ -52,7 +52,7 @@ MARKERS = ["advertis", "campaign", "marketing", "marketed", "slogan", "brand", "
 # a wrong match (a university, a film, a village) is rejected by what the first sentence says the page IS
 OFFTOPIC = re.compile(r"^[^.]{0,120}\bis (a|an|the) [^.]{0,60}\b(film|album|village|species|genus|university|college|mountain|mountains)\b", re.I)
 # a topic has to be something a stranger knows: the average daily page views of its Wikipedia article over the last 30 days is the check
-MINVIEWS = int(os.environ.get("MINVIEWS", "500"))
+MINVIEWS = int(os.environ.get("MINVIEWS", "60"))   # measured: well known beliefs such as the five-second rule or the Mozart effect have 60-70 article views a day, an obscure brand or pastry has 10 or less
 PERSON = re.compile(r"\(born |\([A-Z][a-z]+ \d{1,2}, \d{4}\s*[–—-]|\(\d{1,2} [A-Z][a-z]+ \d{4}\s*[–—-]")
 report = []
 if remove:
