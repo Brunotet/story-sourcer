@@ -77,19 +77,40 @@ def get(url, tries=6):
             last = e
             time.sleep(2 * (a + 1))
     raise last
+_VM = []          # the month (YYYYMM01) for which the page view API answered; found once, then reused
 def daily_views(title):
-    """average daily page views of the English Wikipedia article in the last full month (human readers only), from the official Wikimedia REST API"""
-    try:
-        import datetime
-        last = datetime.date.today().replace(day=1) - datetime.timedelta(days=1)
-        m = last.strftime("%Y%m") + "01"
-        url = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/%s/monthly/%s/%s" % (urllib.parse.quote(title.replace(" ", "_"), safe=""), m, m)
-        d = get(url, tries=3)
-        return d["items"][0]["views"] / 30.0
-    except Exception as e:
-        if getattr(e, "code", None) != 404:
-            print("  page views of %s unknown: %s" % (title, str(e)[:100]))
-        return 0 if getattr(e, "code", None) == 404 else None      # 404 = no data = (almost) nobody reads it; any other problem: unknown, do not block the topic
+    """average daily page views of the English Wikipedia article in one recent full month (human readers only), from the official Wikimedia REST API.
+    The newest months may not be loaded yet (HTTP 400): the first call walks back month by month until the API answers, later calls reuse that month."""
+    import datetime
+    base = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/%s/monthly/%s/%s"
+    t = urllib.parse.quote(title.replace(" ", "_"), safe="")
+    if _VM:
+        months = [_VM[0]]
+    else:
+        d = datetime.date.today().replace(day=1)
+        months = []
+        for k in range(1, 40):
+            d = (d - datetime.timedelta(days=1)).replace(day=1)
+            months.append(d.strftime("%Y%m%d"))
+    err = None
+    for m in months:
+        try:
+            r = get(base % (t, m, m), tries=3)
+            if not _VM:
+                _VM.append(m)
+                print("  page views are read for the month starting %s" % m)
+            return r["items"][0]["views"] / 30.0
+        except Exception as e:
+            code = getattr(e, "code", None)
+            if code == 404:
+                if not _VM:
+                    _VM.append(m)
+                return 0                     # no data for this article = (almost) nobody reads it
+            err = e
+            if code != 400:
+                break
+    print("  page views of %s unknown: %s" % (title, str(err)[:100]))
+    return None                              # unknown: do not block the topic
 def wiki(title):
     q = urllib.parse.urlencode({"action": "query", "prop": "extracts|pageprops", "ppprop": "disambiguation", "explaintext": "1", "redirects": "1", "format": "json", "titles": title})
     d = get(API + "?" + q)
