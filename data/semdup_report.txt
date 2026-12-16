@@ -1,16 +1,16 @@
-DROP 0.686 Reuse of bottles ~ Bottled water
-DROP 0.632 Tea (meal) ~ Breakfast importance
-DROP 0.625 Air freshener ~ Deodorant
-DROP 0.620 5-hour Energy ~ Breakfast importance
-KEEP 0.590 Wowcher ~ Black Friday (shopping)
-DROP 0.810 Breakfast ~ Breakfast importance
-DROP 0.671 Sugar substitute ~ Calorie
-KEEP 0.562 Pepsi Number Fever ~ Diet soda
+KEEP 0.560 Lite-Brite ~ Easter Bunny
+KEEP 0.531 Video on demand ~ impulse buying
+KEEP 0.551 Wienerschnitzel ~ Nespresso
+KEEP 0.611 Sales promotion ~ impulse buying
+KEEP 0.545 Candle ~ Deodorant
+DROP 0.645 Satchel ~ Tea bag
+KEEP 0.558 Coffee roasting ~ Fat content of milk
+KEEP 0.521 Naturopathy ~ Massage
 KEEP 0.564 Poisoned candy myths ~ Corn flakes
-DROP 0.680 Low sodium diet ~ Diet soda
-KEEP 0.570 Yoga mat ~ Lululemon
-KEEP 0.525 Amusement park ~ Monopoly (game)
-KEEP 0.553 S&H Green Stamps ~ Shopping cart
-KEEP 0.605 Sunscreen ~ Deodorant
-KEEP 0.602 Vegetarianism ~ Consumerism
-kept 8 of 15 (limit 3, threshold 0.62)
+KEEP 0.557 Friday the 13th ~ Daylight saving time
+KEEP 0.567 Himalayan salt ~ Carrot
+KEEP 0.578 Soy sauce ~ Orange juice
+KEEP 0.588 Green tea ~ Tea bag
+DROP 0.681 Smoothie ~ Orange juice
+KEEP 0.512 Comic Relief ~ Disposable diapers
+kept 13 of 15 (limit 3, threshold 0.62)
