@@ -1,4 +1,9 @@
 removed from bank: airline meal, band-aid, blue light (unit), brand loyalty, buy now pay later, casper (film), chewing gum, cold medicine, cold pizza, colgate university, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, meal kit, meditation, mobile phone, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, protein supplement, remote work, rubber glove, salt, shampoo, shaving, smartwatch, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, water ionizer, wedding registry, wind turbine
-NO-STORY Wedding (2 markers)
+SKIP-DUP-TITLE Wowcher
+SKIP-DUP-TITLE Ensogo
+SKIP-DUP-TITLE Lite-Brite
+NO-FAME Wedding (288 page views a day)
 SKIP-DUP-TITLE Pasta
-candidates 2, resolved with a real story 0, added 0, waiting for a question 596, bank size 104
+NO-FAME Placebo (314 page views a day)
+NO-FAME Hangover (290 page views a day)
+candidates 7, resolved with a real story 0, added 0, waiting for a question 596, bank size 104
