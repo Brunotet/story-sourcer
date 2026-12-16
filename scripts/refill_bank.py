@@ -77,6 +77,7 @@ def get(url, tries=6):
             last = e
             time.sleep(2 * (a + 1))
     raise last
+_DBG = []
 _VM = []          # the month (YYYYMM01) for which the page view API answered; found once, then reused
 def daily_views(title):
     """average daily page views of the English Wikipedia article in one recent full month (human readers only), from the official Wikimedia REST API.
@@ -109,6 +110,13 @@ def daily_views(title):
             err = e
             if code != 400:
                 break
+            if not _DBG:
+                _DBG.append(1)
+                try:
+                    body = e.read()[:300].decode("utf-8", "replace")
+                except Exception:
+                    body = "?"
+                print("  [diag] first 400 for %s: %s" % (base % (t, m, m), body))
     print("  page views of %s unknown: %s" % (title, str(err)[:100]))
     return None                              # unknown: do not block the topic
 def wiki(title):
