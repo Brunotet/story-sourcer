@@ -1,16 +1,16 @@
-KEEP 0.576 Chop suey ~ Organic food
-KEEP 0.569 Video on demand ~ Compact disc
-KEEP 0.552 Cinco de Mayo ~ Black Friday (shopping)
-DROP 0.624 Sparks (drink) ~ Orange juice
-DROP 0.638 Email ~ Gmail
-DROP 0.632 Grits ~ Corn flakes
-DROP 0.686 Reuse of bottles ~ Bottled water
-KEEP 0.578 Thanksgiving dinner ~ Black Friday (shopping)
-DROP 0.620 5-hour Energy ~ Breakfast importance
-KEEP 0.538 Subscription business model ~ impulse buying
-KEEP 0.605 Pepsi Challenge ~ Diet soda
-KEEP 0.578 Soy sauce ~ Orange juice
+KEEP 0.548 Smokeless tobacco ~ Deodorant
+DROP 0.636 Handkerchief ~ Deodorant
+KEEP 0.618 Coffee ~ Nespresso
+KEEP 0.567 Post-it note ~ Plastic wrap
+KEEP 0.611 Sales promotion ~ impulse buying
+KEEP 0.505 Mentorship ~ Brainstorming
+KEEP 0.558 Gyros ~ Spinach
 KEEP 0.583 Rickey (cocktail) ~ Spinach
-KEEP 0.591 Crayola ~ Tiffany & Co.
-KEEP 0.580 Rabbit's foot ~ Easter Bunny
-kept 10 of 15 (limit 3, threshold 0.62)
+KEEP 0.584 Samovar ~ Tea bag
+KEEP 0.566 Instant noodles ~ Breakfast importance
+KEEP 0.514 Hoosier cabinet ~ supermarket layout
+KEEP 0.527 Nike (mythology) ~ Deodorant
+KEEP 0.545 Candle ~ Deodorant
+KEEP 0.470 Cloud storage ~ Shopping cart
+DROP 0.652 Snack ~ Calorie
+kept 13 of 15 (limit 3, threshold 0.62)
