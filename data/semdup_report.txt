@@ -1,16 +1,16 @@
-KEEP 0.555 Hair conditioner ~ Deodorant
-KEEP 0.515 Sega Genesis ~ Monopoly (game)
-KEEP 0.581 Coupon ~ Black Friday (shopping)
-KEEP 0.552 Set-top box ~ Universal Product Code
-DROP 0.632 Grits ~ Corn flakes
-KEEP 0.580 Rabbit's foot ~ Easter Bunny
-DROP 0.631 Lottery ~ Monopoly (game)
-KEEP 0.545 Pencil ~ Break (work)
-KEEP 0.538 Castile soap ~ Absinthe
-KEEP 0.565 Cashless society ~ Consumerism
-KEEP 0.557 Coffee roasting ~ Nespresso
-KEEP 0.594 Almond milk ~ Got Milk?
-DROP 0.703 Convection oven ~ Microwave oven
-DROP 0.627 Gatorade ~ Diet soda
-DROP 0.637 Dollar Shave Club ~ Gillette
-kept 10 of 15 (limit 3, threshold 0.62)
+DROP 0.630 Kellogg's ~ Breakfast importance
+KEEP 0.588 Green tea ~ Tea bag
+KEEP 0.564 Poisoned candy myths ~ Corn flakes
+KEEP 0.505 Mentorship ~ Brainstorming
+KEEP 0.591 Noise-cancelling headphones ~ Virtual reality headset
+KEEP 0.558 Gyros ~ Spinach
+KEEP 0.611 Sales promotion ~ impulse buying
+DROP 0.659 Online shopping ~ Black Friday (shopping)
+KEEP 0.588 Buy now, pay later ~ impulse buying
+KEEP 0.531 Video on demand ~ impulse buying
+KEEP 0.525 Amusement park ~ Monopoly (game)
+KEEP 0.539 Hair bleaching ~ Massage
+DROP 0.652 Snack ~ Calorie
+KEEP 0.560 Lite-Brite ~ Easter Bunny
+DROP 0.636 Handkerchief ~ Deodorant
+kept 11 of 15 (limit 3, threshold 0.62)
