@@ -1,16 +1,16 @@
-KEEP 0.560 Subscription box ~ Universal Product Code
-KEEP 0.522 Virtual reality headset ~ Pedometer
-KEEP 0.578 Soy sauce ~ Orange juice
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.527 Nike (mythology) ~ Deodorant
-DROP 0.662 Wallet ~ credit cards
-KEEP 0.567 African black soap ~ Absinthe
-KEEP 0.581 Toupée ~ Deodorant
-KEEP 0.602 Vegetarianism ~ Consumerism
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-KEEP 0.590 Wowcher ~ Black Friday (shopping)
+KEEP 0.555 Hair conditioner ~ Deodorant
+KEEP 0.545 Candle ~ Deodorant
+KEEP 0.529 Panda Express ~ Michelin Guide
+DROP 0.635 Lipovitan ~ Nespresso
 KEEP 0.515 Sega Genesis ~ Monopoly (game)
-KEEP 0.523 Password strength ~ Pepsodent
-DROP 0.637 Dollar Shave Club ~ Gillette
-KEEP 0.569 Fortune cookie ~ Breakfast importance
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.581 Toupée ~ Deodorant
+KEEP 0.580 Rabbit's foot ~ Easter Bunny
+KEEP 0.567 African black soap ~ Absinthe
+KEEP 0.545 Pencil ~ Break (work)
+KEEP 0.526 American Eagle Outfitters ~ Dress code
+KEEP 0.572 Matcha ~ Tea bag
+KEEP 0.581 Ajax (cleaning product) ~ Deodorant
+KEEP 0.587 Red velvet cake ~ Gelatin desserts
+KEEP 0.580 420 (cannabis culture) ~ Dress code
+KEEP 0.531 Video on demand ~ impulse buying
+kept 14 of 15 (limit 3, threshold 0.62)
