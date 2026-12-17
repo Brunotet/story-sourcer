@@ -1,16 +1,16 @@
-DROP 0.630 Kellogg's ~ Breakfast importance
-KEEP 0.588 Green tea ~ Tea bag
-KEEP 0.564 Poisoned candy myths ~ Corn flakes
-KEEP 0.505 Mentorship ~ Brainstorming
-KEEP 0.591 Noise-cancelling headphones ~ Virtual reality headset
-KEEP 0.558 Gyros ~ Spinach
-KEEP 0.611 Sales promotion ~ impulse buying
-DROP 0.659 Online shopping ~ Black Friday (shopping)
-KEEP 0.588 Buy now, pay later ~ impulse buying
-KEEP 0.531 Video on demand ~ impulse buying
-KEEP 0.525 Amusement park ~ Monopoly (game)
+KEEP 0.560 Subscription box ~ Universal Product Code
 KEEP 0.539 Hair bleaching ~ Massage
-DROP 0.652 Snack ~ Calorie
 KEEP 0.560 Lite-Brite ~ Easter Bunny
-DROP 0.636 Handkerchief ~ Deodorant
-kept 11 of 15 (limit 3, threshold 0.62)
+KEEP 0.553 S&H Green Stamps ~ Shopping cart
+KEEP 0.564 Poisoned candy myths ~ Corn flakes
+KEEP 0.579 Cufflink ~ Dress code
+KEEP 0.568 Schoolies week ~ Black Friday (shopping)
+KEEP 0.527 Noise-cancelling headphones ~ Deodorant
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.602 Vegetarianism ~ Consumerism
+KEEP 0.570 Yoga mat ~ Lululemon
+KEEP 0.618 Coffee ~ Nespresso
+KEEP 0.580 420 (cannabis culture) ~ Dress code
+DROP 0.652 Snack ~ Calorie
+KEEP 0.572 Tampon ~ Deodorant
+kept 13 of 15 (limit 3, threshold 0.62)
