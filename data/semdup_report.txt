@@ -1,16 +1,16 @@
 KEEP 0.555 Hair conditioner ~ Deodorant
-KEEP 0.545 Candle ~ Deodorant
-KEEP 0.529 Panda Express ~ Michelin Guide
-DROP 0.635 Lipovitan ~ Nespresso
 KEEP 0.515 Sega Genesis ~ Monopoly (game)
-KEEP 0.581 Toupée ~ Deodorant
+KEEP 0.581 Coupon ~ Black Friday (shopping)
+KEEP 0.552 Set-top box ~ Universal Product Code
+DROP 0.632 Grits ~ Corn flakes
 KEEP 0.580 Rabbit's foot ~ Easter Bunny
-KEEP 0.567 African black soap ~ Absinthe
+DROP 0.631 Lottery ~ Monopoly (game)
 KEEP 0.545 Pencil ~ Break (work)
-KEEP 0.526 American Eagle Outfitters ~ Dress code
-KEEP 0.572 Matcha ~ Tea bag
-KEEP 0.581 Ajax (cleaning product) ~ Deodorant
-KEEP 0.587 Red velvet cake ~ Gelatin desserts
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-KEEP 0.531 Video on demand ~ impulse buying
-kept 14 of 15 (limit 3, threshold 0.62)
+KEEP 0.538 Castile soap ~ Absinthe
+KEEP 0.565 Cashless society ~ Consumerism
+KEEP 0.557 Coffee roasting ~ Nespresso
+KEEP 0.594 Almond milk ~ Got Milk?
+DROP 0.703 Convection oven ~ Microwave oven
+DROP 0.627 Gatorade ~ Diet soda
+DROP 0.637 Dollar Shave Club ~ Gillette
+kept 10 of 15 (limit 3, threshold 0.62)
