@@ -1,16 +1,16 @@
-DROP 0.703 Convection oven ~ Microwave oven
-KEEP 0.560 Lite-Brite ~ Easter Bunny
-DROP 0.638 Email ~ Gmail
-KEEP 0.531 Video on demand ~ impulse buying
-KEEP 0.584 Samovar ~ Tea bag
-KEEP 0.553 S&H Green Stamps ~ Shopping cart
-KEEP 0.512 Comic Relief ~ Disposable diapers
-KEEP 0.566 Instant noodles ~ Breakfast importance
-KEEP 0.538 Castile soap ~ Absinthe
 KEEP 0.578 Lye ~ Absinthe
+KEEP 0.580 Scrub Daddy ~ Plastic wrap
+DROP 0.637 Dollar Shave Club ~ Gillette
+DROP 0.632 Tea (meal) ~ Breakfast importance
+KEEP 0.568 Schoolies week ~ Black Friday (shopping)
 KEEP 0.527 Noise-cancelling headphones ~ Deodorant
-KEEP 0.567 Himalayan salt ~ Carrot
-KEEP 0.584 Whole wheat bread ~ Breakfast importance
-DROP 0.627 Gatorade ~ Diet soda
-DROP 0.680 Low sodium diet ~ Diet soda
+KEEP 0.521 Naturopathy ~ Massage
+DROP 0.652 Snack ~ Calorie
+DROP 0.631 Lottery ~ Monopoly (game)
+KEEP 0.567 Post-it note ~ Plastic wrap
+KEEP 0.589 Haute cuisine ~ Michelin Guide
+KEEP 0.475 Fan death ~ Red Bull
+KEEP 0.564 Fish and chips ~ Spinach
+KEEP 0.582 Hydrox ~ Bottled water
+KEEP 0.611 Sales promotion ~ impulse buying
 kept 11 of 15 (limit 3, threshold 0.62)
