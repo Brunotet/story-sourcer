@@ -1,16 +1,16 @@
-KEEP 0.548 Smokeless tobacco ~ Deodorant
-DROP 0.636 Handkerchief ~ Deodorant
-KEEP 0.618 Coffee ~ Nespresso
-KEEP 0.567 Post-it note ~ Plastic wrap
-KEEP 0.611 Sales promotion ~ impulse buying
-KEEP 0.505 Mentorship ~ Brainstorming
-KEEP 0.558 Gyros ~ Spinach
-KEEP 0.583 Rickey (cocktail) ~ Spinach
+DROP 0.703 Convection oven ~ Microwave oven
+KEEP 0.560 Lite-Brite ~ Easter Bunny
+DROP 0.638 Email ~ Gmail
+KEEP 0.531 Video on demand ~ impulse buying
 KEEP 0.584 Samovar ~ Tea bag
+KEEP 0.553 S&H Green Stamps ~ Shopping cart
+KEEP 0.512 Comic Relief ~ Disposable diapers
 KEEP 0.566 Instant noodles ~ Breakfast importance
-KEEP 0.514 Hoosier cabinet ~ supermarket layout
-KEEP 0.527 Nike (mythology) ~ Deodorant
-KEEP 0.545 Candle ~ Deodorant
-KEEP 0.470 Cloud storage ~ Shopping cart
-DROP 0.652 Snack ~ Calorie
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.538 Castile soap ~ Absinthe
+KEEP 0.578 Lye ~ Absinthe
+KEEP 0.527 Noise-cancelling headphones ~ Deodorant
+KEEP 0.567 Himalayan salt ~ Carrot
+KEEP 0.584 Whole wheat bread ~ Breakfast importance
+DROP 0.627 Gatorade ~ Diet soda
+DROP 0.680 Low sodium diet ~ Diet soda
+kept 11 of 15 (limit 3, threshold 0.62)
