@@ -1,171 +1,169 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, youtube, zoom (software)
-NO-FAME Multivitamin (51 page views a day)
-NO-STORY Reactive hypoglycemia (0 markers)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Cold shower
-NO-STORY Vitamin C (2 markers)
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-WIKI Probiotic yogurt
-SKIP-DUP-CANON Tea (meal)
-SKIP-DUP-CANON Chewing gum
-NO-STORY Hand sanitizer (1 markers)
-NO-WIKI Detergent scent
-SKIP-DUP-TITLE Air freshener
-NO-STORY Dental floss (2 markers)
-NO-WIKI Weight‑loss pills
-NO-STORY Coconut oil (1 markers)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-STORY Herbal medicine (2 markers)
-NO-FAME Morning Coffee (song) (3 page views a day)
-NO-WIKI Skipping breakfast
-SKIP-DUP-CANON Protein supplement
-SKIP-DUP-CANON Massage
-SKIP-DUP-CANON Cold medicine
-NO-STORY Vitamin D (1 markers)
-SKIP-DUP-TITLE Sugar substitute
-NO-FAME Fitness tracker (28 page views a day)
-SKIP-DUP-TITLE Essential oil
-NO-WIKI Detox foot bath
-NO-FAME Cold brew (8 page views a day)
-NO-WIKI Morning stretch
-NO-STORY Power nap (2 markers)
-NO-WIKI Multitasking
-NO-FAME Standing desk (35 page views a day)
-NO-WIKI Email etiquette
-NO-WIKI Open office
-SKIP-DUP-TITLE Coffee break
-NO-WIKI Friday casual
-NO-FAME Team building (31 page views a day)
-SKIP-DUP-CANON Whiteboard
-NO-FAME Break (work) (23 page views a day)
-NO-STORY Work from Home (song) (1 markers)
-NO-WIKI Office plants
-NO-WIKI Daily stand‑up
-NO-WIKI Email subject caps
-NO-WIKI Water cooler talk
-NO-WIKI Coffee mug etiquette
-NO-WIKI Cubicle walls
-NO-WIKI Office birthday cake
-NO-WIKI Ping‑pong break
-NO-WIKI Friday report
-NO-WIKI Silent office
-NO-WIKI Coffee machine queue
-NO-WIKI Desk declutter
-NO-WIKI Office happy hour
-NO-WIKI Morning meeting
-NO-WIKI Weekly newsletter
-NO-STORY Calendar (2 markers)
-NO-WIKI Office thermostat
-NO-WIKI Coffee caffeine myth
-NO-WIKI Friday email blast
-NO-WIKI Lunch‑and‑learn
-SKIP-DUP-TITLE Breakfast cereal
-NO-STORY Sugar Rush (British TV series) (2 markers)
-NO-STORY Joint cracking (0 markers)
-SKIP-DUP-CANON Pedometer
-NO-FAME Car seat (24 page views a day)
-NO-STORY Deciduous teeth (1 markers)
-NO-WIKI Red wine health
-NO-WIKI Vitamin C cold
-NO-WIKI Gym membership
-NO-FAME Organic certification (26 page views a day)
-NO-STORY Influenza vaccine (1 markers)
-SKIP-DUP-TITLE Seat belt
-NO-WIKI Airplane turbulence
-NO-WIKI Left‑handedness
-NO-STORY Human hair growth (0 markers)
-NO-WIKI Brain usage myth
-SKIP-DUP-CANON Cold Pizza
-NO-WIKI Sunscreen myth
-NO-WIKI Night vision carrots
-NO-WIKI Weight‑loss tea
-SKIP-DUP-TITLE Bottled water
-SKIP-DUP-TITLE Red Bull
-NO-WIKI Always
-NO-FAME Colon cleansing (57 page views a day)
-NO-FAME Tripp Trapp (25 page views a day)
-NO-FAME Baby sling (26 page views a day)
-NO-FAME Daz (detergent) (12 page views a day)
-NO-FAME Filing cabinet (38 page views a day)
-NO-FAME G Fuel (50 page views a day)
-NO-FAME King of Shaves (6 page views a day)
-NO-FAME Mate cocido (24 page views a day)
-NO-FAME Spic and Span (34 page views a day)
-NO-FAME Vault (drink) (52 page views a day)
-NO-FAME Coworking (51 page views a day)
-NO-FAME Virtual workplace (9 page views a day)
-NO-FAME Juice fasting (24 page views a day)
-NO-FAME Playpen (18 page views a day)
-NO-FAME Shower gel (42 page views a day)
-NO-FAME Money clip (18 page views a day)
-NO-FAME Wine rack (4 page views a day)
-NO-FAME Sugar bowl (8 page views a day)
-NO-FAME Halloween card (5 page views a day)
-NO-FAME Medical glove (28 page views a day)
-NO-FAME Earplug (43 page views a day)
-NO-FAME Scouring powder (14 page views a day)
-NO-FAME Hai Karate (59 page views a day)
-NO-FAME Carlton Draught: Big Ad (9 page views a day)
-NO-FAME Life Alert Emergency Response (22 page views a day)
-NO-FAME Hand dryer (14 page views a day)
+removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, youtube, zoom (software)
 NO-FAME Ready-to-assemble furniture (29 page views a day)
-NO-FAME Blue Hawaii (cocktail) (59 page views a day)
-NO-FAME Whole30 (11 page views a day)
-NO-FAME Demon Energy (4 page views a day)
+NO-FAME Rebate (marketing) (40 page views a day)
+NO-FAME Daz (detergent) (12 page views a day)
+NO-FAME Moonpig (38 page views a day)
+NO-FAME Catch It, Bin It, Kill It (5 page views a day)
 NO-FAME Pocket protector (32 page views a day)
-SKIP-DUP-CANON Chanel No. 5
-NO-FAME Fine to Flush (5 page views a day)
+NO-FAME Pin-back button (33 page views a day)
+NO-FAME Headphone amplifier (12 page views a day)
+NO-FAME Scouring powder (14 page views a day)
+NO-FAME King of Shaves (6 page views a day)
+NO-FAME Earplug (43 page views a day)
+NO-FAME Baby sling (26 page views a day)
+NO-FAME Barber chair (9 page views a day)
+NO-FAME Strawberry cake (30 page views a day)
+NO-FAME Ambronite (1 page views a day)
+NO-FAME Vampiro (cocktail) (27 page views a day)
 NO-FAME Formula 409 (25 page views a day)
+NO-FAME Noom (31 page views a day)
+NO-FAME Spic and Span (34 page views a day)
+NO-FAME Sugar bowl (8 page views a day)
+NO-FAME Demon Energy (4 page views a day)
+NO-FAME Aqua Velva (43 page views a day)
+NO-FAME Toilet roll holder (11 page views a day)
+NO-FAME Money clip (18 page views a day)
+NO-TOPIC Blue Hawaii (page is not a brand, product or belief)
+NO-FAME Juice fasting (24 page views a day)
+NO-FAME Mitchum (16 page views a day)
+NO-FAME Hype Energy Drinks (10 page views a day)
+NO-FAME Shower gel (42 page views a day)
+NO-FAME Barbasol (33 page views a day)
+NO-FAME Share a Coke (38 page views a day)
+NO-FAME Canopy bed (58 page views a day)
+NO-FAME Playpen (18 page views a day)
+NO-FAME Bon Ami (54 page views a day)
+NO-FAME Whole30 (11 page views a day)
+NO-FAME Colon cleansing (57 page views a day)
+NO-FAME The New Yorker tote bag (0 page views a day)
+NO-FAME Flextime (24 page views a day)
+NO-FAME Coca Colla (13 page views a day)
 NO-FAME Activated charcoal cleanse (13 page views a day)
-NO-FAME Snuggle (27 page views a day)
-DROP 0.721 Energy drink (history/bank)
-KEEP 0.589 Marker pen
-DROP 0.702 Sneakers (history/bank)
-KEEP 0.671 Mouthwash
-KEEP 0.639 Butterscotch
-KEEP 0.590 Aloha shirt
-KEEP 0.661 Honey Monster Puffs
-KEEP 0.593 Hammock
-KEEP 0.684 Jucy Lucy
-KEEP 0.673 Poutine
-KEEP 0.638 Strawberry Shortcake
-DROP 0.765 Credit card (history/bank)
-KEEP 0.637 Paper towel
-KEEP 0.678 Prime (drink)
-KEEP 0.664 Almond Joy
-KEEP 0.662 Muesli
-KEEP 0.605 Mozart effect
-KEEP 0.631 Nosegay
-KEEP 0.617 Dickies
-KEEP 0.636 Warheads (candy)
-KEEP 0.604 WW International
-KEEP 0.561 Discord
-KEEP 0.573 Drakkar Noir
-KEEP 0.671 Smarties
-KEEP 0.596 Tony the Tiger
-DROP 0.703 Le Male (new candidate)
-KEEP 0.647 Meal deal
-KEEP 0.627 Lazy Susan
-DROP 0.713 Mrs. Claus (history/bank)
-KEEP 0.641 Jeans
-KEEP 0.627 Food truck
-KEEP 0.668 Hot buttered rum
-DROP 0.711 Headphones (history/bank)
-KEEP 0.682 Sour Patch Kids
-KEEP 0.690 Bedtime procrastination
-DROP 0.718 Dragée (new candidate)
-DROP 0.734 Gin and tonic (history/bank)
-KEEP 0.696 Sting Energy
-KEEP 0.621 Singapore sling
-KEEP 0.684 Rock candy
-KEEP 0.610 Outlet store
-KEEP 0.644 Olestra
-KEEP 0.642 Mentos
-KEEP 0.634 Murphy bed
-KEEP 0.661 Loco moco
-DROP 0.768 McDonald's Monopoly (history/bank)
-DROP 0.704 Liquorice allsorts (new candidate)
-KEEP 0.692 Personal care products
-KEEP 0.661 The dress
-KEEP 0.655 Swedish Fish
-candidates 169, resolved with a real story 50, added 40, waiting for a question 561, bank size 238
+NO-FAME Hand dryer (14 page views a day)
+NO-FAME Laundry ball (17 page views a day)
+NO-FAME Dior Saddle bag (29 page views a day)
+NO-WIKI Cold shower
+NO-STORY Deciduous teeth (1 markers)
+SKIP-DUP-CANON Detoxification (alternative medicine)
+NO-STORY Hair care (0 markers)
+SKIP-DUP-CANON Protein supplement
+NO-FAME Morning Coffee (song) (3 page views a day)
+NO-STORY Stretching (1 markers)
+NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
+NO-STORY Dental floss (2 markers)
+NO-FAME Cold compression therapy (8 page views a day)
+NO-STORY Egg white (0 markers)
+NO-STORY Fasting (2 markers)
+SKIP-DUP-CANON Chewing gum
+NO-WIKI Banana potassium
+SKIP-DUP-CANON Tea (meal)
+NO-WIKI Cold weather flu
+NO-STORY Coconut oil (1 markers)
+SKIP-DUP-CANON Massage
+SKIP-DUP-CANON Cold Pizza
+NO-WIKI Morning run
+NO-FAME Cold brew (8 page views a day)
+NO-WIKI Ear cleaning
+NO-WIKI Spicy food metabolism
+NO-WIKI Milk before bed
+NO-WIKI Hand washing duration
+NO-WIKI Multitasking
+NO-STORY Power nap (2 markers)
+NO-WIKI Open office
+SKIP-DUP-TITLE Brainstorming
+NO-WIKI Water cooler talk
+SKIP-DUP-TITLE Dress code
+NO-WIKI Office plants
+SKIP-DUP-TITLE Coffee break
+NO-FAME Team building (31 page views a day)
+NO-STORY Work from Home (song) (1 markers)
+NO-WIKI Flexible hours
+NO-FAME Break (work) (23 page views a day)
+NO-FAME Agenda (meeting) (52 page views a day)
+NO-WIKI Friday feeling
+SKIP-DUP-CANON Email
+NO-FAME Digital detox (55 page views a day)
+NO-STORY Work–life balance (1 markers)
+NO-WIKI Annual review
+NO-WIKI Quiet office
+NO-FAME Open mic (44 page views a day)
+NO-WIKI Lunch and learn
+NO-FAME Casual Friday (The Office) (30 page views a day)
+NO-WIKI Desk clutter
+NO-WIKI Work coffee
+NO-STORY Electric battery (2 markers)
+NO-STORY USB-C (1 markers)
+SKIP-DUP-TITLE Screen Time
+SKIP-DUP-TITLE Password Strength
+NO-STORY Patch (computing) (1 markers)
+SKIP-DUP-TITLE Cloud Storage
+SKIP-DUP-CANON Smartwatch
+NO-WIKI Bluetooth Earbuds
+NO-WIKI Streaming Quality
+SKIP-DUP-CANON Self-checkout
+NO-WIKI QR Codes
+NO-WIKI Voice Assistants
+NO-WIKI Online Reviews
+SKIP-DUP-CANON Blue Light (unit)
+SKIP-DUP-CANON Home automation
+NO-WIKI E‑books
+NO-WIKI Streaming Subscriptions
+NO-WIKI Bluetooth Pairing
+NO-WIKI App Updates
+NO-WIKI Data Caps
+NO-WIKI Fast Charging
+NO-STORY Password manager (1 markers)
+NO-WIKI Social Media Likes
+NO-STORY Virtual private network (0 markers)
+NO-WIKI Smartphone Camera
+NO-STORY Digital wallet (2 markers)
+NO-STORY Reactive hypoglycemia (0 markers)
+NO-STORY Joint cracking (0 markers)
+NO-WIKI Skipping breakfast
+NO-WIKI Red wine health
+NO-WIKI Morning jog
+NO-STORY Vitamin C (2 markers)
+SKIP-DUP-TITLE Fast fashion
+NO-WIKI Weekend brunch
+NO-WIKI Airplane peanuts
+NO-WIKI Gym selfies
+NO-WIKI Streaming binge
+NO-WIKI Ice cream brain freeze
+KEEP 0.647 Twizzlers
+KEEP 0.556 CD player
+DROP 0.719 Liquorice allsorts (new candidate)
+KEEP 0.599 Speak & Spell (toy)
+DROP 0.737 Porridge (history/bank)
+KEEP 0.651 Lotion
+KEEP 0.700 Santa Claus parade
+DROP 0.730 Nerds Gummy Clusters (history/bank)
+KEEP 0.667 Buckeye (candy)
+DROP 0.738 Gin and tonic (history/bank)
+KEEP 0.675 Dragée
+KEEP 0.604 Le Male
+KEEP 0.675 Christmas music
+DROP 0.726 Toothpaste (history/bank)
+DROP 0.763 McDonald's Monopoly (history/bank)
+KEEP 0.690 Jelly Babies
+KEEP 0.652 Life Savers
+KEEP 0.579 Wilkinson Sword
+KEEP 0.669 Knafeh
+KEEP 0.685 Christmas gift
+KEEP 0.695 Soan papdi
+DROP 0.755 Credit card (history/bank)
+DROP 0.722 Headphones (history/bank)
+KEEP 0.661 Nutcracker doll
+KEEP 0.646 Suit
+DROP 0.719 Just Do It (history/bank)
+KEEP 0.660 Vitamin K
+KEEP 0.613 Groupon
+DROP 0.714 Turkish delight (new candidate)
+DROP 0.702 Chunky (candy bar) (new candidate)
+KEEP 0.682 Confectionery store
+KEEP 0.636 Right to repair
+KEEP 0.669 Dots (candy)
+KEEP 0.662 Alarm clock
+KEEP 0.604 Pixel
+KEEP 0.636 Binge-watching
+KEEP 0.690 Weightlifting
+candidates 167, resolved with a real story 37, added 26, waiting for a question 539, bank size 263
