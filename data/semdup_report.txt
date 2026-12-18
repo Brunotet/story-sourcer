@@ -1,16 +1,16 @@
-KEEP 0.560 Subscription box ~ Universal Product Code
-KEEP 0.539 Hair bleaching ~ Massage
-KEEP 0.560 Lite-Brite ~ Easter Bunny
-KEEP 0.553 S&H Green Stamps ~ Shopping cart
-KEEP 0.564 Poisoned candy myths ~ Corn flakes
-KEEP 0.579 Cufflink ~ Dress code
-KEEP 0.568 Schoolies week ~ Black Friday (shopping)
-KEEP 0.527 Noise-cancelling headphones ~ Deodorant
-DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.602 Vegetarianism ~ Consumerism
-KEEP 0.570 Yoga mat ~ Lululemon
-KEEP 0.618 Coffee ~ Nespresso
-KEEP 0.580 420 (cannabis culture) ~ Dress code
+KEEP 0.556 Bullet journal ~ Brainstorming
+KEEP 0.540 Diner ~ supermarket layout
+KEEP 0.588 Buy now, pay later ~ impulse buying
+KEEP 0.578 Mozart effect ~ Cocktail party effect
+KEEP 0.602 Almond Joy ~ Gelatin desserts
+KEEP 0.567 African black soap ~ Absinthe
+KEEP 0.558 Gyros ~ Spinach
+KEEP 0.587 Red velvet cake ~ Gelatin desserts
+KEEP 0.525 Amusement park ~ Monopoly (game)
+KEEP 0.564 Fish and chips ~ Spinach
 DROP 0.652 Snack ~ Calorie
-KEEP 0.572 Tampon ~ Deodorant
+DROP 0.624 5-hour Energy ~ Green tea
+KEEP 0.545 WW International ~ Diet soda
+KEEP 0.598 Essential oil ~ Deodorant
+KEEP 0.593 Loco moco ~ Cinco de Mayo
 kept 13 of 15 (limit 3, threshold 0.62)
