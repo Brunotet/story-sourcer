@@ -1,16 +1,16 @@
-KEEP 0.556 Bullet journal ~ Brainstorming
-KEEP 0.540 Diner ~ supermarket layout
-KEEP 0.588 Buy now, pay later ~ impulse buying
-KEEP 0.578 Mozart effect ~ Cocktail party effect
-KEEP 0.602 Almond Joy ~ Gelatin desserts
-KEEP 0.567 African black soap ~ Absinthe
-KEEP 0.558 Gyros ~ Spinach
-KEEP 0.587 Red velvet cake ~ Gelatin desserts
-KEEP 0.525 Amusement park ~ Monopoly (game)
-KEEP 0.564 Fish and chips ~ Spinach
-DROP 0.652 Snack ~ Calorie
-DROP 0.624 5-hour Energy ~ Green tea
-KEEP 0.545 WW International ~ Diet soda
-KEEP 0.598 Essential oil ~ Deodorant
-KEEP 0.593 Loco moco ~ Cinco de Mayo
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.470 Cloud storage ~ Shopping cart
+KEEP 0.601 Price-based selling ~ impulse buying
+KEEP 0.578 Persil ~ Listerine
+KEEP 0.580 Scrub Daddy ~ Plastic wrap
+KEEP 0.545 Pencil ~ Break (work)
+KEEP 0.573 Strawberry Shortcake ~ Gelatin desserts
+KEEP 0.581 Ajax (cleaning product) ~ Deodorant
+KEEP 0.596 Fermentation in food processing ~ Orange juice
+KEEP 0.566 Guinness ~ Nespresso
+KEEP 0.586 Aloha shirt ~ Dress code
+DROP 0.645 Satchel ~ Tea bag
+KEEP 0.575 Smarties ~ Gillette
+KEEP 0.572 Baconator ~ Piggly Wiggly
+KEEP 0.565 Cashless society ~ Consumerism
+KEEP 0.581 Coupon ~ Black Friday (shopping)
+kept 14 of 15 (limit 3, threshold 0.62)
