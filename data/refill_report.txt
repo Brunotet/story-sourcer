@@ -1,919 +1,171 @@
-removed from bank: airline meal, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chewing gum, cold medicine, cold pizza, colgate university, compact disc, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine
-wiki lists: 6 pages, 440 entries, 3 fresh candidate titles
-wiki categories: 14 seeds, 54 categories read, 912 fresh candidate titles
-NO-STORY October Revolution (2 markers)
-NO-STORY Bolsheviks (0 markers)
-NO-STORY Tsar (2 markers)
-NO-FAME Charms Candy Company (47 page views a day)
-NO-FAME Dream art (22 page views a day)
-NO-FAME Wake therapy (16 page views a day)
-NO-WIKI Vertiko
-NO-FAME Serpentine shape (16 page views a day)
-NO-FAME Mark Blagrove (2 page views a day)
-NO-STORY Bundling (tradition) (2 markers)
-NO-STORY Unihemispheric slow-wave sleep (1 markers)
-NO-TOPIC Brendan P. Lucey (a person)
-NO-TOPIC Jerzy Sosnkowski (a person)
-NO-WIKI Stayfree
-NO-FAME Drop (loyalty program) (11 page views a day)
-NO-TOPIC Marie-Jean-Léon, Marquis d'Hervey de Saint Denys (a person)
-NO-FAME A Tale of a Tub (play) (4 page views a day)
-NO-TOPIC Patricia Urquiola (a person)
-NO-FAME Jelly Drops (5 page views a day)
-NO-WIKI Fabric tube turning
-NO-FAME Salted Nut Roll (38 page views a day)
-NO-FAME Noble Households (3 page views a day)
-NO-FAME Workplace relationship (10 page views a day)
-NO-FAME Jeffrey Rose (2 page views a day)
-NO-WIKI Pastel de choclo
-NO-STORY Doxepin (0 markers)
-NO-FAME Mobile shelving (12 page views a day)
-NO-TOPIC Alexander A. Clerk (a person)
-NO-FAME Pastillas (30 page views a day)
-NO-FAME Goody Goody Gum Drops (23 page views a day)
-NO-FAME National Day of Mourning (Canadian observance) (3 page views a day)
-NO-FAME Ask Ann Landers (53 page views a day)
-NO-WIKI Ethallobarbital
-NO-WIKI Toothpaste pump dispenser
-NO-FAME Junk drawer (20 page views a day)
-NO-WIKI Takhta
-NO-STORY Flattened rice (1 markers)
-NO-WIKI Stubbies (brand)
-NO-FAME Kantha (43 page views a day)
-NO-WIKI Kneeler
-NO-WIKI Window seat (furniture)
-NO-TOPIC Nika Zupanc (a person)
-NO-WIKI Refinishing
-NO-FAME Red Ripperz (32 page views a day)
-NO-STORY Soap (1 markers)
-NO-FAME Narcissism in the workplace (19 page views a day)
-NO-WIKI Skor
-NO-FAME Eisaku Noro Company (4 page views a day)
-NO-FAME Propaganda kimono (5 page views a day)
-NO-FAME Metamorphic library steps (5 page views a day)
-NO-WIKI Zabala (candy)
-NO-WIKI Cut (clothing)
-NO-FAME Valentine's Week (0 page views a day)
-NO-WIKI Pet furniture
-NO-FAME Hemline (45 page views a day)
-NO-FAME Clear toy candy (11 page views a day)
-NO-FAME Armscye (22 page views a day)
-NO-WIKI Cidoxepin
-NO-FAME Cleanser (23 page views a day)
-NO-FAME Cashback website (10 page views a day)
-NO-STORY Gusset (1 markers)
-NO-WIKI Spree (candy)
-NO-FAME Sweethearts (candy) (54 page views a day)
-NO-FAME Impact of the COVID-19 pandemic on healthcare workers (2 page views a day)
-NO-FAME Ana Kraš (9 page views a day)
-NO-FAME Young America, LLC (1 page views a day)
-NO-WIKI Topstitch
-NO-FAME Loyalty marketing (6 page views a day)
-NO-FAME Furniture repair (3 page views a day)
-NO-FAME Kōbako (5 page views a day)
-NO-FAME Cabinets To Go (4 page views a day)
-NO-FAME Ben Carson office furnishing scandal (4 page views a day)
-NO-FAME Tray (22 page views a day)
-NO-FAME Bed base (27 page views a day)
-NO-STORY Sex swing (1 markers)
-NO-FAME Movie gimmick (7 page views a day)
-NO-FAME Furniture made out of animals (1 page views a day)
-NO-FAME S. Kidman & Co (35 page views a day)
-NO-FAME Flybuys (New Zealand) (4 page views a day)
-NO-WIKI RedFlagDeals.com
-NO-WIKI Soban
-NO-WIKI Munch (candy bar)
-NO-FAME Easel (55 page views a day)
-NO-STORY Bed (0 markers)
-NO-FAME Promotional merchandise (30 page views a day)
-NO-WIKI Atagabalin
-NO-WIKI Berwick cockle
-NO-WIKI Soor ploom
-NO-WIKI Big Turk
-NO-WIKI Flok (company)
-NO-STORY Bank teller (2 markers)
-NO-WIKI Console television
-NO-FAME Valentine Kiss (2 page views a day)
-NO-FAME Fullpower Technologies (3 page views a day)
-NO-STORY Sleep in animals (0 markers)
-NO-WIKI Mr. Tom
-NO-FAME Shaving brush (24 page views a day)
-NO-FAME LivingSocial (15 page views a day)
-NO-WIKI Washcloth
-NO-WIKI Piromelatine
-NO-WIKI Humbug (sweet)
-NO-WIKI AppSumo
-NO-WIKI Hans Riegel Sr.
-NO-FAME Vibrating shuttle (14 page views a day)
-NO-WIKI Rossana (candy)
-NO-WIKI Beach furniture
-NO-STORY Tailor (2 markers)
-NO-FAME Midaflur (5 page views a day)
-NO-FAME Sara Mednick (2 page views a day)
-NO-FAME My Coke Rewards (9 page views a day)
-NO-WIKI Bar table
-NO-STORY Gaz (candy) (1 markers)
-NO-STORY Nocturnal penile tumescence (0 markers)
-NO-FAME Alfred J. Lewy (1 page views a day)
-NO-FAME Office lady (42 page views a day)
-NO-FAME Hrisseh (2 page views a day)
-NO-FAME Padding (33 page views a day)
-NO-WIKI Whip stitch
-NO-FAME Cruise collection (7 page views a day)
-NO-FAME Cottage furniture (0 page views a day)
-NO-FAME Hoover free flights promotion (42 page views a day)
-NO-FAME Sleepio (4 page views a day)
-NO-WIKI Vornorexant
-NO-FAME Armaria (5 page views a day)
-NO-FAME Sleep state misperception (22 page views a day)
-NO-FAME Conservation and restoration of wooden furniture (4 page views a day)
-NO-FAME Chase the Ace (8 page views a day)
-NO-STORY Blouse (2 markers)
-NO-FAME Street furniture (19 page views a day)
-NO-FAME Starch mogul (16 page views a day)
-NO-FAME Optical table (13 page views a day)
-NO-FAME Air Miles (54 page views a day)
-NO-FAME Novvot (25 page views a day)
-NO-FAME Simplicity Pattern (10 page views a day)
-NO-TOPIC Samira Rathod (a person)
-NO-FAME Fruit Gems (12 page views a day)
-NO-FAME Oral irrigator (49 page views a day)
-NO-WIKI Salux cloth
-NO-FAME Prize (marketing) (7 page views a day)
-NO-FAME Hotel loyalty program (3 page views a day)
-NO-FAME Anne-Marie Chang (1 page views a day)
-NO-FAME Serviced office (5 page views a day)
-NO-FAME FTC v. Sperry & Hutchinson Trading Stamp Co. (2 page views a day)
-NO-FAME Smocking (24 page views a day)
-NO-TOPIC Josef Fanta (a person)
-NO-WIKI Synthol (mouthwash)
-NO-FAME Oliver Boots (3 page views a day)
-NO-WIKI International Convention to Facilitate the Importation of Commercial Samples and Advertising Material
-NO-FAME Civil liability in recreational diving (0 page views a day)
-NO-WIKI Sports Mixture
-NO-FAME Safety cabinet (1 page views a day)
-NO-WIKI Radiator cabinet
-NO-WIKI Merci (candy)
-NO-FAME Cabinetry (57 page views a day)
-NO-FAME Mary Russell murders (8 page views a day)
-NO-STORY Altar (1 markers)
-NO-STORY Toothpick (0 markers)
-NO-FAME Ibotta (46 page views a day)
-NO-FAME Namtan pan (1 page views a day)
-NO-FAME Robert McCarley (1 page views a day)
-NO-FAME Driza-Bone (26 page views a day)
-NO-WIKI Patrina loukoumia
-NO-WIKI Punky's
-NO-FAME Bendicks (21 page views a day)
-NO-STORY White-collar worker (2 markers)
-NO-STORY Cupboard (0 markers)
-NO-FAME Workplace robotics safety (4 page views a day)
-NO-FAME Delta-sleep-inducing peptide (44 page views a day)
-NO-WIKI Easy Edges
-NO-FAME China cabinet (11 page views a day)
-NO-FAME Dentifrice (25 page views a day)
-NO-FAME Stitch (textile arts) (20 page views a day)
-NO-WIKI Tritik
-NO-FAME Electrically conducting yarn (1 page views a day)
-NO-FAME Chiffonier (42 page views a day)
-NO-FAME Barley sugar (37 page views a day)
-NO-STORY Sandman (2 markers)
-NO-FAME DesignTide (0 page views a day)
-NO-FAME Drug coupon (1 page views a day)
-NO-STORY Clerk (1 markers)
-NO-WIKI Contrast fabric
-NO-TOPIC Philippe Malouin (a person)
-NO-FAME Permanente Quarry (13 page views a day)
-NO-STORY The Great British Sewing Bee (1 markers)
-NO-WIKI Orange jelly candy
-NO-FAME Pattern (sewing) (40 page views a day)
-NO-FAME Travel incentive (1 page views a day)
-NO-WIKI Haya Day
-NO-WIKI Zotz (candy)
-NO-WIKI Fludiazepam
-NO-FAME Concrete furniture (1 page views a day)
-NO-FAME Professionalism (58 page views a day)
-NO-FAME Kisses (confectionery) (10 page views a day)
-NO-FAME Torrington Company (9 page views a day)
-NO-FAME Maritz, LLC (10 page views a day)
-NO-WIKI Deschloroetizolam
-NO-FAME Underarm liners (9 page views a day)
-NO-FAME Product sample (7 page views a day)
-NO-FAME Thomas Wehr (4 page views a day)
-NO-FAME Tendam (14 page views a day)
-NO-FAME Sleep epigenetics (2 page views a day)
-NO-FAME Adolescent sleep (11 page views a day)
-NO-TOPIC Charles Czeisler (a person)
-NO-WIKI Embellishment
-NO-TOPIC Kenneth Z. Altshuler (a person)
-NO-WIKI Licorice pipe
-NO-FAME Point of sale display (12 page views a day)
-NO-FAME Heated clothing (19 page views a day)
-NO-FAME Tongue cleaner (20 page views a day)
-NO-FAME Gimp (thread) (14 page views a day)
-NO-FAME Textile performance (10 page views a day)
-NO-STORY Plain dress (1 markers)
-NO-WIKI Dweebs (candy)
-NO-FAME EMO Index (0 page views a day)
-NO-FAME Room divider (16 page views a day)
-NO-WIKI Edinburgh rock
-NO-TOPIC Franz Halberg (a person)
-NO-FAME Avian sleep (9 page views a day)
-NO-TOPIC Roger Ekirch (a person)
-NO-FAME Abba-Zaba (39 page views a day)
-NO-FAME Valentine's Day in India (4 page views a day)
-NO-FAME Mortgage cashback (0 page views a day)
-NO-WIKI Trapezophoron
-NO-WIKI Kinoko no yama
-NO-WIKI Carefree (feminine hygiene)
-NO-FAME 8coupons (1 page views a day)
-NO-FAME Constant routine protocol (0 page views a day)
-NO-STORY Hard candy (2 markers)
-NO-TOPIC Una D. McCann (a person)
-NO-FAME Mechanical desk (3 page views a day)
-NO-FAME Papyrus sanitary pad (1 page views a day)
-NO-FAME Maternity clothing (10 page views a day)
-NO-FAME Chest of viols (2 page views a day)
-NO-FAME Digital card (42 page views a day)
-NO-FAME Pattern grading (4 page views a day)
-NO-WIKI Aniseed ball
-NO-FAME Gold Coast Hotel & Casino v. United States (0 page views a day)
-NO-WIKI Macroom Oatmeal
-NO-TOPIC Ronald Clark O'Bryan (a person)
-NO-WIKI King's Table
-NO-FAME Clothkits (3 page views a day)
-NO-FAME Hadji Bey (8 page views a day)
-NO-FAME Faux painting (11 page views a day)
-NO-FAME Trestle support (20 page views a day)
-NO-FAME Service bureau (6 page views a day)
-NO-FAME Carambar (36 page views a day)
-NO-STORY Dream (2 markers)
-NO-STORY Closet (1 markers)
-NO-FAME Creamoata (3 page views a day)
-NO-FAME Parlement of Foules (39 page views a day)
-NO-FAME Aquaculture of sea sponges (5 page views a day)
-NO-FAME Fruit Tingles (10 page views a day)
-NO-FAME Mailroom (14 page views a day)
-NO-FAME Korsi (48 page views a day)
-NO-STORY Patina (0 markers)
-NO-FAME Lindström (company) (7 page views a day)
-NO-FAME Chocolate-covered fruit (15 page views a day)
-NO-FAME Zaotang (7 page views a day)
-NO-STORY Towel (2 markers)
-NO-WIKI Poleá
-NO-WIKI Court cupboard
-NO-FAME Oleamide (23 page views a day)
-NO-WIKI Deuk deuk tong
-NO-FAME Campaign furniture (18 page views a day)
-NO-TOPIC Philip Low (neuroscientist) (a person)
-NO-FAME Michael L. Perlis (0 page views a day)
-NO-FAME Cereal box prize (17 page views a day)
-NO-WIKI Lemon drop (candy)
-NO-FAME Sudra (headdress) (56 page views a day)
-NO-WIKI Long Ambients 2
-NO-WIKI Metomidate
-NO-FAME Magsformiles (1 page views a day)
-NO-WIKI Weevac 6
-NO-WIKI Linen-press
-NO-WIKI Orcik candy
-NO-FAME Farfel the Dog (18 page views a day)
-NO-WIKI Great Bite
-NO-FAME Natracare (1 page views a day)
-NO-FAME Infant crying (52 page views a day)
-NO-WIKI Black Jack (confectionery)
-NO-FAME Margery Brews (2 page views a day)
-NO-WIKI PCRUSH
-NO-TOPIC Erich Dieckmann (a person)
-NO-WIKI Kongen af Danmark (confectionery)
-NO-WIKI Yellowman (candy)
-NO-WIKI Copier service
-NO-FAME Kola kanda (10 page views a day)
-NO-FAME Bed-making (9 page views a day)
-NO-TOPIC Nathaniel Kleitman (a person)
-NO-FAME Valiloxybate (12 page views a day)
-NO-FAME Familial sleep traits (7 page views a day)
-NO-TOPIC Derk-Jan Dijk (a person)
-NO-FAME Waking up early (35 page views a day)
-NO-FAME Oral care swab (7 page views a day)
-NO-STORY Confetti (1 markers)
-NO-FAME Walk-in closet (20 page views a day)
-NO-WIKI Pine Bros.
-NO-FAME Screaming jelly babies (16 page views a day)
-NO-FAME Tesco Clubcard (49 page views a day)
-NO-FAME Delorazepam (22 page views a day)
-NO-STORY Business casual (1 markers)
-NO-FAME Advocacy Index (1 page views a day)
-NO-WIKI Jujube (confectionery)
-NO-FAME Sanitary bin (4 page views a day)
-NO-FAME LoyaltyOne (4 page views a day)
-NO-FAME Balikucha (12 page views a day)
-NO-FAME Interfacing (16 page views a day)
-NO-FAME Flavorless candy (7 page views a day)
-NO-WIKI Terry's All Gold
-NO-WIKI Ipso (candy)
-NO-FAME Small office/home office (28 page views a day)
-NO-FAME Occupational injury (15 page views a day)
-NO-STORY Konpeitō (1 markers)
-NO-FAME Vinegar valentines (7 page views a day)
-NO-WIKI Sewing gauge
-NO-FAME Shit stick (47 page views a day)
-NO-WIKI Candyfreak
-NO-FAME Eplivanserin (4 page views a day)
-NO-FAME Butler's desk (3 page views a day)
-NO-TOPIC Eulie Chowdhury (a person)
-NO-WIKI Lacabòn
-NO-FAME Greek lace (1 page views a day)
-NO-TOPIC Allan Hobson (a person)
-NO-FAME Tansu (31 page views a day)
-NO-FAME Wilse B. Webb (0 page views a day)
-NO-WIKI Dreaming (journal)
-NO-WIKI Minnie and Moo: Will You Be My Valentine?
-NO-STORY Picnic at Hanging Rock (novel) (1 markers)
-NO-FAME The Red Box (4 page views a day)
-NO-FAME BahnCard (9 page views a day)
-NO-WIKI Reversible garment
-NO-FAME Layered clothing (47 page views a day)
-NO-FAME Teeth-cleaning twig (41 page views a day)
-NO-WIKI Round table (furniture)
-NO-FAME TV tray table (14 page views a day)
-NO-TOPIC Stephen LaBerge (a person)
-NO-WIKI Fluffy Stuff
-NO-STORY Maria Sharapova (2 markers)
-NO-WIKI Grange Furniture
-NO-FAME Ladies' night (19 page views a day)
-NO-TOPIC Shevy Healey (a person)
-NO-FAME Killer Legends (11 page views a day)
-NO-FAME Cortisol awakening response (50 page views a day)
-NO-WIKI Kick space
-NO-FAME Sewing circle (10 page views a day)
-NO-FAME Adrian R. Morrison (0 page views a day)
-NO-FAME Drawing pin (54 page views a day)
-NO-STORY Hawick (0 markers)
-NO-FAME Box-spring (56 page views a day)
-NO-WIKI Style line
-NO-FAME Paçoca de amendoim (57 page views a day)
-NO-FAME Wiiwish (9 page views a day)
-NO-FAME Sidarta Ribeiro (2 page views a day)
-NO-FAME The Wing (workspace) (23 page views a day)
-NO-FAME Capillary Technologies (11 page views a day)
-NO-FAME Office of the future (4 page views a day)
-NO-FAME Pier table (5 page views a day)
-NO-FAME Butterick Publishing Company (7 page views a day)
-NO-WIKI Paw feet
-NO-WIKI Groupalia
-NO-WIKI Trading jacket
-NO-FAME Pastiglie Leone (13 page views a day)
-NO-FAME Towel Power (8 page views a day)
-NO-FAME Philippa Gander (0 page views a day)
-NO-FAME Stipo a bambocci (3 page views a day)
-NO-STORY 1858 Bradford sweets poisoning (1 markers)
-NO-STORY Oatmeal (1 markers)
-NO-FAME Turkish Taffy (18 page views a day)
-NO-FAME Super Bubble (14 page views a day)
-NO-WIKI Nucrem
-NO-TOPIC India Mahdavi (a person)
-NO-TOPIC Paul Tholey (a person)
-NO-FAME Ruffle (sewing) (31 page views a day)
-NO-FAME Enterprise forms automation (3 page views a day)
-NO-FAME Cipepofol (35 page views a day)
-NO-FAME Pyrithyldione (5 page views a day)
-NO-WIKI Flatlock
-NO-FAME Probation (workplace) (16 page views a day)
-NO-STORY William Unek (2 markers)
-NO-WIKI Jacqueline Mengi
-NO-WIKI Green furniture
-NO-FAME Coverstitch (16 page views a day)
-NO-FAME Xena Workwear (1 page views a day)
-NO-FAME Plum District (0 page views a day)
-NO-FAME Incontinence pad (14 page views a day)
-NO-STORY Quick Draw McGraw (2 markers)
-NO-WIKI Gummy worms
-NO-FAME 2005 Valentine's Day bombings (5 page views a day)
-NO-FAME Wonka Gummies (4 page views a day)
-NO-FAME Long-term impact of alcohol on the brain (49 page views a day)
-NO-FAME Ferrero-Küsschen (21 page views a day)
-NO-WIKI Groupon MyCityDeal
-NO-FAME Student Price Card (2 page views a day)
-NO-TOPIC Ian Oswald (a person)
-NO-FAME Irish potato candy (31 page views a day)
-NO-FAME Strela candy (6 page views a day)
-NO-FAME Lowboy (12 page views a day)
-NO-FAME False bottom (sea ice) (5 page views a day)
-NO-FAME Toffee Crisp (19 page views a day)
-NO-WIKI Okchun-dang
-NO-STORY Sleep cycle (1 markers)
-NO-FAME Constituency office (3 page views a day)
-NO-FAME Workwear (48 page views a day)
-NO-WIKI Seat
-NO-FAME Cyclic alternating pattern (3 page views a day)
-NO-TOPIC Francis Crick (a person)
-NO-FAME Macun (20 page views a day)
-NO-WIKI Bernardo Gómez-Pimienta
-NO-WIKI Coltsfoot Rock
-NO-FAME Abgeordnetenbüro (0 page views a day)
-NO-FAME Ribbon candy (22 page views a day)
-NO-WIKI Delicious Candy Pickles Factory
-NO-FAME Cause-related loyalty marketing (0 page views a day)
-NO-WIKI Furniture Today
-NO-TOPIC Allan Rechtschaffen (a person)
-NO-WIKI Park furniture
-NO-FAME Giulio Tononi (32 page views a day)
-NO-FAME Acoustic pod (0 page views a day)
-NO-FAME Cycling kit (7 page views a day)
-NO-WIKI Steel Blue (company)
-NO-FAME Office broker (1 page views a day)
-NO-FAME Gina R. Poe (1 page views a day)
-NO-WIKI Takenoko no sato
-NO-WIKI Richard Ferber
-NO-WIKI Price markdown
-NO-FAME Clothes rail (5 page views a day)
-NO-FAME Cardboard furniture (5 page views a day)
-NO-FAME Rally towel (23 page views a day)
-NO-FAME Electronic waste in Africa (5 page views a day)
-NO-WIKI Yeot-gangjeong
-NO-FAME 2016 Layyah sweet poisoning (5 page views a day)
-NO-FAME Wiki wiki dollar (2 page views a day)
-NO-FAME Heide Candy Company (12 page views a day)
-NO-WIKI Lemon stick
-NO-FAME Fred W. Turek (1 page views a day)
-NO-WIKI Pecan log roll
-NO-WIKI Bella (brand)
-NO-FAME Modesty panel (10 page views a day)
-NO-FAME Incentive program (6 page views a day)
-NO-WIKI Godet (sewing)
-NO-STORY Hem (0 markers)
-NO-FAME Rely (tampon) (12 page views a day)
-NO-FAME Passementerie (39 page views a day)
-NO-WIKI Pear drop
-NO-WIKI Occasional furniture
-NO-WIKI Phemerazole
-NO-FAME Electronic office (1 page views a day)
-NO-FAME Valentine's Day in Bangladesh (2 page views a day)
-NO-FAME TeamBuy (0 page views a day)
-NO-WIKI Redback Boots
-NO-FAME Toner (skin care) (39 page views a day)
-NO-STORY Dolly Mixture (band) (2 markers)
-NO-WIKI Cella's
-NO-FAME Candel Astra (1 page views a day)
-NO-FAME Dream telepathy (17 page views a day)
-NO-WIKI Drop-leaf table
-NO-FAME Baxter Boots (3 page views a day)
-NO-WIKI Ripple Crisp
-NO-FAME Comp (casino) (22 page views a day)
-NO-FAME Quazepam (29 page views a day)
-NO-STORY Snow White (0 markers)
-NO-FAME Kiamoy (19 page views a day)
-NO-WIKI Badminton cabinet
-NO-FAME Bathroom cabinet (13 page views a day)
-NO-FAME Writing table (9 page views a day)
-NO-FAME 32 mm cabinetmaking system (22 page views a day)
-NO-WIKI Big Hunk
-NO-STORY Marrubium vulgare (0 markers)
-NO-FAME Audience riser (1 page views a day)
-NO-FAME Bread Financial (59 page views a day)
-NO-FAME Tart 'n' Tinys (14 page views a day)
-NO-WIKI Rhapso
-NO-FAME Pevsner v. Commissioner (1 page views a day)
-NO-FAME Cognitive neuroscience of dreams (13 page views a day)
-NO-FAME Winter ice cream (12 page views a day)
-NO-FAME Ultradian rhythm (27 page views a day)
-NO-FAME Democratized transactional giving (0 page views a day)
-NO-STORY Chick-O-Stick (2 markers)
-NO-FAME International Marine Contractors Association (5 page views a day)
-NO-STORY Doxylamine (2 markers)
-NO-WIKI Spunk (candy)
-NO-FAME Bean bag chair (44 page views a day)
-NO-FAME Bookcase (53 page views a day)
-NO-FAME Quebec (AG) v Kellogg's Co of Canada (0 page views a day)
-NO-WIKI Flying saucer (confectionery)
-NO-WIKI Peen tong
-NO-FAME Downshifting (lifestyle) (53 page views a day)
-NO-FAME Candy pumpkin (47 page views a day)
-NO-FAME Ethinamate (10 page views a day)
-NO-WIKI Star rock
-NO-WIKI Madia (furniture)
-NO-FAME Thomas Kilduff (1 page views a day)
-NO-FAME Kitchen cabinet (34 page views a day)
-NO-FAME Sportswear (fashion) (33 page views a day)
-NO-WIKI Chloralodol
-NO-STORY Bonbon (2 markers)
-NO-FAME Studio furniture (5 page views a day)
-NO-WIKI Alphenal
-NO-WIKI Lördagsgodis
-NO-WIKI ORG-25435
-NO-STORY Closet (1 markers)
-NO-TOPIC Thomas Roth (scientist) (a person)
-NO-FAME Playtex (46 page views a day)
-NO-FAME Occupational injustice (6 page views a day)
-NO-WIKI Imm Cologne
-NO-FAME Cora Tanner (0 page views a day)
-NO-FAME Goldenberg's Peanut Chews (40 page views a day)
-NO-FAME Second wind (sleep) (24 page views a day)
-NO-FAME Aplets & Cotlets (30 page views a day)
-NO-STORY Marzipan (2 markers)
-NO-FAME Phyllis Zee (1 page views a day)
-NO-FAME Carlson (company) (34 page views a day)
-NO-WIKI Zagnut
-NO-FAME Plenti (8 page views a day)
-NO-WIKI Sewing circle (Mennonite)
-NO-WIKI Sen-Sen
-NO-FAME Chinese lacquerware table (3 page views a day)
-NO-FAME Nancy Zieman (55 page views a day)
-NO-FAME Grain (textile) (16 page views a day)
-NO-WIKI Karol Tichy
-NO-STORY Slow-wave sleep (0 markers)
-NO-WIKI International Contemporary Furniture Fair
-NO-FAME Shaving cream (52 page views a day)
-NO-FAME Quiet room (10 page views a day)
-NO-FAME Razzles (23 page views a day)
-NO-WIKI Roll-out shelf
-NO-FAME Apocodeine (0 page views a day)
-NO-FAME Stormy Kromer cap (38 page views a day)
-NO-WIKI Sergio Orozco
-NO-WIKI Heirloom sewing
-NO-FAME Display case (25 page views a day)
-NO-FAME Koozh (5 page views a day)
-NO-WIKI Nordstrom Rack
-NO-STORY Familial natural short sleep (0 markers)
-NO-FAME Paperless office (15 page views a day)
-NO-WIKI Sheeel
-NO-FAME Piteado (6 page views a day)
-NO-STORY Bed rotting (1 markers)
-NO-FAME Christian Guilleminault (4 page views a day)
-NO-FAME Wax lips (26 page views a day)
-NO-FAME Digital coupon (1 page views a day)
-NO-FAME Cycling jersey (6 page views a day)
-NO-FAME Caraga candy poisonings (6 page views a day)
-NO-FAME Pastiglia (6 page views a day)
-NO-FAME Sliding bookcase (15 page views a day)
-NO-TOPIC Leigh Signal (page is not a brand, product or belief)
-NO-FAME Italy towel (45 page views a day)
-NO-FAME Force (cereal) (38 page views a day)
-NO-WIKI Getabako
-NO-FAME Kachingo (6 page views a day)
-NO-FAME Candy Raisins (9 page views a day)
-NO-FAME Oshibori (37 page views a day)
-NO-WIKI Mobile office
-NO-WIKI Drawer pull
-NO-WIKI QH-II-66
-NO-FAME Robert Stickgold (5 page views a day)
-NO-FAME Midget Gems (28 page views a day)
-NO-WIKI Callus shaver
-NO-FAME Crater Critters (3 page views a day)
-NO-FAME Trading stamps in Hong Kong (0 page views a day)
-NO-FAME Bookwheel (23 page views a day)
-NO-WIKI Love Road, Tejgaon
-NO-FAME Valentine's Day in Pakistan (1 page views a day)
-NO-FAME Bedside sleeper (9 page views a day)
-NO-WIKI Piping (sewing)
-NO-FAME Kyariaūman (25 page views a day)
-NO-WIKI Robert L. Sack
-NO-FAME Sleep and breathing (4 page views a day)
-NO-WIKI Eugene Aserinsky
-NO-FAME Monkey boots (44 page views a day)
-NO-FAME Work in compressed air (1 page views a day)
-NO-FAME Conditional rebate (0 page views a day)
-NO-FAME Hat shelf (1 page views a day)
-NO-TOPIC Claudio Stampi (a person)
-NO-FAME Food in The Chronicles of Narnia (8 page views a day)
-NO-WIKI Michael Smolensky
-NO-FAME Salone del Mobile (7 page views a day)
-NO-FAME David F. Dinges (2 page views a day)
-NO-FAME Wacky Wafers (12 page views a day)
-NO-FAME Sideboard (35 page views a day)
-NO-WIKI Monks bench
-NO-FAME Workplace deviance (6 page views a day)
-NO-STORY Casual wear (2 markers)
-NO-WIKI Metizolam
-NO-WIKI Akanes
-NO-FAME Cajeta de Celaya (40 page views a day)
-NO-FAME Honey Puffs (16 page views a day)
-NO-FAME Seam (sewing) (32 page views a day)
-NO-FAME Rossi Boots (9 page views a day)
-NO-WIKI Kube Cake
-NO-FAME Sleep medicine (38 page views a day)
-NO-WIKI Aquarium furniture
-NO-WIKI Kentucky cream candy
-NO-STORY Chifforobe (2 markers)
-NO-FAME Rotary hook (5 page views a day)
-NO-FAME Choo Choo Bar (12 page views a day)
-NO-WIKI Winter clothing
-NO-FAME Barbara Galland (0 page views a day)
-NO-FAME Hatstand (12 page views a day)
-NO-WIKI Summer's Eve
-NO-FAME Rusty Australia (8 page views a day)
-NO-FAME Cruise collection (7 page views a day)
-NO-WIKI Nik-L-Nip
-NO-FAME Frankfurt Cabinet (1 page views a day)
-NO-FAME William H. Noah (0 page views a day)
-NO-FAME Peanut butter cup (34 page views a day)
-NO-WIKI Spaving
-NO-FAME Google Offers (3 page views a day)
-NO-FAME Modern Gothic cabinet (1 page views a day)
-NO-WIKI Wazoo (candy)
-NO-WIKI Bromoureide
-NO-FAME Money-back guarantee (8 page views a day)
-NO-WIKI Tinglerz
-NO-FAME Facing (sewing) (8 page views a day)
-NO-WIKI Jeremy (bear)
-NO-FAME Blue Chip Stamps (48 page views a day)
-NO-WIKI Trim (sewing)
-NO-FAME Work etiquette (4 page views a day)
-NO-WIKI The Pee Pocket
-NO-FAME Tallboy (furniture) (21 page views a day)
-NO-WIKI Gore (fabrics)
-NO-FAME Glossary of firefighting equipment (20 page views a day)
-NO-FAME Proof of purchase (5 page views a day)
-NO-WIKI Dwa (stool)
-NO-WIKI Apple drops
-NO-WIKI Bêtise de Cambrai
-NO-WIKI Lychee Mini Fruity Gels
-NO-FAME Emmanuel Mignot (10 page views a day)
-NO-WIKI Gel wipe
-NO-FAME Cadbury Eclairs (28 page views a day)
-NO-STORY Hospital bed (2 markers)
-NO-FAME Executive suite (5 page views a day)
-NO-WIKI Self-fabric
-NO-TOPIC Russell Foster (a person)
-NO-FAME Cleaning and disinfection of personal diving equipment (7 page views a day)
-NO-FAME Sleep onset latency (21 page views a day)
-NO-FAME Adjustable shelving (4 page views a day)
-NO-WIKI Sewing with Nancy
-NO-FAME REM rebound (27 page views a day)
-NO-WIKI Caramel Apple Pops
-NO-WIKI Army & Navy sweets
-NO-FAME Gather (sewing) (7 page views a day)
-NO-FAME John Evelyn's cabinet (0 page views a day)
-NO-FAME Cerealine (2 page views a day)
-NO-WIKI Cheekies
-NO-FAME Ceinture fléchée (34 page views a day)
-NO-FAME The Original Factory Shop (32 page views a day)
-NO-FAME Allison Harvey (2 page views a day)
-NO-FAME Running of the Brides (5 page views a day)
-NO-WIKI Ford Insomnia Response to Stress Test
-NO-FAME Welsh dresser (23 page views a day)
-NO-FAME Stick candy (35 page views a day)
-NO-TOPIC Turkish Delight (1973 film) (page is not a brand, product or belief)
-NO-WIKI Captain bed
-NO-FAME Lining (sewing) (19 page views a day)
-NO-STORY Bromazepam (2 markers)
-NO-FAME The Furniture Society (1 page views a day)
-NO-FAME Chuckles (G.I. Joe) (15 page views a day)
-NO-FAME BB cream (31 page views a day)
-NO-FAME Traditional candies in Hong Kong (5 page views a day)
-NO-FAME Sat Bir Singh Khalsa (3 page views a day)
-NO-WIKI Cliffy the Clown
-NO-FAME Napoleon sweets (9 page views a day)
-NO-FAME Lutterloh (sewing) (3 page views a day)
-NO-FAME Tantalus (cabinet) (18 page views a day)
-NO-STORY Erotic furniture (2 markers)
-NO-FAME Hitschler (company) (8 page views a day)
-NO-FAME Sleep and emotions (6 page views a day)
-NO-FAME Ease (sewing) (5 page views a day)
-NO-FAME Horn furniture (2 page views a day)
-NO-FAME K-complex (21 page views a day)
-NO-WIKI Malcolm von Schantz
-NO-FAME European Youth Card (4 page views a day)
-NO-WIKI The Ice Organisation
-NO-FAME Rustic furniture (2 page views a day)
-NO-FAME Shelf (storage) (42 page views a day)
-NO-WIKI Wonka Donutz
-NO-FAME Table-setting (7 page views a day)
-NO-STORY Tert-Butyl alcohol (0 markers)
-NO-STORY Candy (0 markers)
-NO-WIKI Coal candy
-NO-FAME Niaprazine (7 page views a day)
-NO-FAME Toffee (streaming service) (14 page views a day)
-NO-FAME Corporate anniversary (5 page views a day)
-NO-FAME Pearson Candy Company, Inc. (10 page views a day)
-NO-FAME Perka (2 page views a day)
-NO-FAME Tip-top table (4 page views a day)
-NO-FAME Sergei Pankejeff (58 page views a day)
-NO-FAME Sample sale (8 page views a day)
-NO-FAME Lap desk (8 page views a day)
-NO-STORY Candy cane (2 markers)
-NO-FAME Tuck (sewing) (8 page views a day)
-NO-STORY Sleep deprivation (0 markers)
-NO-STORY Yarn (2 markers)
-NO-FAME Steel-toe boot (57 page views a day)
-NO-WIKI Floating canvas
-NO-WIKI Libresse
-NO-FAME Trucker hat (35 page views a day)
-NO-FAME Globe International (29 page views a day)
-NO-FAME Tastecard (6 page views a day)
-NO-FAME Momints (3 page views a day)
-NO-STORY Tsampa (2 markers)
-NO-WIKI Hamburger Speck
-NO-WIKI Worthy Book
-NO-FAME Paris police headquarters stabbing (10 page views a day)
-NO-FAME Overlock (51 page views a day)
-NO-FAME Scoutmob (1 page views a day)
-NO-FAME Kimbolton Cabinet (0 page views a day)
-NO-STORY Aestivation (0 markers)
-NO-FAME Belly (loyalty program) (4 page views a day)
-NO-WIKI Chess table
-NO-TOPIC William C. Dement (a person)
-NO-FAME Nesquik (cereal) (25 page views a day)
-NO-FAME Noguchi table (51 page views a day)
-NO-FAME Sugar painting (13 page views a day)
-NO-TOPIC Susan Montgomery Williams (a person)
-NO-FAME Bed frame (21 page views a day)
-NO-FAME Unicard (2 page views a day)
-NO-FAME Teak furniture (11 page views a day)
-NO-FAME Debit card cashback (11 page views a day)
-NO-WIKI KingGee
-NO-WIKI Spalliera
-NO-WIKI Felled seam
-NO-WIKI Pirulín
-NO-FAME My Nintendo (20 page views a day)
-NO-WIKI Jim Horne (neuroscientist)
-NO-FAME Maria Manaseina (3 page views a day)
-NO-FAME Wheatena (17 page views a day)
-NO-WIKI Htoe mont
-NO-WIKI Cornulețe
-NO-FAME Virtual office (12 page views a day)
-NO-FAME Chabudai (45 page views a day)
-NO-STORY Candy making (1 markers)
-NO-WIKI Sewing table
-NO-FAME Gazal Corporation (8 page views a day)
-NO-STORY Firefighter (0 markers)
-NO-FAME Ken A. Paller (1 page views a day)
-NO-FAME McNugget Caviar (20 page views a day)
-NO-WIKI Pirate coins
-NO-FAME Mary Carskadon (4 page views a day)
-NO-WIKI Hershey's Cookies 'n' Mint
-NO-FAME Sugar candy (45 page views a day)
-NO-FAME Ernest Hartmann (5 page views a day)
-NO-WIKI Footman (furniture)
-NO-FAME Intratracheal instillation (3 page views a day)
-NO-FAME Picnic table (14 page views a day)
-NO-WIKI Teapoy
-NO-WIKI Workplace listening
-NO-FAME Traditional Libyan clothing (1 page views a day)
-NO-FAME Irish dresser (6 page views a day)
-NO-FAME OfficeArrow (0 page views a day)
-NO-FAME Michel Jouvet (9 page views a day)
-NO-FAME Ann Inc. (48 page views a day)
-NO-FAME Washing mitt (9 page views a day)
-NO-TOPIC Mark Rosekind (a person)
-NO-FAME New-collar worker (8 page views a day)
-NO-FAME Carpenter jeans (21 page views a day)
-NO-TOPIC Barbara E. Jones (a person)
-NO-FAME Cellarette (15 page views a day)
-NO-STORY Notions (sewing) (1 markers)
-NO-STORY Eye of a needle (1 markers)
-NO-FAME IKEA Klippan (5 page views a day)
-NO-WIKI Console table
-NO-STORY Lucid dream (0 markers)
-NO-FAME Force (cereal) (38 page views a day)
-NO-WIKI Bořek Šípek
-NO-STORY Vladimir Putin's meeting table (2 markers)
-NO-FAME Gas rebate credit cards (0 page views a day)
-PENDING 0.602 Buckeye (candy)
-PENDING 0.572 Terry's Chocolate Orange
-PENDING 0.573 Dexmedetomidine
-PENDING 0.538 Woot
-PENDING 0.558 MSCHF
-PENDING 0.692 Chunky (candy bar)
-PENDING 0.530 Salaryman
-PENDING 0.497 Jedburgh
-PENDING 0.655 Smarties
-PENDING 0.609 Seersucker
-PENDING 0.672 Rock candy
-PENDING 0.662 Jelly Babies
-PENDING 0.684 Honey Monster Puffs
-PENDING 0.590 Volcom
-PENDING 0.629 Nectar (loyalty card)
-PENDING 0.650 Dickies
-DROP 0.720 Mounds (candy bar) (new candidate)
-DROP 0.729 Jujyfruits (new candidate)
-PENDING 0.615 Soan papdi
-PENDING 0.672 Jeans
-DROP 0.706 Dalgona (new candidate)
-PENDING 0.693 Almond Joy
-PENDING 0.685 Muesli
-DROP 0.714 Gumdrop (new candidate)
-DROP 0.851 Smarties (tablet candy) (new candidate)
-PENDING 0.588 Akubra
-PENDING 0.649 Warheads (candy)
-PENDING 0.688 Caramac
-DROP 0.738 Tootsie Roll (new candidate)
-DROP 0.729 Cadbury Creme Egg (new candidate)
-PENDING 0.664 Mentos
-PENDING 0.637 Embroidered patch
-PENDING 0.673 Loopt
-DROP 0.706 Mint (candy) (new candidate)
-PENDING 0.630 Paper towel
-PENDING 0.617 Personal care products
-DROP 0.726 Sewing (new candidate)
-PENDING 0.621 Toothpaste
-DROP 1.000 Honey Monster Puffs (new candidate)
-DROP 0.805 Rock (confectionery) (new candidate)
-DROP 0.778 Cocoa Puffs (new candidate)
-DROP 0.717 Runts (new candidate)
-DROP 0.738 Confectionery (new candidate)
-PENDING 0.674 Mackinaw jacket
-DROP 0.731 Andes chocolate mints (new candidate)
-DROP 0.774 Honey Nut Cheerios (new candidate)
-DROP 0.705 Fun Dip (new candidate)
-PENDING 0.673 Butterscotch
-PENDING 0.631 Blundstone Footwear
-PENDING 0.582 Meituan
-PENDING 0.613 Lazy Susan
-DROP 0.725 The Willy Wonka Candy Company (new candidate)
-PENDING 0.615 Aloha shirt
-PENDING 0.579 Etizolam
-PENDING 0.698 Mouthwash
-PENDING 0.680 Dragon's beard candy
-PENDING 0.678 Lemborexant
-PENDING 0.578 Outsourcing
-DROP 0.731 Honeycomb toffee (new candidate)
-PENDING 0.676 Porridge
-PENDING 0.675 Pleat
-PENDING 0.694 Phenobarbital
-DROP 0.711 Hershey's Kisses (new candidate)
-PENDING 0.678 Confectionery store
-PENDING 0.684 Nerds Gummy Clusters
-DROP 0.727 Hi-Chew (new candidate)
-PENDING 0.648 Pink-collar worker
-PENDING 0.691 Chore jacket
-PENDING 0.684 Sour Patch Kids
-PENDING 0.629 Filson (company)
-PENDING 0.597 Peter principle
-DROP 0.783 Pop Rocks (new candidate)
-DROP 0.730 Chocolate (new candidate)
-DROP 0.721 Mamba (candy) (new candidate)
-DROP 0.708 Bit-O-Honey (new candidate)
-PENDING 0.607 Groupon
-PENDING 0.685 Dots (candy)
-DROP 0.787 Candy bar (new candidate)
-DROP 0.706 Mint (candy) (new candidate)
-DROP 0.709 Caramel (new candidate)
-DROP 0.704 Wine gum (new candidate)
-PENDING 0.576 Net promoter score
-PENDING 0.645 Puma (brand)
-PENDING 0.668 Terrible Towel
-DROP 0.719 Haribo (new candidate)
-PENDING 0.629 Black bloc
-PENDING 0.609 Tony the Tiger
-DROP 0.715 Marshmallow (new candidate)
-PENDING 0.565 Surf culture
-DROP 0.762 Fry's Turkish Delight (new candidate)
-PENDING 0.641 Outlet store
-DROP 0.797 Heath bar (new candidate)
-PENDING 0.692 Life Savers
-DROP 0.706 Mint (candy) (new candidate)
-PENDING 0.640 Towel Day
-DROP 0.703 Upholstery (new candidate)
-DROP 0.749 Taffy (candy) (new candidate)
-PENDING 0.691 Lotion
-PENDING 0.652 Meal deal
-DROP 0.741 Cotton candy (new candidate)
-PENDING 0.687 Dragée
-DROP 0.782 Nerds (candy) (new candidate)
-PENDING 0.686 British country clothing
-DROP 0.733 Jelly Belly (new candidate)
-PENDING 0.544 Double feature
-PENDING 0.627 Candy Land
-DROP 0.753 Reese's Pieces (new candidate)
-PENDING 0.643 Neijuan
-DROP 0.714 Sherbet (powder) (new candidate)
-PENDING 0.647 McDonald's Monopoly
-PENDING 0.551 Saint Valentine's Day Massacre
-DROP 0.705 Gobstopper (new candidate)
-DROP 0.703 Feed sack dress (new candidate)
-DROP 0.701 Whoppers (new candidate)
-PENDING 0.669 Swedish Fish
-PENDING 0.599 Leonard v. Pepsico, Inc.
-DROP 0.732 Gummy bear (new candidate)
-DROP 0.725 Table (furniture) (new candidate)
-PENDING 0.688 Credit card
-PENDING 0.630 Desk
-DROP 0.718 Skittles (confectionery) (new candidate)
-DROP 0.772 Mr. Goodbar (new candidate)
-PENDING 0.682 Medbed
-PENDING 0.696 Twizzlers
-DROP 0.753 Lollipop (new candidate)
-DROP 0.790 Bulk confectionery (new candidate)
-DROP 0.863 Toothbrush (new candidate)
-DROP 0.764 Green Shield Stamps (history/bank)
-DROP 0.717 M&M's (new candidate)
-PENDING 0.698 Liquorice allsorts
-DROP 0.728 Nougat (new candidate)
-DROP 0.739 Snickers (new candidate)
-DROP 0.756 Gummy candy (new candidate)
-PENDING 0.699 SweeTarts
-DROP 0.707 Menstrual pad (new candidate)
-PENDING 0.672 Charleston Chew
-PENDING 0.673 Suit
-DROP 0.714 Carhartt (new candidate)
-DROP 0.701 Payday (confection) (new candidate)
-DROP 0.707 Candy corn (new candidate)
-PENDING 0.637 Toast, Inc.
-PENDING 0.688 Turkish delight
-DROP 0.714 Pixy Stix (new candidate)
-DROP 0.733 Smart casual (new candidate)
-DROP 0.731 Candy cigarette (new candidate)
-DROP 0.710 Trix (cereal) (new candidate)
-DROP 0.711 York Peppermint Pattie (new candidate)
-candidates 915, resolved with a real story 147, added 0, waiting for a question 600, bank size 198
+removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, youtube, zoom (software)
+NO-FAME Multivitamin (51 page views a day)
+NO-STORY Reactive hypoglycemia (0 markers)
+SKIP-DUP-CANON Detoxification (alternative medicine)
+NO-WIKI Cold shower
+NO-STORY Vitamin C (2 markers)
+NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
+NO-WIKI Probiotic yogurt
+SKIP-DUP-CANON Tea (meal)
+SKIP-DUP-CANON Chewing gum
+NO-STORY Hand sanitizer (1 markers)
+NO-WIKI Detergent scent
+SKIP-DUP-TITLE Air freshener
+NO-STORY Dental floss (2 markers)
+NO-WIKI Weight‑loss pills
+NO-STORY Coconut oil (1 markers)
+SKIP-DUP-CANON Detoxification (alternative medicine)
+NO-STORY Herbal medicine (2 markers)
+NO-FAME Morning Coffee (song) (3 page views a day)
+NO-WIKI Skipping breakfast
+SKIP-DUP-CANON Protein supplement
+SKIP-DUP-CANON Massage
+SKIP-DUP-CANON Cold medicine
+NO-STORY Vitamin D (1 markers)
+SKIP-DUP-TITLE Sugar substitute
+NO-FAME Fitness tracker (28 page views a day)
+SKIP-DUP-TITLE Essential oil
+NO-WIKI Detox foot bath
+NO-FAME Cold brew (8 page views a day)
+NO-WIKI Morning stretch
+NO-STORY Power nap (2 markers)
+NO-WIKI Multitasking
+NO-FAME Standing desk (35 page views a day)
+NO-WIKI Email etiquette
+NO-WIKI Open office
+SKIP-DUP-TITLE Coffee break
+NO-WIKI Friday casual
+NO-FAME Team building (31 page views a day)
+SKIP-DUP-CANON Whiteboard
+NO-FAME Break (work) (23 page views a day)
+NO-STORY Work from Home (song) (1 markers)
+NO-WIKI Office plants
+NO-WIKI Daily stand‑up
+NO-WIKI Email subject caps
+NO-WIKI Water cooler talk
+NO-WIKI Coffee mug etiquette
+NO-WIKI Cubicle walls
+NO-WIKI Office birthday cake
+NO-WIKI Ping‑pong break
+NO-WIKI Friday report
+NO-WIKI Silent office
+NO-WIKI Coffee machine queue
+NO-WIKI Desk declutter
+NO-WIKI Office happy hour
+NO-WIKI Morning meeting
+NO-WIKI Weekly newsletter
+NO-STORY Calendar (2 markers)
+NO-WIKI Office thermostat
+NO-WIKI Coffee caffeine myth
+NO-WIKI Friday email blast
+NO-WIKI Lunch‑and‑learn
+SKIP-DUP-TITLE Breakfast cereal
+NO-STORY Sugar Rush (British TV series) (2 markers)
+NO-STORY Joint cracking (0 markers)
+SKIP-DUP-CANON Pedometer
+NO-FAME Car seat (24 page views a day)
+NO-STORY Deciduous teeth (1 markers)
+NO-WIKI Red wine health
+NO-WIKI Vitamin C cold
+NO-WIKI Gym membership
+NO-FAME Organic certification (26 page views a day)
+NO-STORY Influenza vaccine (1 markers)
+SKIP-DUP-TITLE Seat belt
+NO-WIKI Airplane turbulence
+NO-WIKI Left‑handedness
+NO-STORY Human hair growth (0 markers)
+NO-WIKI Brain usage myth
+SKIP-DUP-CANON Cold Pizza
+NO-WIKI Sunscreen myth
+NO-WIKI Night vision carrots
+NO-WIKI Weight‑loss tea
+SKIP-DUP-TITLE Bottled water
+SKIP-DUP-TITLE Red Bull
+NO-WIKI Always
+NO-FAME Colon cleansing (57 page views a day)
+NO-FAME Tripp Trapp (25 page views a day)
+NO-FAME Baby sling (26 page views a day)
+NO-FAME Daz (detergent) (12 page views a day)
+NO-FAME Filing cabinet (38 page views a day)
+NO-FAME G Fuel (50 page views a day)
+NO-FAME King of Shaves (6 page views a day)
+NO-FAME Mate cocido (24 page views a day)
+NO-FAME Spic and Span (34 page views a day)
+NO-FAME Vault (drink) (52 page views a day)
+NO-FAME Coworking (51 page views a day)
+NO-FAME Virtual workplace (9 page views a day)
+NO-FAME Juice fasting (24 page views a day)
+NO-FAME Playpen (18 page views a day)
+NO-FAME Shower gel (42 page views a day)
+NO-FAME Money clip (18 page views a day)
+NO-FAME Wine rack (4 page views a day)
+NO-FAME Sugar bowl (8 page views a day)
+NO-FAME Halloween card (5 page views a day)
+NO-FAME Medical glove (28 page views a day)
+NO-FAME Earplug (43 page views a day)
+NO-FAME Scouring powder (14 page views a day)
+NO-FAME Hai Karate (59 page views a day)
+NO-FAME Carlton Draught: Big Ad (9 page views a day)
+NO-FAME Life Alert Emergency Response (22 page views a day)
+NO-FAME Hand dryer (14 page views a day)
+NO-FAME Ready-to-assemble furniture (29 page views a day)
+NO-FAME Blue Hawaii (cocktail) (59 page views a day)
+NO-FAME Whole30 (11 page views a day)
+NO-FAME Demon Energy (4 page views a day)
+NO-FAME Pocket protector (32 page views a day)
+SKIP-DUP-CANON Chanel No. 5
+NO-FAME Fine to Flush (5 page views a day)
+NO-FAME Formula 409 (25 page views a day)
+NO-FAME Activated charcoal cleanse (13 page views a day)
+NO-FAME Snuggle (27 page views a day)
+DROP 0.721 Energy drink (history/bank)
+KEEP 0.589 Marker pen
+DROP 0.702 Sneakers (history/bank)
+KEEP 0.671 Mouthwash
+KEEP 0.639 Butterscotch
+KEEP 0.590 Aloha shirt
+KEEP 0.661 Honey Monster Puffs
+KEEP 0.593 Hammock
+KEEP 0.684 Jucy Lucy
+KEEP 0.673 Poutine
+KEEP 0.638 Strawberry Shortcake
+DROP 0.765 Credit card (history/bank)
+KEEP 0.637 Paper towel
+KEEP 0.678 Prime (drink)
+KEEP 0.664 Almond Joy
+KEEP 0.662 Muesli
+KEEP 0.605 Mozart effect
+KEEP 0.631 Nosegay
+KEEP 0.617 Dickies
+KEEP 0.636 Warheads (candy)
+KEEP 0.604 WW International
+KEEP 0.561 Discord
+KEEP 0.573 Drakkar Noir
+KEEP 0.671 Smarties
+KEEP 0.596 Tony the Tiger
+DROP 0.703 Le Male (new candidate)
+KEEP 0.647 Meal deal
+KEEP 0.627 Lazy Susan
+DROP 0.713 Mrs. Claus (history/bank)
+KEEP 0.641 Jeans
+KEEP 0.627 Food truck
+KEEP 0.668 Hot buttered rum
+DROP 0.711 Headphones (history/bank)
+KEEP 0.682 Sour Patch Kids
+KEEP 0.690 Bedtime procrastination
+DROP 0.718 Dragée (new candidate)
+DROP 0.734 Gin and tonic (history/bank)
+KEEP 0.696 Sting Energy
+KEEP 0.621 Singapore sling
+KEEP 0.684 Rock candy
+KEEP 0.610 Outlet store
+KEEP 0.644 Olestra
+KEEP 0.642 Mentos
+KEEP 0.634 Murphy bed
+KEEP 0.661 Loco moco
+DROP 0.768 McDonald's Monopoly (history/bank)
+DROP 0.704 Liquorice allsorts (new candidate)
+KEEP 0.692 Personal care products
+KEEP 0.661 The dress
+KEEP 0.655 Swedish Fish
+candidates 169, resolved with a real story 50, added 40, waiting for a question 561, bank size 238
