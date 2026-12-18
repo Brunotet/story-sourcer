@@ -47,8 +47,12 @@ MAXADD = min(MAXADD, ROOM)
 # while the history further down is rich. The real story research happens later in the Brain (web dossier).
 MIN_CHARS = 1500
 MAX_TEXT = 8000
-MIN_MARKERS = 3
+MIN_MARKERS = 2
 MARKERS = ["advertis", "campaign", "marketing", "marketed", "slogan", "brand", "promot", "profit", "sold", "sales", "company", "invented", "popular", "tradition", "myth", "claim", "lobby", "consumer", "customers", "founded"]
+# The article itself has to talk about a myth, a misconception or a legend: that is what separates a belief people hold
+# (Mozart effect, Fan death, Horned helmet) from a plain product, brand or object page (Desk, Lotion, Suit, Alarm clock).
+BELIEF = re.compile(r"\b(myths?|misconceptions?|urban legends?|legends?|folklore|apocryphal|debunk\w*|falsely|erroneous\w*|mistaken\w*|popular belief|widely believed|commonly believed|commonly thought|widely held|no evidence|hoax\w*|superstitio\w*|misattribut\w*|misunderstanding|misinterpret\w*|rumou?rs?|fabricat\w*|disproved|disproven|folk belief|old wives)\b", re.I)
+MIN_BELIEF = int(os.environ.get("MIN_BELIEF", "2"))
 # a wrong match (a university, a film, a village) is rejected by what the first sentence says the page IS
 OFFTOPIC = re.compile(r"^[^.]{0,120}\bis (a|an|the) [^.]{0,60}\b(film|album|village|species|genus|university|college|mountain|mountains)\b", re.I)
 # a topic has to be something a stranger knows: the average daily page views of its Wikipedia article over the last 30 days is the check
@@ -217,6 +221,10 @@ for c in cands:
     print("  page views of %s: %s a day" % (canon, "unknown" if views is None else int(views)))
     if views is not None and views < MINVIEWS:
         report.append("NO-FAME %s (%d page views a day)" % (canon, views))
+        continue
+    nb = len(BELIEF.findall(ex))
+    if nb < MIN_BELIEF:
+        report.append("NO-BELIEF %s (the article mentions a myth or misconception %d times)" % (canon, nb))
         continue
     low = ex.lower()
     hits = [m for m in MARKERS if m in low]
