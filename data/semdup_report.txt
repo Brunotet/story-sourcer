@@ -1,16 +1,16 @@
-KEEP 0.470 Cloud storage ~ Shopping cart
-KEEP 0.601 Price-based selling ~ impulse buying
-KEEP 0.578 Persil ~ Listerine
-KEEP 0.580 Scrub Daddy ~ Plastic wrap
-KEEP 0.545 Pencil ~ Break (work)
-KEEP 0.573 Strawberry Shortcake ~ Gelatin desserts
-KEEP 0.581 Ajax (cleaning product) ~ Deodorant
-KEEP 0.596 Fermentation in food processing ~ Orange juice
+KEEP 0.570 Yoga mat ~ Lululemon
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.590 Crayola ~ Tiffany & Co.
+DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.596 Tom Collins ~ 8 Glasses Water
+KEEP 0.596 Christmas market ~ Christmas lights
+KEEP 0.595 Sour Patch Kids ~ Tooth fairy
+KEEP 0.600 Jeans ~ Dress code
+KEEP 0.601 Tiki bar ~ Cocktail party effect
+KEEP 0.545 WW International ~ Diet soda
 KEEP 0.566 Guinness ~ Nespresso
-KEEP 0.586 Aloha shirt ~ Dress code
-DROP 0.645 Satchel ~ Tea bag
-KEEP 0.575 Smarties ~ Gillette
-KEEP 0.572 Baconator ~ Piggly Wiggly
-KEEP 0.565 Cashless society ~ Consumerism
-KEEP 0.581 Coupon ~ Black Friday (shopping)
-kept 14 of 15 (limit 3, threshold 0.62)
+KEEP 0.547 Luther Burger ~ Carrot
+DROP 0.671 Sugar substitute ~ Calorie
+KEEP 0.583 Rickey (cocktail) ~ Spinach
+KEEP 0.590 Toupée ~ Hair bleaching
+kept 12 of 15 (limit 3, threshold 0.62)
