@@ -1,39 +1,208 @@
-removed from bank: airline meal, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chewing gum, cold medicine, cold pizza, colgate university, compact disc, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, persil, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine
-NO-BELIEF Rudolph the Red-Nosed Reindeer (the article mentions a myth or misconception 1 times)
-NO-BELIEF Wall Street crash of 1929 (the article mentions a myth or misconception 1 times)
-NO-BELIEF Mistletoe (the article mentions a myth or misconception 0 times)
-NO-BELIEF Trick-or-treating (the article mentions a myth or misconception 1 times)
-NO-BELIEF Pilgrimage (the article mentions a myth or misconception 0 times)
-NO-BELIEF Mad as a hatter (the article mentions a myth or misconception 0 times)
-NO-BELIEF Coca-Cola formula (the article mentions a myth or misconception 0 times)
-NO-BELIEF Chicken soup (the article mentions a myth or misconception 0 times)
-NO-WIKI Cold weather and the common cold
+removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, archimedes, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, wishbone (tv series), youtube, zoom (software)
+NO-BELIEF Milk chocolate (the article mentions a myth or misconception 0 times)
+NO-BELIEF Egg white (the article mentions a myth or misconception 0 times)
+NO-WIKI Low‑fat yogurt
+NO-WIKI Protein shakes
+NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
+NO-BELIEF Sugar substitute (the article mentions a myth or misconception 0 times)
+NO-FAME Organic milk (11 page views a day)
+NO-WIKI Whole‑grain bread
+NO-BELIEF Juice (the article mentions a myth or misconception 0 times)
+NO-WIKI Diet coffee
+SKIP-DUP-TITLE Breakfast cereal
+NO-WIKI Multigrain crackers
+SKIP-DUP-TITLE Kombucha
+NO-WIKI Detox teas
+NO-WIKI Low‑sodium soup
+NO-FAME Fruit snack (34 page views a day)
+NO-WIKI Plant‑based milk
+NO-WIKI Sugar‑free gum
+NO-WIKI Low‑carb bread
+NO-BELIEF Energy Brands (the article mentions a myth or misconception 1 times)
+NO-WIKI Meal replacement bars
+NO-WIKI Almond butter
+NO-BELIEF Coconut oil (the article mentions a myth or misconception 0 times)
+NO-WIKI Sugar‑free soda
+NO-WIKI Low‑calorie ice cream
+NO-FAME Egg substitutes (34 page views a day)
+NO-FAME Protein bar (50 page views a day)
+NO-WIKI Gluten‑free bread
+NO-WIKI Sugar‑free candy
+NO-WIKI Low‑fat cheese
+SKIP-DUP-CANON Herbal tea
+NO-BELIEF Fast food (the article mentions a myth or misconception 0 times)
+NO-BELIEF Gym (the article mentions a myth or misconception 0 times)
 NO-STORY Sugar (0 markers)
-NO-WIKI Carrot juice
-NO-STORY Rabbit (0 markers)
-NO-FAME Dog Years (novel) (15 page views a day)
-NO-TOPIC Camel (page is not a brand, product or belief)
-NO-BELIEF Bat (the article mentions a myth or misconception 1 times)
-NO-TOPIC Mount Everest (page is not a brand, product or belief)
-NO-TOPIC Napoleon (a person)
-NO-TOPIC Albert Einstein (a person)
-NO-TOPIC Thomas Edison (a person)
-NO-STORY Isaac Newton (0 markers)
-KEEP 0.656 Horseshoe
-KEEP 0.633 Spaghetti-tree hoax
-KEEP 0.556 Gendered associations of pink and blue
-KEEP 0.582 Happy Birthday to You
-KEEP 0.620 Tulip mania
-KEEP 0.688 Christmas tree
-KEEP 0.593 Groundhog Day
-KEEP 0.552 Wishbone (TV series)
-KEEP 0.635 Bloodletting
-KEEP 0.598 Nostradamus
-KEEP 0.554 Salem witch trials
-KEEP 0.634 Cowboy hat
-KEEP 0.652 Hair of the dog
-KEEP 0.609 Bull
-KEEP 0.532 Pholcidae
-KEEP 0.615 Archimedes
-DROP 0.787 Marco Polo (history/bank)
-candidates 37, resolved with a real story 17, added 16, waiting for a question 573, bank size 125
+NO-FAME Multivitamin (51 page views a day)
+NO-WIKI Organic
+NO-FAME Detoxification (53 page views a day)
+NO-WIKI Low Fat
+NO-WIKI Protein Shake
+NO-BELIEF Coupon (the article mentions a myth or misconception 0 times)
+NO-WIKI Sale
+SKIP-DUP-CANON Credit score
+NO-WIKI Cash Back
+NO-FAME Bank fee (7 page views a day)
+NO-BELIEF Insurance (the article mentions a myth or misconception 0 times)
+NO-BELIEF Retirement (the article mentions a myth or misconception 0 times)
+NO-BELIEF Budget (the article mentions a myth or misconception 0 times)
+NO-BELIEF Meal deal (the article mentions a myth or misconception 0 times)
+NO-WIKI Loyalty Card
+SKIP-DUP-CANON Free shipping
+NO-WIKI Discount Code
+NO-WIKI Price Match
+NO-WIKI Cash Discount
+NO-WIKI Premium Gas
+NO-WIKI Air Fryer
+NO-FAME Meal replacement (37 page views a day)
+NO-FAME Cold brew (8 page views a day)
+NO-FAME Birthday Candles (8 page views a day)
+NO-WIKI White wedding dress
+SKIP-DUP-CANON Rabbit's foot
+NO-WIKI Opening umbrellas indoors
+NO-WIKI Throwing rice at weddings
+NO-WIKI Black cats crossing path
+NO-WIKI Breaking a mirror
+NO-WIKI Walking under ladders
+NO-BELIEF Four-leaf clover (the article mentions a myth or misconception 1 times)
+NO-FAME First-foot (26 page views a day)
+NO-FAME New Year's resolution (15 page views a day)
+NO-WIKI Eating grapes at midnight
+NO-WIKI Throwing coins in fountains
+NO-WIKI Giving red envelopes
+NO-WIKI Stirring tea clockwise
+NO-WIKI Sweeping after sunset
+NO-WIKI Leaving bread on a plate
+NO-WIKI Avoiding the number 13
+NO-BELIEF Crossed fingers (the article mentions a myth or misconception 0 times)
+NO-WIKI Popping champagne at weddings
+NO-WIKI Saying “bless you”
+NO-WIKI Putting salt on a wound
+NO-WIKI Wearing lucky socks
+NO-WIKI Putting shoes on a table
+NO-WIKI Touching a newborn’s head
+NO-WIKI Opening a can with a knife
+NO-WIKI Eating fish on Friday
+NO-WIKI Leaving a hat on a bed
+NO-WIKI Saving the first slice of cake
+NO-WIKI Giving knives as gifts
+NO-WIKI Wearing hats indoors
+NO-WIKI Putting a broom behind the door
+NO-WIKI Shaving daily
+NO-FAME Fabric softener (59 page views a day)
+NO-WIKI Salt on ice
+NO-WIKI Red for exams
+NO-WIKI Leaving lights on
+NO-FAME Socks and sandals (32 page views a day)
+NO-WIKI Carrying a rabbit's foot
+NO-WIKI Peeling bananas
+NO-WIKI Wearing shoes inside
+NO-WIKI Sweeping feet
+NO-WIKI Leaving food out
+NO-WIKI Coffee after meals
+NO-WIKI Floss before brushing
+NO-WIKI Washing hair daily
+NO-WIKI Using a pillow for neck
+NO-WIKI Storing apples with bananas
+NO-WIKI Sweat in the shower
+NO-WIKI Cold water for face
+NO-WIKI Wearing white after wedding
+NO-WIKI Ironing clothes
+NO-WIKI Using bleach for stains
+NO-WIKI Putting forks in a dishwasher
+NO-WIKI Using a lint roller
+NO-WIKI Storing shoes upside down
+NO-WIKI Washing jeans rarely
+NO-WIKI Using toothpaste for stains
+NO-WIKI Scented candles for relaxation
+NO-WIKI Never sit on a piano
+NO-WIKI Putting a coin under the mat
+NO-WIKI Wearing sunglasses at night
+NO-FAME Whole30 (11 page views a day)
+NO-BELIEF Turkish delight (the article mentions a myth or misconception 1 times)
+NO-FAME Sani Flush (8 page views a day)
+NO-WIKI Fogg
+NO-FAME Barber chair (9 page views a day)
+NO-BELIEF Inhalant (the article mentions a myth or misconception 1 times)
+NO-BELIEF M-DISC (the article mentions a myth or misconception 0 times)
+NO-BELIEF Tiger Electronics (the article mentions a myth or misconception 0 times)
+NO-BELIEF Credit card (the article mentions a myth or misconception 0 times)
+NO-FAME Mitchum (16 page views a day)
+NO-FAME Playpen (18 page views a day)
+NO-FAME Laundry ball (17 page views a day)
+NO-BELIEF Remote control (the article mentions a myth or misconception 0 times)
+NO-BELIEF Chunky (candy bar) (the article mentions a myth or misconception 0 times)
+NO-FAME Heinz pickle pin (5 page views a day)
+NO-BELIEF Squash (drink) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Porridge (the article mentions a myth or misconception 0 times)
+NO-FAME Aqua Velva (43 page views a day)
+NO-FAME Barbasol (33 page views a day)
+SKIP-DUP-CANON Performance appraisal
+NO-BELIEF Gin and tonic (the article mentions a myth or misconception 0 times)
+NO-BELIEF B-52 (cocktail) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Simon (game) (the article mentions a myth or misconception 0 times)
+NO-FAME Swarfega (26 page views a day)
+NO-FAME SABA (hygiene products) (2 page views a day)
+NO-FAME Ready-to-assemble furniture (29 page views a day)
+NO-BELIEF Mackinaw jacket (the article mentions a myth or misconception 0 times)
+NO-BELIEF McDonald's Monopoly (the article mentions a myth or misconception 1 times)
+NO-FAME Juice fasting (24 page views a day)
+NO-FAME Sugar bowl (8 page views a day)
+NO-BELIEF Dragon's beard candy (the article mentions a myth or misconception 1 times)
+NO-FAME Bon Ami (54 page views a day)
+NO-FAME Earplug (43 page views a day)
+NO-FAME Fog Cutter (21 page views a day)
+NO-FAME Strawberry cake (30 page views a day)
+NO-FAME Coworking (51 page views a day)
+NO-FAME Glow by JLo (12 page views a day)
+NO-FAME Money clip (18 page views a day)
+NO-FAME Snuggle (27 page views a day)
+NO-FAME Rebate (marketing) (40 page views a day)
+NO-FAME Demon Energy (4 page views a day)
+NO-FAME Hay diet (41 page views a day)
+NO-FAME Life Alert Emergency Response (22 page views a day)
+NO-FAME Liquid X (2 page views a day)
+NO-FAME American Egg Board (6 page views a day)
+NO-BELIEF Chess.com (the article mentions a myth or misconception 1 times)
+SKIP-DUP-TITLE Red Bull
+NO-TOPIC Blue Hawaii (page is not a brand, product or belief)
+NO-FAME Pimp Juice (14 page views a day)
+NO-BELIEF Nectar (loyalty card) (the article mentions a myth or misconception 0 times)
+NO-FAME Hai Karate (59 page views a day)
+NO-FAME Zulily (29 page views a day)
+NO-FAME Lil-lets (3 page views a day)
+NO-BELIEF Spotify (the article mentions a myth or misconception 0 times)
+NO-FAME Activated charcoal cleanse (13 page views a day)
+NO-BELIEF Gold Blend couple (the article mentions a myth or misconception 0 times)
+NO-BELIEF Liquorice allsorts (the article mentions a myth or misconception 0 times)
+NO-FAME Formula 409 (25 page views a day)
+NO-BELIEF Surround sound (the article mentions a myth or misconception 1 times)
+NO-FAME Acqua di Giò (8 page views a day)
+NO-FAME Proraso (18 page views a day)
+NO-BELIEF Vimto (the article mentions a myth or misconception 0 times)
+NO-FAME Medical glove (28 page views a day)
+NO-FAME Vampiro (cocktail) (27 page views a day)
+NO-FAME Spic and Span (34 page views a day)
+NO-BELIEF Santa suit (the article mentions a myth or misconception 0 times)
+NO-FAME Pepsi Stuff (20 page views a day)
+NO-FAME Garden Egg chair (4 page views a day)
+NO-FAME Scouring powder (14 page views a day)
+NO-BELIEF Terry's Chocolate Orange (the article mentions a myth or misconception 0 times)
+NO-FAME Vault (drink) (52 page views a day)
+NO-BELIEF Charleston Chew (the article mentions a myth or misconception 0 times)
+NO-FAME Colon cleansing (57 page views a day)
+NO-FAME Pin-back button (33 page views a day)
+NO-FAME Pocket protector (32 page views a day)
+NO-BELIEF Towel Day (the article mentions a myth or misconception 0 times)
+NO-BELIEF Cosplay (the article mentions a myth or misconception 1 times)
+NO-BELIEF Yoga nidra (the article mentions a myth or misconception 0 times)
+DROP 0.709 Energy drink (history/bank)
+KEEP 0.682 Coffee
+KEEP 0.637 Sleep
+KEEP 0.631 Knocking on wood
+KEEP 0.658 High five
+KEEP 0.574 Gas duster
+KEEP 0.582 Toothpaste
+KEEP 0.629 Ghost
+KEEP 0.610 Headphones
+candidates 206, resolved with a real story 9, added 8, waiting for a question 569, bank size 130
