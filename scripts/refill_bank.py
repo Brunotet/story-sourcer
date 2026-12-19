@@ -47,11 +47,11 @@ MAXADD = min(MAXADD, ROOM)
 # while the history further down is rich. The real story research happens later in the Brain (web dossier).
 MIN_CHARS = 1500
 MAX_TEXT = 8000
-MIN_MARKERS = 2
+MIN_MARKERS = 1
 MARKERS = ["advertis", "campaign", "marketing", "marketed", "slogan", "brand", "promot", "profit", "sold", "sales", "company", "invented", "popular", "tradition", "myth", "claim", "lobby", "consumer", "customers", "founded"]
 # The article itself has to talk about a myth, a misconception or a legend: that is what separates a belief people hold
 # (Mozart effect, Fan death, Horned helmet) from a plain product, brand or object page (Desk, Lotion, Suit, Alarm clock).
-BELIEF = re.compile(r"\b(myths?|misconceptions?|urban legends?|legends?|folklore|apocryphal|debunk\w*|falsely|erroneous\w*|mistaken\w*|popular belief|widely believed|commonly believed|commonly thought|widely held|no evidence|hoax\w*|superstitio\w*|misattribut\w*|misunderstanding|misinterpret\w*|rumou?rs?|fabricat\w*|disproved|disproven|folk belief|old wives)\b", re.I)
+BELIEF = re.compile(r"\b(myths?|misconceptions?|urban legends?|legends?|folklore|apocryphal|debunk\w*|falsely|erroneous\w*|mistaken\w*|popular belief|widely believed|commonly believed|commonly thought|widely held|widespread belief|common belief|commonly held|contrary to (?:popular|common|widespread)|popularly (?:believed|thought|attributed)|incorrectly|wrongly|untrue|baseless|unfounded|unsubstantiated|spurious|no evidence|hoax\w*|superstitio\w*|misattribut\w*|misunderstanding|misinterpret\w*|rumou?rs?|fabricat\w*|disproved|disproven|folk belief|old wives)\b", re.I)
 MIN_BELIEF = int(os.environ.get("MIN_BELIEF", "2"))
 # a wrong match (a university, a film, a village) is rejected by what the first sentence says the page IS
 OFFTOPIC = re.compile(r"^[^.]{0,120}\bis (a|an|the) [^.]{0,60}\b(film|album|village|species|genus|university|college|mountain|mountains)\b", re.I)
@@ -82,6 +82,7 @@ def get(url, tries=6):
             time.sleep(2 * (a + 1))
     raise last
 _DBG = []
+BELIEF_N = {}
 _VM = []          # the month (YYYYMM01) for which the page view API answered; found once, then reused
 def daily_views(title):
     """average daily page views of the English Wikipedia article in one recent full month (human readers only), from the official Wikimedia REST API.
@@ -137,6 +138,7 @@ def wiki(title):
     ex = (pg.get("extract") or "").strip()
     if len(ex) < MIN_CHARS:
         return None
+    BELIEF_N[pg.get("title", title)] = len(BELIEF.findall(ex))      # counted over the WHOLE article: the myth section is often far down a long page
     return pg.get("title", title), ex[:MAX_TEXT]
 def words(s):
     return set(re.findall(r"[a-z0-9]+", s.lower()))
@@ -222,7 +224,7 @@ for c in cands:
     if views is not None and views < MINVIEWS:
         report.append("NO-FAME %s (%d page views a day)" % (canon, views))
         continue
-    nb = len(BELIEF.findall(ex))
+    nb = BELIEF_N.get(canon, len(BELIEF.findall(ex)))
     if nb < MIN_BELIEF:
         report.append("NO-BELIEF %s (the article mentions a myth or misconception %d times)" % (canon, nb))
         continue
