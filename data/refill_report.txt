@@ -1,72 +1,39 @@
 removed from bank: airline meal, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chewing gum, cold medicine, cold pizza, colgate university, compact disc, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, persil, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine
-SKIP-DUP-CANON Ten-percent-of-the-brain myth
-NO-BELIEF Joint cracking (the article mentions a myth or misconception 1 times)
-NO-STORY Glutamate flavoring (0 markers)
-NO-FAME Low-fat diet (16 page views a day)
-NO-STORY Lateralization of brain function (0 markers)
-NO-STORY Peptic ulcer disease (0 markers)
-NO-FAME Superfood (41 page views a day)
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-FAME Alkaline diet (42 page views a day)
-NO-BELIEF Ostrich (the article mentions a myth or misconception 0 times)
-NO-BELIEF Chameleon (the article mentions a myth or misconception 0 times)
-NO-BELIEF Season (the article mentions a myth or misconception 0 times)
-NO-STORY Far side of the Moon (0 markers)
-NO-BELIEF St. Bernard (dog breed) (the article mentions a myth or misconception 1 times)
-NO-BELIEF Thomas Crapper (the article mentions a myth or misconception 0 times)
-NO-BELIEF Construction of the Egyptian pyramids (the article mentions a myth or misconception 0 times)
-NO-BELIEF Caesar salad (the article mentions a myth or misconception 1 times)
-NO-BELIEF French fries (the article mentions a myth or misconception 1 times)
-NO-BELIEF Danish pastry (the article mentions a myth or misconception 0 times)
-NO-BELIEF Chicken tikka masala (the article mentions a myth or misconception 1 times)
-NO-BELIEF Mezcal (the article mentions a myth or misconception 1 times)
-NO-BELIEF Postum (the article mentions a myth or misconception 0 times)
-NO-FAME French paradox (58 page views a day)
-NO-WIKI A Diamond Is Forever
-NO-BELIEF White wedding (the article mentions a myth or misconception 0 times)
-NO-BELIEF Psychological pricing (the article mentions a myth or misconception 0 times)
-NO-BELIEF Piggy bank (the article mentions a myth or misconception 0 times)
-NO-BELIEF Monopoly (game) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Stanford prison experiment (the article mentions a myth or misconception 1 times)
-NO-BELIEF Stanford marshmallow experiment (the article mentions a myth or misconception 0 times)
-NO-FAME Power posing (52 page views a day)
-NO-BELIEF Maslow's hierarchy of needs (the article mentions a myth or misconception 1 times)
-NO-FAME Wireless device radiation and health (53 page views a day)
-NO-BELIEF SOS (the article mentions a myth or misconception 0 times)
-NO-WIKI Posh
-NO-BELIEF Golf (the article mentions a myth or misconception 1 times)
-NO-BELIEF Gratuity (the article mentions a myth or misconception 1 times)
-NO-BELIEF Humpty Dumpty (the article mentions a myth or misconception 0 times)
-NO-TOPIC Abraham G. Mills (a person)
-NO-BELIEF Pheidippides (the article mentions a myth or misconception 1 times)
-NO-FAME Hot hand (41 page views a day)
-NO-BELIEF Four-leaf clover (the article mentions a myth or misconception 1 times)
-KEEP 0.595 Tongue map
-KEEP 0.591 Vitamin C
-KEEP 0.595 Learning styles
-KEEP 0.600 Polygraph
-KEEP 0.644 Homeopathy
-KEEP 0.567 Coriolis force
-KEEP 0.579 Great Wall of China
-KEEP 0.543 Goldfish
-KEEP 0.681 Piranha
-KEEP 0.588 Chastity belt
-KEEP 0.607 Vomitorium
-KEEP 0.575 Caesarean section
-KEEP 0.580 Twinkie
-KEEP 0.574 Dom Pérignon
-KEEP 0.569 Planned obsolescence
-KEEP 0.593 Ouija
-KEEP 0.598 Tarot
-KEEP 0.571 Subliminal stimuli
-KEEP 0.547 Murder of Kitty Genovese
-KEEP 0.599 Hawthorne effect
-KEEP 0.623 Myers–Briggs Type Indicator
-KEEP 0.576 QWERTY
-KEEP 0.543 Software bug
-KEEP 0.578 Year 2000 problem
-KEEP 0.579 Eskimo words for snow
-KEEP 0.651 Sneeze
-KEEP 0.588 Ring a Ring o' Roses
-KEEP 0.569 Lady Godiva
-candidates 70, resolved with a real story 28, added 28, waiting for a question 576, bank size 109
+NO-BELIEF Rudolph the Red-Nosed Reindeer (the article mentions a myth or misconception 1 times)
+NO-BELIEF Wall Street crash of 1929 (the article mentions a myth or misconception 1 times)
+NO-BELIEF Mistletoe (the article mentions a myth or misconception 0 times)
+NO-BELIEF Trick-or-treating (the article mentions a myth or misconception 1 times)
+NO-BELIEF Pilgrimage (the article mentions a myth or misconception 0 times)
+NO-BELIEF Mad as a hatter (the article mentions a myth or misconception 0 times)
+NO-BELIEF Coca-Cola formula (the article mentions a myth or misconception 0 times)
+NO-BELIEF Chicken soup (the article mentions a myth or misconception 0 times)
+NO-WIKI Cold weather and the common cold
+NO-STORY Sugar (0 markers)
+NO-WIKI Carrot juice
+NO-STORY Rabbit (0 markers)
+NO-FAME Dog Years (novel) (15 page views a day)
+NO-TOPIC Camel (page is not a brand, product or belief)
+NO-BELIEF Bat (the article mentions a myth or misconception 1 times)
+NO-TOPIC Mount Everest (page is not a brand, product or belief)
+NO-TOPIC Napoleon (a person)
+NO-TOPIC Albert Einstein (a person)
+NO-TOPIC Thomas Edison (a person)
+NO-STORY Isaac Newton (0 markers)
+KEEP 0.656 Horseshoe
+KEEP 0.633 Spaghetti-tree hoax
+KEEP 0.556 Gendered associations of pink and blue
+KEEP 0.582 Happy Birthday to You
+KEEP 0.620 Tulip mania
+KEEP 0.688 Christmas tree
+KEEP 0.593 Groundhog Day
+KEEP 0.552 Wishbone (TV series)
+KEEP 0.635 Bloodletting
+KEEP 0.598 Nostradamus
+KEEP 0.554 Salem witch trials
+KEEP 0.634 Cowboy hat
+KEEP 0.652 Hair of the dog
+KEEP 0.609 Bull
+KEEP 0.532 Pholcidae
+KEEP 0.615 Archimedes
+DROP 0.787 Marco Polo (history/bank)
+candidates 37, resolved with a real story 17, added 16, waiting for a question 573, bank size 125
