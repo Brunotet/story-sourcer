@@ -1,1047 +1,178 @@
-removed from bank: airline meal, archimedes, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chewing gum, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, persil, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine, wishbone (tv series)
-wiki lists: 6 pages, 440 entries, 0 fresh candidate titles
-wiki categories: 14 seeds, 58 categories read, 1043 fresh candidate titles
-NO-BELIEF Fruit Stripe (the article mentions a myth or misconception 0 times)
-NO-FAME Table manners (57 page views a day)
-NO-FAME Helena Rubinstein Incorporated (45 page views a day)
-NO-FAME Tavalon Tea (1 page views a day)
-NO-FAME Jean Broke-Smith (5 page views a day)
-NO-FAME House guest (3 page views a day)
-NO-FAME Johnson's Baby (51 page views a day)
-NO-FAME Charmin (48 page views a day)
-NO-WIKI Oil of guaiac
-NO-FAME Silent Weapons for Quiet Wars (document) (55 page views a day)
-NO-BELIEF Wrigley Company (the article mentions a myth or misconception 0 times)
-NO-WIKI Eyerlekh
-NO-FAME Hair gel (35 page views a day)
-NO-FAME Big Red (gum) (54 page views a day)
-NO-BELIEF Orbit (gum) (the article mentions a myth or misconception 0 times)
-NO-FAME Curse of Muldoon (3 page views a day)
-NO-BELIEF Dr. Bronner's Magic Soaps (the article mentions a myth or misconception 0 times)
-NO-BELIEF Cinnamomum cassia (the article mentions a myth or misconception 0 times)
-NO-BELIEF Neroli (the article mentions a myth or misconception 0 times)
-NO-FAME Steller's sea ape (47 page views a day)
-NO-FAME Cinema etiquette (9 page views a day)
-NO-FAME Aligarh Institute Gazette (2 page views a day)
-NO-BELIEF Kassam Stadium (the article mentions a myth or misconception 1 times)
-NO-FAME Bubblicious (48 page views a day)
-NO-FAME Hard soap (20 page views a day)
-NO-WIKI A Nice Cup of Tea
-NO-FAME Law on Higher Education and Research (France) (1 page views a day)
-NO-FAME Eierkoek (10 page views a day)
-NO-FAME Avraham Cholodenko (0 page views a day)
-NO-FAME PÜR Gum (17 page views a day)
-NO-WIKI Rosewood oil
-NO-BELIEF Kowtow (the article mentions a myth or misconception 0 times)
-NO-FAME Moose milk (cocktail) (31 page views a day)
-NO-BELIEF Turducken (the article mentions a myth or misconception 1 times)
-NO-FAME Babington's tea room (10 page views a day)
-NO-BELIEF Turkey as food (the article mentions a myth or misconception 0 times)
-NO-FAME Drecoll (1 page views a day)
-NO-FAME Gunfire (drink) (34 page views a day)
-NO-FAME O-Pee-Chee (41 page views a day)
-NO-FAME O Boticário (12 page views a day)
-NO-BELIEF Glow & Lovely (the article mentions a myth or misconception 0 times)
-NO-FAME Nicotine gum (39 page views a day)
-NO-FAME Santalum spicatum (12 page views a day)
-NO-BELIEF Gum base (the article mentions a myth or misconception 0 times)
-NO-FAME Black bun (50 page views a day)
-NO-BELIEF Pecan pie (the article mentions a myth or misconception 0 times)
-NO-FAME Eid cuisine (10 page views a day)
-NO-FAME Glowing by JLo (2 page views a day)
-NO-FAME Prostration (Buddhism) (18 page views a day)
-NO-WIKI Ten Fu Group
-NO-WIKI Phil&teds
-NO-FAME Little Blue Book (35 page views a day)
-NO-BELIEF Prostration (the article mentions a myth or misconception 0 times)
-NO-FAME Shampoo (massage) (16 page views a day)
-NO-FAME Phisoderm (10 page views a day)
-NO-FAME Fine Hygienic Holding (6 page views a day)
-NO-FAME Tea lady (24 page views a day)
-NO-FAME Hair mousse (32 page views a day)
-NO-FAME Kusa mochi (35 page views a day)
-NO-FAME Automatic soap dispenser (4 page views a day)
-NO-FAME The School of Night (45 page views a day)
-NO-FAME Argo Tea (8 page views a day)
-NO-FAME Geletrol (2 page views a day)
-NO-BELIEF Essity (the article mentions a myth or misconception 0 times)
-NO-BELIEF Latke (the article mentions a myth or misconception 0 times)
-NO-BELIEF Nivea (the article mentions a myth or misconception 1 times)
-NO-FAME Mogollon Monster (56 page views a day)
-NO-FAME Gatorade Center (17 page views a day)
-NO-FAME Altamaha-ha (57 page views a day)
-NO-FAME Philadelphia Gum (5 page views a day)
-NO-FAME Herveys Range Heritage Tea Rooms (0 page views a day)
-NO-BELIEF Chopped liver (the article mentions a myth or misconception 0 times)
-NO-FAME Sabrage (53 page views a day)
-NO-FAME Gemstone File (55 page views a day)
-NO-FAME Missha (10 page views a day)
-NO-FAME Tea Garden Express (5 page views a day)
-NO-WIKI Le Galion
-NO-TOPIC Aligarh Muslim University (page is not a brand, product or belief)
-NO-TOPIC Quickly, Quickly (a person)
-NO-FAME Honneurs de la Cour (1 page views a day)
-NO-FAME Urdu Defence Association (5 page views a day)
-NO-FAME Irritant diaper dermatitis (40 page views a day)
-NO-BELIEF Baby powder (the article mentions a myth or misconception 0 times)
-NO-STORY Curse of the Colonel (0 markers)
-NO-BELIEF Eye of Providence (the article mentions a myth or misconception 0 times)
-NO-WIKI Moroccan black soap
-NO-BELIEF Huggies (the article mentions a myth or misconception 0 times)
-NO-FAME Bizcocho dominicano (6 page views a day)
-NO-FAME Cécred (39 page views a day)
-NO-WIKI Nana's Green Tea
-NO-BELIEF Essity (the article mentions a myth or misconception 0 times)
-NO-FAME Round of drinks (7 page views a day)
-NO-TOPIC Cananga odorata (page is not a brand, product or belief)
-NO-FAME J. & A.C. van Rossem Koninklijke Tabaksfabriek (0 page views a day)
-NO-WIKI Creamed corn
-NO-BELIEF Bubble gum (the article mentions a myth or misconception 0 times)
-NO-FAME Kruger Inc. (26 page views a day)
-NO-FAME Flag protocol (32 page views a day)
-NO-FAME Hair texture powder (16 page views a day)
-NO-FAME TRESemmé (42 page views a day)
-NO-FAME Secondary School Mathematics Curriculum Improvement Study (2 page views a day)
-NO-FAME Candied carrots (12 page views a day)
-NO-WIKI Shoseian Teahouse
-NO-FAME Sujud Tilawa (10 page views a day)
-NO-WIKI Coterie (company)
-NO-WIKI Bubbaloo
-NO-BELIEF Pampers (the article mentions a myth or misconception 1 times)
-NO-BELIEF Dove (Unilever brand) (the article mentions a myth or misconception 1 times)
-NO-FAME Tea Importation Act of 1897 (37 page views a day)
-NO-FAME Cloth diaper (26 page views a day)
-NO-BELIEF Right-wing antiglobalism (the article mentions a myth or misconception 0 times)
-NO-FAME Pain petri (3 page views a day)
-NO-FAME Lake Agnes Tea House (1 page views a day)
-NO-BELIEF The captain goes down with the ship (the article mentions a myth or misconception 1 times)
-NO-BELIEF Failure to thrive (the article mentions a myth or misconception 1 times)
-NO-WIKI Flódni
-NO-FAME NASCAR O'Reilly Auto Parts Series at Darlington Raceway (5 page views a day)
-NO-FAME Frances Virginia Tea Room (1 page views a day)
-NO-WIKI The Different Company
-NO-FAME Letter of introduction (11 page views a day)
-NO-FAME Eclipse (breath freshener) (31 page views a day)
-NO-FAME UB-85 monster hoax (15 page views a day)
-NO-FAME Exaro (6 page views a day)
-NO-BELIEF Hanukkah gelt (the article mentions a myth or misconception 1 times)
-NO-BELIEF Bic (the article mentions a myth or misconception 0 times)
-NO-FAME An Imaginative Approach to Teaching (0 page views a day)
-NO-FAME Concert etiquette (13 page views a day)
-NO-FAME Display rules (10 page views a day)
-NO-WIKI Would It Kill You to Stop Doing That?
-NO-WIKI Hart-Sport
-NO-FAME Busy work (31 page views a day)
-NO-FAME Haminados (21 page views a day)
-NO-WIKI Tea-picking opera
-NO-FAME Dr. Jart+ (14 page views a day)
-NO-BELIEF Biscuit (bread) (the article mentions a myth or misconception 0 times)
-NO-FAME Sembah (8 page views a day)
-NO-FAME Cedar oil (25 page views a day)
-NO-FAME Sports on the Gold Coast, Queensland (2 page views a day)
-NO-FAME Ashure (56 page views a day)
-NO-FAME Evenflo (12 page views a day)
-NO-WIKI Chestnut stuffing
-NO-FAME Blank Room Soup (0 page views a day)
-NO-FAME Debunker (19 page views a day)
-NO-BELIEF Mustard oil (the article mentions a myth or misconception 0 times)
-NO-WIKI Dill oil
-NO-BELIEF Pumpkin soup (the article mentions a myth or misconception 0 times)
-NO-FAME Cooperation (38 page views a day)
-NO-FAME Courtesy call (15 page views a day)
-NO-FAME Quilton (6 page views a day)
-NO-WIKI Macaroni Hamin
-NO-FAME Stroller (31 page views a day)
-NO-BELIEF Wella (the article mentions a myth or misconception 0 times)
-NO-FAME China–South Korea football rivalry (4 page views a day)
-NO-FAME Garlic oil (15 page views a day)
-NO-WIKI Kank-A
-NO-FAME Wahl Clipper (42 page views a day)
-NO-WIKI Texas dip
-NO-FAME Mimi Chocolate (14 page views a day)
-NO-BELIEF Sabich (the article mentions a myth or misconception 1 times)
-NO-FAME Military courtesy (15 page views a day)
-NO-FAME Deschooling Society (51 page views a day)
-NO-FAME Yardley London (50 page views a day)
-NO-FAME La Leche League (50 page views a day)
-NO-FAME Hawaiian Tropic (35 page views a day)
-NO-WIKI St. Catherine's taffy
-NO-FAME Low milk supply (12 page views a day)
-NO-WIKI Baby book
-NO-FAME Protocol (diplomacy) (27 page views a day)
-NO-FAME Backhousia citriodora (54 page views a day)
-NO-FAME Cressie (11 page views a day)
-NO-FAME Wat (food) (52 page views a day)
-NO-FAME Jumble (cookie) (26 page views a day)
-NO-BELIEF Pomade (the article mentions a myth or misconception 0 times)
-NO-FAME Pineapple tart (25 page views a day)
-NO-FAME Thula Baba Box (0 page views a day)
-NO-WIKI Kung Fu Tea
-NO-FAME Borghese (skincare company) (1 page views a day)
-NO-BELIEF Potato pancake (the article mentions a myth or misconception 0 times)
-NO-WIKI Jenkki
-NO-FAME Non-apology (48 page views a day)
-NO-TOPIC Myrrh (page is not a brand, product or belief)
-NO-FAME Criticism of schooling (14 page views a day)
-NO-BELIEF Dogeza (the article mentions a myth or misconception 0 times)
-NO-WIKI Chewels
-NO-WIKI Rain-Blo
-NO-BELIEF Hubba Bubba (the article mentions a myth or misconception 0 times)
-NO-FAME Bowman (brand) (25 page views a day)
-NO-WIKI The Morals of Chess
-NO-TOPIC Jo Boaler (a person)
-NO-FAME National Centre for Excellence in the Teaching of Mathematics (2 page views a day)
-NO-FAME Babywearing (24 page views a day)
-NO-FAME Tea strainer (15 page views a day)
-NO-BELIEF Curtsy (the article mentions a myth or misconception 1 times)
-NO-WIKI 4moms
-NO-FAME Brooke Bond Taj Mahal Tea House (11 page views a day)
-NO-BELIEF Pocari Sweat (the article mentions a myth or misconception 0 times)
-NO-FAME Induction (teacher training stage) (1 page views a day)
-NO-WIKI The Art of Shaving
-NO-FAME Value-added modeling (3 page views a day)
-NO-BELIEF Rod (optical phenomenon) (the article mentions a myth or misconception 0 times)
-NO-WIKI Oyster stew
-NO-FAME Tahoe Tessie (47 page views a day)
-NO-FAME C. Howard's Violet candies (22 page views a day)
-NO-FAME Peterson–Žižek debate (22 page views a day)
-NO-FAME Isostar (9 page views a day)
-NO-BELIEF Lapis legit (the article mentions a myth or misconception 0 times)
-NO-BELIEF Butterfly pea flower tea (the article mentions a myth or misconception 0 times)
-NO-TOPIC Wild turkey (page is not a brand, product or belief)
-NO-FAME Codex Labs (3 page views a day)
-NO-WIKI Tealuxe
-NO-FAME Pedagogy of Hope (7 page views a day)
-NO-FAME Wai khru (19 page views a day)
-NO-BELIEF Sweet potato pie (the article mentions a myth or misconception 0 times)
-NO-BELIEF Bazooka Joe (the article mentions a myth or misconception 1 times)
-NO-FAME Blueberry pie (54 page views a day)
-NO-BELIEF Apple pie (the article mentions a myth or misconception 0 times)
-NO-BELIEF Creed (perfume house) (the article mentions a myth or misconception 0 times)
-NO-FAME Maokong (13 page views a day)
-NO-FAME Julep (company) (4 page views a day)
-NO-FAME The Book of the Governor (5 page views a day)
-NO-BELIEF Amauti (the article mentions a myth or misconception 1 times)
-NO-BELIEF Wrigley's Spearmint (the article mentions a myth or misconception 0 times)
-NO-FAME Breast crawl (8 page views a day)
-NO-FAME Sqwincher (10 page views a day)
-NO-FAME Gossage (2 page views a day)
-NO-WIKI Dry Idea
-NO-FAME Book of the Civilized Man (10 page views a day)
-NO-FAME Courtesy (26 page views a day)
-NO-FAME Dance etiquette (3 page views a day)
-NO-FAME Koufax Curse (3 page views a day)
-NO-FAME Al-Beiruti Café (1 page views a day)
-NO-WIKI Lattafa
-NO-FAME Fazuelos (5 page views a day)
-NO-FAME Sakurayu (15 page views a day)
-NO-FAME Nice 'n Easy (hair coloring) (2 page views a day)
-NO-FAME Krizia (10 page views a day)
-NO-WIKI No. 7 (brand)
-NO-FAME Tea race (4 page views a day)
-NO-FAME Fable & Mane (0 page views a day)
-NO-WIKI White Rain
-NO-FAME Institut Nova Història (1 page views a day)
-NO-TOPIC Paco Rabanne (a person)
-NO-FAME Bronner Bros. (17 page views a day)
-NO-FAME Red bean rice (24 page views a day)
-NO-FAME Lumene (8 page views a day)
-NO-WIKI Murray's Pomade
-NO-BELIEF Sign of the cross (the article mentions a myth or misconception 1 times)
-NO-FAME Sportsmanship (54 page views a day)
-NO-WIKI Hair volumizer
-NO-WIKI Khapse
-NO-BELIEF Macaroni and cheese (the article mentions a myth or misconception 0 times)
-NO-BELIEF Más+ (the article mentions a myth or misconception 0 times)
-NO-WIKI Evermark
-NO-WIKI Proctor Valley Monster
-NO-WIKI Grecian Formula
-NO-WIKI Stove Top stuffing
-NO-WIKI Spray-on hair
-NO-BELIEF Hoppin' John (the article mentions a myth or misconception 0 times)
-NO-WIKI Canadian tea regulations
-NO-WIKI Koloocheh
-NO-WIKI Cetaphil
-NO-FAME Dushanbe Tea House (15 page views a day)
-NO-WIKI Sunbolt
-NO-FAME Posting style (50 page views a day)
-NO-FAME Frida (company) (12 page views a day)
-NO-FAME Vamp Nail Polish (9 page views a day)
-NO-FAME Lemon fork (4 page views a day)
-NO-FAME Orange oil (27 page views a day)
-NO-FAME Shiatzy Chen (13 page views a day)
-NO-FAME Good Gravy! (roller coaster) (12 page views a day)
-NO-FAME Aligarh Movement (56 page views a day)
-NO-BELIEF Mate (drink) (the article mentions a myth or misconception 1 times)
-NO-WIKI Revolution Beauty
-NO-FAME 10-K Thirst Quencher (5 page views a day)
-NO-FAME Manipogo (31 page views a day)
-NO-BELIEF Gaiwan (the article mentions a myth or misconception 0 times)
-NO-FAME New Year's food (25 page views a day)
-NO-FAME Gumball machine (54 page views a day)
-NO-FAME Texting etiquette (5 page views a day)
-NO-WIKI Hair wax
-NO-TOPIC Winter squash (page is not a brand, product or belief)
-NO-FAME Royale (brand) (5 page views a day)
-NO-FAME Lavender oil (36 page views a day)
-NO-TOPIC Rachel Scott (women's education reformer) (a person)
-NO-FAME Freedent (20 page views a day)
-NO-WIKI Volini
-NO-BELIEF Breast pump (the article mentions a myth or misconception 0 times)
-NO-WIKI Suction trap
-NO-FAME SkyBox International (15 page views a day)
-NO-FAME Elmwood (Perryville, Kentucky) (1 page views a day)
-NO-BELIEF Britvic (the article mentions a myth or misconception 1 times)
-NO-WIKI TeaGschwendner
-NO-FAME Maundy (foot washing) (56 page views a day)
-NO-FAME Eclipse (breath freshener) (31 page views a day)
-NO-FAME Tea party (44 page views a day)
-NO-WIKI Flying Crustacean
-NO-FAME Cradle of Henry V (1 page views a day)
-NO-WIKI Seoul International Cafe Show
-NO-WIKI Mum (deodorant)
-NO-FAME Ouidad Wise (4 page views a day)
-NO-WIKI Anguila peluda
-NO-WIKI Hishi mochi
-NO-FAME Vulgarism (41 page views a day)
-NO-FAME Hair spray (43 page views a day)
-NO-FAME Rev7 Gum (2 page views a day)
-NO-FAME Democratic education (26 page views a day)
-NO-FAME Math wars (16 page views a day)
-NO-FAME Fragrance oil (18 page views a day)
-NO-FAME Baron 52 (12 page views a day)
-NO-FAME Applause (57 page views a day)
-NO-FAME Herbal distillate (13 page views a day)
-NO-BELIEF The Book of the Courtier (the article mentions a myth or misconception 1 times)
-NO-FAME Diva By Cindy (0 page views a day)
-NO-WIKI Blibber-Blubber
-NO-TOPIC Drum major backbend (page is not a brand, product or belief)
-NO-FAME Hair washing without commercial shampoo (20 page views a day)
-NO-BELIEF Cranberry juice (the article mentions a myth or misconception 1 times)
-NO-FAME Nabulsi soap (35 page views a day)
-NO-FAME Good Glamm Group (8 page views a day)
-NO-FAME Hail and Farewell (9 page views a day)
-NO-FAME Lipton Institute of Tea (2 page views a day)
-NO-WIKI The Emily Post Institute
-NO-BELIEF Pumpkin pie spice (the article mentions a myth or misconception 0 times)
-NO-WIKI There Is No Cabal
-NO-FAME Zinka (sunscreen) (1 page views a day)
-NO-BELIEF Order of precedence (the article mentions a myth or misconception 0 times)
-NO-FAME Courtesy book (48 page views a day)
-NO-WIKI Stimorol
-NO-BELIEF Apple cider (the article mentions a myth or misconception 0 times)
-NO-FAME Professional courtesy (7 page views a day)
-NO-FAME Interactive Mathematics Program (2 page views a day)
-NO-BELIEF Two-finger salute (the article mentions a myth or misconception 1 times)
-NO-FAME Aroma lamp (8 page views a day)
-NO-FAME Tehzeeb-ul-Akhlaq (5 page views a day)
-NO-WIKI Blintz
-NO-WIKI Tea garden
-NO-WIKI Hannah Aldworth
-NO-BELIEF Chupa Chups (the article mentions a myth or misconception 0 times)
-NO-BELIEF Ted the Caver (the article mentions a myth or misconception 0 times)
-NO-FAME Oriflame (45 page views a day)
-NO-FAME Johann Maria Farina gegenüber dem Jülichs-Platz (13 page views a day)
-NO-BELIEF Gravy (the article mentions a myth or misconception 0 times)
-NO-BELIEF Thanksgiving sandwich (the article mentions a myth or misconception 0 times)
-NO-WIKI Kayeri
-NO-BELIEF Rexona (the article mentions a myth or misconception 0 times)
-NO-TOPIC Robert Cade (a person)
-NO-WIKI Chlormint
-NO-FAME Pak Tea House (11 page views a day)
-NO-BELIEF Sun Salutation (the article mentions a myth or misconception 0 times)
-NO-WIKI Fiama
-NO-WIKI Koolerz
-NO-BELIEF Baby transport (the article mentions a myth or misconception 0 times)
-NO-WIKI John Paul Mitchell Systems
-NO-WIKI Hair clay
-NO-TOPIC Kallana (page is not a brand, product or belief)
-NO-FAME Tracking (education) (27 page views a day)
-NO-BELIEF Lokma (the article mentions a myth or misconception 0 times)
-NO-FAME Chai Point (8 page views a day)
-NO-BELIEF Green bean (the article mentions a myth or misconception 0 times)
-NO-FAME Hada Labo (10 page views a day)
-NO-FAME Salvation Army Waiʻoli Tea Room (2 page views a day)
-NO-WIKI Bowing in the Byzantine liturgy
-NO-FAME Etiquette in technology (56 page views a day)
-NO-FAME Bulemas (6 page views a day)
-NO-FAME Rochas (14 page views a day)
-NO-WIKI Pedro del Hierro (brand)
-NO-TOPIC Trevor Henderson (a person)
-NO-FAME Ivermectin during the COVID-19 pandemic (45 page views a day)
-NO-WIKI Bed Head
-NO-FAME SPRING Singapore (7 page views a day)
-NO-BELIEF Diaper (the article mentions a myth or misconception 0 times)
-NO-FAME Avoidance speech (57 page views a day)
-NO-BELIEF Ham (the article mentions a myth or misconception 0 times)
-NO-BELIEF Rote learning (the article mentions a myth or misconception 0 times)
-NO-BELIEF Shakshouka (the article mentions a myth or misconception 0 times)
-NO-FAME Pranāma (30 page views a day)
-NO-FAME Therblig (19 page views a day)
-NO-BELIEF Sunbeam Products (the article mentions a myth or misconception 1 times)
-NO-WIKI Wen Hair Care
-NO-FAME Infantile esotropia (4 page views a day)
-NO-FAME Baby food (46 page views a day)
-NO-BELIEF Stuffing (the article mentions a myth or misconception 0 times)
-NO-BELIEF AG Hair (the article mentions a myth or misconception 0 times)
-NO-FAME Good Hair Day (31 page views a day)
-NO-FAME Spruce gum (22 page views a day)
-NO-FAME Sage oil (9 page views a day)
-NO-BELIEF K-Y Jelly (the article mentions a myth or misconception 0 times)
-NO-FAME Lake Van Monster (23 page views a day)
-NO-FAME Tangle Teezer (14 page views a day)
-NO-FAME American Safety Razor Company (23 page views a day)
-NO-BELIEF Project Azorian (the article mentions a myth or misconception 0 times)
-NO-WIKI Winterfresh
-NO-FAME Bananadine (51 page views a day)
-NO-BELIEF Agenda 21 (the article mentions a myth or misconception 0 times)
-NO-FAME Top O' Hill Terrace (7 page views a day)
-NO-TOPIC Charles Ranlett Flint (a person)
-NO-WIKI Gozinaki
-NO-BELIEF Xylitol (the article mentions a myth or misconception 0 times)
-NO-FAME Civility (21 page views a day)
-NO-WIKI Fusen gum
-NO-FAME Conduct book (16 page views a day)
-NO-FAME Kubaneh (54 page views a day)
-NO-FAME American Chicle Company (45 page views a day)
-NO-FAME BabyBjörn (11 page views a day)
-NO-WIKI Accelerade
-NO-FAME Soy formula (7 page views a day)
-NO-BELIEF Diptyque (the article mentions a myth or misconception 0 times)
-NO-WIKI UK–Calcutta Conference
-NO-FAME HeadBlade (1 page views a day)
-NO-FAME Elimination communication (39 page views a day)
-NO-FAME Seating plan (7 page views a day)
-NO-FAME Education reform in the United States (6 page views a day)
-NO-BELIEF Cholent (the article mentions a myth or misconception 0 times)
-NO-WIKI Chraime
-NO-FAME Luvs (17 page views a day)
-NO-WIKI Zogist salute
-NO-FAME Ketupat (37 page views a day)
-NO-TOPIC Frank H. Fleer (a person)
-NO-BELIEF Cornbread (the article mentions a myth or misconception 0 times)
-NO-TOPIC Pumpkin (page is not a brand, product or belief)
-NO-WIKI Color&Co
-NO-TOPIC Cherry Pie (album) (page is not a brand, product or belief)
-NO-FAME Kohinoor Chemical Company (Bangladesh) Limited (7 page views a day)
-NO-FAME Il Galateo (16 page views a day)
-NO-BELIEF Wintergreen (the article mentions a myth or misconception 0 times)
-NO-TOPIC Syed Ahmad Khan (a person)
-NO-FAME Operations plan (1 page views a day)
-NO-FAME Arran, Sense of Scotland (4 page views a day)
-NO-FAME Golf etiquette (8 page views a day)
-NO-TOPIC Harvey Karp (a person)
-NO-BELIEF Genuflection (the article mentions a myth or misconception 0 times)
-NO-WIKI Fuchun Teahouse
-NO-WIKI Think Gum
-NO-TOPIC Leon Durham (a person)
-NO-FAME Gentile Reform (13 page views a day)
-NO-FAME Vi-Jon Laboratories (7 page views a day)
-NO-FAME Gatorwine (29 page views a day)
-NO-BELIEF Sujud (the article mentions a myth or misconception 0 times)
-NO-FAME Warner–Lambert (31 page views a day)
-NO-FAME Añjali Mudrā (47 page views a day)
-NO-FAME Songpyeon (53 page views a day)
-NO-FAME Staminade (3 page views a day)
-NO-FAME Heisman curse (7 page views a day)
-NO-FAME Storax balsam (34 page views a day)
-NO-TOPIC Camphora officinarum (page is not a brand, product or belief)
-NO-FAME Saie (22 page views a day)
-NO-FAME Epsilon Team (15 page views a day)
-NO-WIKI Duralex Picardie tumbler
-NO-BELIEF Vaseline (the article mentions a myth or misconception 0 times)
-NO-WIKI NUK (brand)
-NO-FAME Aveda (43 page views a day)
-NO-FAME Coffee World (3 page views a day)
-NO-FAME Oil of clove (51 page views a day)
-NO-TOPIC Alex Grass (a person)
-NO-WIKI Bening (baby carrier)
-NO-WIKI Industry Commission
-NO-FAME Sabbath stew (13 page views a day)
-NO-BELIEF Shadow government (conspiracy theory) (the article mentions a myth or misconception 0 times)
-NO-FAME Ormonde Jayne (13 page views a day)
-NO-FAME Cheese latke (6 page views a day)
-NO-TOPIC Frederick Winslow Taylor (a person)
-NO-BELIEF Cobbler (food) (the article mentions a myth or misconception 0 times)
-NO-FAME Ice Breakers candy (23 page views a day)
-NO-FAME Naisnow (20 page views a day)
-NO-FAME Baby cage (44 page views a day)
-NO-FAME Square Toiletries (3 page views a day)
-NO-FAME Innisfree (brand) (47 page views a day)
-NO-FAME Mohamed Salah Christmas photos (42 page views a day)
-NO-FAME Noa-name (44 page views a day)
-NO-BELIEF Tea tree oil (the article mentions a myth or misconception 0 times)
-NO-BELIEF Senpai and kōhai (the article mentions a myth or misconception 0 times)
-NO-FAME Lei cha (40 page views a day)
-NO-BELIEF Aquaphor (the article mentions a myth or misconception 0 times)
-NO-FAME Gillette Mach3 (25 page views a day)
-NO-TOPIC Artemisia pallens (page is not a brand, product or belief)
-NO-FAME Marozi (32 page views a day)
-NO-WIKI Shotgun email
-NO-FAME Hamin (42 page views a day)
-NO-WIKI Toshikoshi soba
-NO-FAME Impade (1 page views a day)
-NO-FAME Inclusive language (27 page views a day)
-NO-TOPIC Strobilanthes tonkinensis (page is not a brand, product or belief)
-NO-FAME Florentine flask (5 page views a day)
-NO-FAME Tea Research and Extension Station (3 page views a day)
-NO-FAME Dorel Industries (23 page views a day)
-NO-BELIEF Baby oil (the article mentions a myth or misconception 0 times)
-NO-BELIEF Schiaparelli (fashion house) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Hand-kissing (the article mentions a myth or misconception 0 times)
-NO-FAME Reign of Gunters (3 page views a day)
-NO-BELIEF Kreplach (the article mentions a myth or misconception 0 times)
-NO-FAME All Sport (17 page views a day)
-NO-BELIEF Dr. Scholl's (the article mentions a myth or misconception 0 times)
-NO-FAME Noodle latkes (2 page views a day)
-NO-WIKI Luk Yu (restaurant)
-NO-WIKI Ruku
-NO-FAME Standard time (manufacturing) (5 page views a day)
-NO-BELIEF Palmolive (brand) (the article mentions a myth or misconception 1 times)
-NO-BELIEF Analog horror (the article mentions a myth or misconception 1 times)
-NO-WIKI Checkout divider
-NO-FAME DHC Corporation (32 page views a day)
-NO-WIKI Moulvi Samee Ullah Khan
-NO-FAME Rudeness (33 page views a day)
-NO-FAME Crucible curse (14 page views a day)
-NO-FAME Sonicare (26 page views a day)
-NO-BELIEF Political correctness (the article mentions a myth or misconception 1 times)
-NO-BELIEF Hip hip hooray (the article mentions a myth or misconception 0 times)
-NO-WIKI Brosno dragon
-NO-BELIEF Kleenex (the article mentions a myth or misconception 0 times)
-NO-WIKI Tree Hut
-NO-BELIEF Brylcreem (the article mentions a myth or misconception 1 times)
-NO-FAME Furtive fallacy (13 page views a day)
-NO-WIKI Pitzuchim
-NO-FAME Diaper bag (9 page views a day)
-NO-BELIEF Giant pumpkin (the article mentions a myth or misconception 0 times)
-NO-BELIEF Roast turkey (the article mentions a myth or misconception 0 times)
-NO-BELIEF Bellamy salute (the article mentions a myth or misconception 1 times)
-NO-WIKI William Jameson (botanist, born 1815)
-NO-FAME Salvia sclarea (48 page views a day)
-NO-BELIEF Candy apple (the article mentions a myth or misconception 0 times)
-NO-FAME Schwurhand (40 page views a day)
-NO-BELIEF Rutabaga (the article mentions a myth or misconception 0 times)
-NO-BELIEF Gefilte fish (the article mentions a myth or misconception 1 times)
-NO-FAME Simla Deputation (21 page views a day)
-NO-WIKI Clark's Teaberry
-NO-FAME Brazilian Café (1 page views a day)
-NO-BELIEF Dignity (the article mentions a myth or misconception 0 times)
-NO-FAME Blauwe Theehuis (2 page views a day)
-NO-FAME Latke–Hamantash Debate (20 page views a day)
-NO-FAME Nauryz kozhe (6 page views a day)
-NO-WIKI Cry Baby (gum)
-NO-FAME Nelson–Denny Reading Test (4 page views a day)
-NO-BELIEF Head & Shoulders (the article mentions a myth or misconception 0 times)
-NO-FAME Molton Brown (37 page views a day)
-NO-WIKI Courtesy resolution
-NO-BELIEF Tea pet (the article mentions a myth or misconception 0 times)
-NO-TOPIC Ray Graves (a person)
-NO-FAME 100plus (51 page views a day)
-NO-WIKI P'tcha
-NO-BELIEF Giovanni Gentile (the article mentions a myth or misconception 1 times)
-NO-BELIEF Masala chai (the article mentions a myth or misconception 0 times)
-NO-FAME Graco (baby products) (25 page views a day)
-NO-WIKI Spearmint (flavour)
-NO-BELIEF Himalaya Wellness Company (the article mentions a myth or misconception 0 times)
-NO-FAME Sidney Warburg (4 page views a day)
-NO-BELIEF Eating utensil etiquette (the article mentions a myth or misconception 0 times)
-NO-BELIEF Proskynesis (the article mentions a myth or misconception 1 times)
-NO-FAME Caswell-Massey (34 page views a day)
-NO-FAME Levee (ceremony) (43 page views a day)
-NO-WIKI Fenjal
-NO-FAME Clorets (39 page views a day)
-NO-WIKI Receiving blanket
-NO-FAME Baby Magic (4 page views a day)
-NO-WIKI Toy (chewing gum)
-NO-BELIEF Pie in American cuisine (the article mentions a myth or misconception 0 times)
-NO-TOPIC Pelargonium graveolens (page is not a brand, product or belief)
-NO-WIKI Brüderschaft
-NO-FAME Chawan (38 page views a day)
-NO-BELIEF Tartarian Empire (the article mentions a myth or misconception 1 times)
-NO-BELIEF Wild rice (the article mentions a myth or misconception 0 times)
-NO-WIKI Can You Teach My Alligator Manners?
-NO-FAME Minhag (50 page views a day)
-NO-FAME Curse of 1940 (8 page views a day)
-NO-FAME Polite fiction (13 page views a day)
-NO-WIKI Kandil simidi
-NO-FAME Filli Cafe (18 page views a day)
-NO-FAME Claque (35 page views a day)
-NO-BELIEF Bulgari (the article mentions a myth or misconception 0 times)
-NO-FAME Dr. Miracle's (1 page views a day)
-NO-FAME Trail ethics (6 page views a day)
-NO-BELIEF 9MOTHER9HORSE9EYES9 (the article mentions a myth or misconception 0 times)
-NO-FAME Perlov Tea House (0 page views a day)
-NO-BELIEF Sweet potato (the article mentions a myth or misconception 0 times)
-NO-FAME Pigeon (company) (16 page views a day)
-NO-FAME Splash About International (2 page views a day)
-NO-FAME Clé de Peau Beauté (20 page views a day)
-NO-WIKI Extra (gum)
-NO-WIKI Sporade
-NO-FAME Federal Ministry of Labour and Employment (Nigeria) (4 page views a day)
-NO-FAME Délifrance (22 page views a day)
-NO-WIKI Dignified death
-NO-FAME 5GBioShield (12 page views a day)
-NO-FAME Dingonek (30 page views a day)
-NO-FAME Family instructions (0 page views a day)
-NO-WIKI Sì (dessert)
-NO-WIKI Teiglach
-NO-FAME Gifted at-risk (10 page views a day)
-NO-FAME Nepali tea (10 page views a day)
-NO-FAME Fragrance extraction (10 page views a day)
-NO-FAME Nature Republic (6 page views a day)
-NO-FAME Caudalie (27 page views a day)
-NO-WIKI Nair (hair removal)
-NO-BELIEF Citronella oil (the article mentions a myth or misconception 0 times)
-NO-FAME Du-reformen (16 page views a day)
-NO-WIKI Super Supau
-NO-WIKI Olbas Oil
-NO-FAME Gondi (food) (14 page views a day)
-NO-BELIEF Lancôme (the article mentions a myth or misconception 0 times)
-NO-FAME Sugandha kokila oil (1 page views a day)
-NO-FAME Everyday Mathematics (4 page views a day)
-NO-BELIEF 15-minute city (the article mentions a myth or misconception 1 times)
-NO-FAME Be Like Mike (28 page views a day)
-NO-FAME Kue putri salju (5 page views a day)
-NO-TOPIC Patchouli (page is not a brand, product or belief)
-NO-WIKI Tianma Tea House
-NO-BELIEF Succotash (the article mentions a myth or misconception 0 times)
-NO-WIKI Kashiwa mochi
-NO-FAME Self-censorship (55 page views a day)
-NO-FAME Blogger's Code of Conduct (1 page views a day)
-NO-FAME Skin Food (5 page views a day)
-NO-FAME Sea Island red pea (21 page views a day)
-NO-FAME Hairstyling product (24 page views a day)
-NO-FAME Yixing ware (26 page views a day)
-NO-WIKI Skol Company
-NO-WIKI Clear (shampoo)
-NO-FAME R/nosleep (52 page views a day)
-NO-FAME Extended school time (1 page views a day)
-NO-FAME Goodbaby International (10 page views a day)
-NO-BELIEF Aleppo soap (the article mentions a myth or misconception 0 times)
-NO-BELIEF PLUR (the article mentions a myth or misconception 0 times)
-NO-FAME Skarp Technologies (8 page views a day)
-NO-TOPIC Cymbopogon martinii (page is not a brand, product or belief)
-NO-BELIEF Cobbler (food) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Brisket (Jewish dish) (the article mentions a myth or misconception 0 times)
-NO-FAME Institute for Citizens and Scholars (7 page views a day)
-NO-FAME Rio Hair Naturalizer System (3 page views a day)
-NO-BELIEF Panasonic (the article mentions a myth or misconception 0 times)
-NO-BELIEF The Truman Show delusion (the article mentions a myth or misconception 1 times)
-NO-FAME Veet (32 page views a day)
-NO-FAME Persimmon pudding (53 page views a day)
-NO-WIKI Wow Hydrate
-NO-WIKI Ouch! (gum)
-NO-FAME Church etiquette (2 page views a day)
-NO-FAME Boudreaux's Butt Paste (16 page views a day)
-NO-BELIEF Butternut squash (the article mentions a myth or misconception 0 times)
-NO-TOPIC Gaultheria fragrantissima (page is not a brand, product or belief)
-NO-WIKI Fa (brand)
-NO-WIKI Fit's
-NO-FAME Adaab (14 page views a day)
-NO-WIKI Kolcheh nowrozi
-NO-WIKI Alert (gum)
-NO-FAME Merit pay (4 page views a day)
-NO-FAME SMOF (3 page views a day)
-NO-WIKI Carrot seed oil
-NO-FAME Airwaves (gum) (32 page views a day)
-NO-FAME Wedding invitation (10 page views a day)
-NO-BELIEF Islamic toilet etiquette (the article mentions a myth or misconception 0 times)
-NO-FAME Sports Illustrated cover jinx (16 page views a day)
-NO-FAME Olaplex (41 page views a day)
-NO-BELIEF Gang stalking (the article mentions a myth or misconception 0 times)
-NO-FAME Student engagement (7 page views a day)
-NO-FAME Ex-Cubs Factor (6 page views a day)
-NO-WIKI American Chicle Company Building
-NO-FAME In'oya (0 page views a day)
-NO-FAME Aspergum (11 page views a day)
-NO-FAME Cannabis flower essential oil (9 page views a day)
-NO-FAME Ten Ren Tea (13 page views a day)
-NO-FAME Rainbow jersey (17 page views a day)
-NO-FAME Crabtree & Evelyn (42 page views a day)
-NO-TOPIC Joey Logano (a person)
-NO-FAME Dixie Lee pea (3 page views a day)
-NO-WIKI Parlux
-NO-WIKI Bumble and bumble
-NO-BELIEF Bean pie (the article mentions a myth or misconception 0 times)
-NO-BELIEF T–V distinction (the article mentions a myth or misconception 0 times)
-NO-BELIEF Rapport (the article mentions a myth or misconception 0 times)
-NO-BELIEF Hand-kissing (the article mentions a myth or misconception 0 times)
-NO-FAME Infant massage (7 page views a day)
-NO-WIKI Iced tea spoon
-NO-FAME Place card (5 page views a day)
-NO-BELIEF Tea culture (the article mentions a myth or misconception 0 times)
-NO-BELIEF Pedialyte (the article mentions a myth or misconception 0 times)
-NO-FAME New Zealand Productivity Commission (1 page views a day)
-NO-WIKI Soaper
-NO-WIKI Pyongyang Chewing Gum Factory
-NO-FAME Gadaw (6 page views a day)
-NO-WIKI Sabzi polo
-NO-BELIEF Spearmint (the article mentions a myth or misconception 0 times)
-NO-FAME Driving etiquette (2 page views a day)
-NO-BELIEF Teh tarik (the article mentions a myth or misconception 0 times)
-NO-WIKI Schmaltz herring
-NO-FAME Dining in (23 page views a day)
-NO-BELIEF E.l.f. (the article mentions a myth or misconception 0 times)
-NO-BELIEF Chiclets (the article mentions a myth or misconception 0 times)
-NO-WIKI Scotties
-NO-BELIEF Anethole (the article mentions a myth or misconception 0 times)
-NO-BELIEF Cranberry sauce (the article mentions a myth or misconception 0 times)
-NO-FAME Siddons Union Club (7 page views a day)
-NO-WIKI Cannabis etiquette
-NO-BELIEF Kneeling (the article mentions a myth or misconception 0 times)
-NO-BELIEF Toys "R" Us (the article mentions a myth or misconception 1 times)
-NO-FAME Computer-Based Math (1 page views a day)
-NO-BELIEF Bazooka (chewing gum) (the article mentions a myth or misconception 0 times)
-NO-FAME Nosism (51 page views a day)
-NO-FAME Gillette Fusion (1 page views a day)
-NO-FAME Lise Watier (22 page views a day)
-NO-FAME Schooling in Capitalist America (9 page views a day)
-NO-FAME Chappies (9 page views a day)
-NO-FAME Mathematically Correct (1 page views a day)
-NO-FAME Canonical digits (11 page views a day)
-NO-BELIEF Maghrebi mint tea (the article mentions a myth or misconception 0 times)
-NO-WIKI Hollywood (gum)
-NO-FAME Japanese Tea House, Mornington (0 page views a day)
-NO-FAME Project Cumulus (13 page views a day)
-NO-WIKI Arook
-NO-FAME Anex (company) (8 page views a day)
-NO-WIKI United Patriotic Association
-NO-FAME Shea Moisture (21 page views a day)
-NO-FAME Making Mathematics Count (0 page views a day)
-NO-FAME Remington Products (59 page views a day)
-NO-WIKI Blistex
-NO-FAME Kangaroo care (49 page views a day)
-NO-FAME William Wentworth (35 page views a day)
-NO-FAME Célestin Freinet (18 page views a day)
-NO-BELIEF Oliebol (the article mentions a myth or misconception 0 times)
-NO-FAME Ford Gum (9 page views a day)
-NO-WIKI Dátiles rellenos
-NO-FAME Detsky Mir (14 page views a day)
-NO-FAME Clairol (31 page views a day)
-NO-TOPIC Dana Shires (a person)
-NO-FAME Closed-mouth mastication (3 page views a day)
-NO-BELIEF Estée Lauder Companies (the article mentions a myth or misconception 0 times)
-NO-WIKI Zona Libre (lotion)
-NO-FAME Garden City Arena Complex (3 page views a day)
-NO-FAME Biscochos (4 page views a day)
-NO-WIKI Silent service code
-NO-FAME Politeness (38 page views a day)
-NO-FAME Pescado frito (31 page views a day)
-NO-FAME All-India Muhammadan Educational Conference (7 page views a day)
-NO-BELIEF Sugar cube (the article mentions a myth or misconception 0 times)
-NO-TOPIC Juniper berry (page is not a brand, product or belief)
-NO-BELIEF Royal we (the article mentions a myth or misconception 0 times)
-NO-BELIEF 5 (gum) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Hospitality (the article mentions a myth or misconception 1 times)
-NO-BELIEF Bathtub (the article mentions a myth or misconception 0 times)
-NO-FAME Manuka oil (7 page views a day)
-NO-BELIEF Baby bottle (the article mentions a myth or misconception 0 times)
-NO-FAME Pulpe de vie (0 page views a day)
-NO-FAME Bánh chưng (38 page views a day)
-NO-BELIEF Big League Chew (the article mentions a myth or misconception 0 times)
-NO-TOPIC Hilda Murrell (a person)
-NO-BELIEF Cards Against Humanity (the article mentions a myth or misconception 0 times)
-NO-FAME Delayed onset of lactation (8 page views a day)
-NO-FAME Investigations in Numbers, Data, and Space (2 page views a day)
-NO-FAME Arts integration (3 page views a day)
-NO-BELIEF Philips (the article mentions a myth or misconception 0 times)
-NO-WIKI Rethinking Mathematics
-NO-WIKI Teether
-NO-WIKI Brilliantine
-NO-FAME Sandalwood oil (32 page views a day)
-NO-FAME Topps baseball card products (16 page views a day)
-NO-BELIEF Bodyarmor SuperDrink (the article mentions a myth or misconception 0 times)
-NO-FAME Beard oil (20 page views a day)
-NO-WIKI Nutmeg oil
-NO-BELIEF Ma'amoul (the article mentions a myth or misconception 0 times)
-NO-WIKI Yarrow oil
-NO-FAME Hydnocarpus pentandrus (22 page views a day)
-NO-WIKI Forest Essentials
-NO-WIKI Nunt
-NO-WIKI Cinnamosma fragrans
-NO-FAME Chewing gum industry (12 page views a day)
-NO-FAME Mashed pumpkin (9 page views a day)
-NO-BELIEF Bilderberg Meeting (the article mentions a myth or misconception 0 times)
-NO-FAME Secret (deodorant brand) (16 page views a day)
-NO-BELIEF Swaddling (the article mentions a myth or misconception 1 times)
-NO-BELIEF Sufganiyah (the article mentions a myth or misconception 1 times)
-NO-FAME Mizone (13 page views a day)
-NO-FAME Middle College High School at LaGuardia Community College (1 page views a day)
-NO-FAME Aqua Net (59 page views a day)
-NO-FAME Philosophy of conspiracy theories (6 page views a day)
-NO-FAME Samanu (32 page views a day)
-NO-BELIEF Burberry (the article mentions a myth or misconception 0 times)
-NO-WIKI Petitgrain
-NO-FAME Deoband–Aligarh relations (1 page views a day)
-NO-FAME Neuro (gum) (47 page views a day)
-NO-BELIEF Pumpkin pie (the article mentions a myth or misconception 0 times)
-NO-FAME Snub (24 page views a day)
-NO-WIKI Spoon tray
-NO-FAME Kennett curse (8 page views a day)
-NO-FAME Autonomous university (16 page views a day)
-NO-WIKI Cederberg Tea House
-NO-BELIEF Santalum album (the article mentions a myth or misconception 0 times)
-NO-WIKI Taking Tea
-NO-FAME Kotobagari (9 page views a day)
-NO-FAME Fleer (55 page views a day)
-NO-WIKI Plain of Six Glaciers Tea House
-NO-FAME Madison Reed (14 page views a day)
-NO-FAME Swadeshi Industrial Works (3 page views a day)
-NO-FAME Meril (5 page views a day)
-NO-FAME Block scheduling (41 page views a day)
-NO-FAME People-first language (42 page views a day)
-NO-BELIEF Moschino (the article mentions a myth or misconception 0 times)
-NO-BELIEF Chocolate coin (the article mentions a myth or misconception 0 times)
-NO-TOPIC Domestic turkey (page is not a brand, product or belief)
-NO-FAME Burmese milk tea (17 page views a day)
-NO-FAME Sfumatura (1 page views a day)
-NO-FAME Cheese tea (14 page views a day)
-NO-FAME Does Your Chewing Gum Lose Its Flavour (On the Bedpost Overnight?) (30 page views a day)
-NO-BELIEF Table setting (the article mentions a myth or misconception 0 times)
-NO-WIKI Maclaren
-NO-FAME Ozark Howler (41 page views a day)
-NO-FAME Rules of Civility and Decent Behaviour In Company and Conversation (14 page views a day)
-NO-FAME Tealive (33 page views a day)
-NO-FAME Sunsilk (45 page views a day)
-NO-FAME Dar al-Atraqchi Café (1 page views a day)
-NO-WIKI Etiquette in Society, in Business, in Politics, and at Home
-NO-BELIEF Elephant in the room (the article mentions a myth or misconception 1 times)
-NO-FAME Munchkin (company) (13 page views a day)
-NO-FAME Molinard (7 page views a day)
-NO-FAME Beemans gum (36 page views a day)
-NO-BELIEF Gum Wall (the article mentions a myth or misconception 0 times)
-NO-WIKI Sir Syed Ahmad Khan: The Messiah
-NO-FAME Edge (shaving gel) (7 page views a day)
-NO-FAME Banish (brand) (2 page views a day)
-NO-WIKI Dabo kolo
-NO-BELIEF Great Reset (the article mentions a myth or misconception 1 times)
-NO-WIKI Black Black
-NO-WIKI UPPAbaby
-NO-FAME Super Bowl curse (35 page views a day)
-NO-BELIEF Non-dairy creamer (the article mentions a myth or misconception 0 times)
-NO-FAME Manscaped (41 page views a day)
-NO-FAME Open-mouth mastication (1 page views a day)
-NO-WIKI Sanex
-NO-BELIEF Cabal (the article mentions a myth or misconception 0 times)
-NO-FAME ID2020 (6 page views a day)
-NO-WIKI Bubble Tape
-NO-WIKI Rei do Mate
-NO-BELIEF Gulab jamun (the article mentions a myth or misconception 0 times)
-NO-FAME Rock 'n Play (25 page views a day)
-NO-WIKI Turbo (chewing gum)
-NO-BELIEF House of Worth (the article mentions a myth or misconception 0 times)
-NO-WIKI Piz Buin (brand)
-NO-BELIEF Wagashi (the article mentions a myth or misconception 0 times)
-NO-TOPIC Benzoin resin (page is not a brand, product or belief)
-NO-WIKI Luna Daily
-NO-FAME Eight-Year Study (2 page views a day)
-NO-WIKI Arrid
-NO-BELIEF Burt's Bees (the article mentions a myth or misconception 0 times)
-NO-WIKI Buarach-bhaoi
-NO-WIKI Angelini
-NO-FAME Army Derby (3 page views a day)
-NO-BELIEF Caffeine (the article mentions a myth or misconception 1 times)
-NO-FAME Toast (salutation) (0 page views a day)
-NO-FAME Simple Skincare (20 page views a day)
-NO-FAME Gatorade shower (46 page views a day)
-NO-FAME Vasilopita (29 page views a day)
-NO-BELIEF Chess pie (the article mentions a myth or misconception 1 times)
-NO-FAME Bubblegum Alley (25 page views a day)
-NO-FAME Civil discourse (11 page views a day)
-NO-BELIEF All-India Muslim League (the article mentions a myth or misconception 1 times)
-NO-BELIEF Phubbing (the article mentions a myth or misconception 0 times)
-NO-FAME Glycerin soap (20 page views a day)
-NO-FAME Igopogo (42 page views a day)
-NO-FAME Tayaw kinpun (1 page views a day)
-NO-WIKI Neatnik Saucer
-NO-FAME Escalator etiquette (28 page views a day)
-NO-WIKI Vegan soap
-NO-FAME On Civility in Children (12 page views a day)
-NO-WIKI Koththamalli
-NO-BELIEF Just asking questions (the article mentions a myth or misconception 0 times)
-NO-BELIEF Zeppole (the article mentions a myth or misconception 0 times)
-NO-BELIEF No Agenda (the article mentions a myth or misconception 0 times)
-NO-FAME Keftes (Sephardic) (2 page views a day)
-NO-FAME Natural gum (54 page views a day)
-NO-BELIEF Butter tea (the article mentions a myth or misconception 1 times)
-NO-BELIEF Gatorade Player of the Year awards (the article mentions a myth or misconception 0 times)
-NO-BELIEF Tasseography (the article mentions a myth or misconception 1 times)
-NO-BELIEF Thank you (the article mentions a myth or misconception 0 times)
-NO-TOPIC Salinella (page is not a brand, product or belief)
-NO-BELIEF Macassar oil (the article mentions a myth or misconception 0 times)
-NO-WIKI Fritas de prasa
-NO-BELIEF Mulled wine (the article mentions a myth or misconception 0 times)
-NO-BELIEF Dubble Bubble (the article mentions a myth or misconception 0 times)
-NO-FAME Ul boov (11 page views a day)
-NO-WIKI Istinja
-NO-BELIEF Copaiba (the article mentions a myth or misconception 0 times)
-NO-FAME Alphonse and Gaston (38 page views a day)
-NO-BELIEF Cream tea (the article mentions a myth or misconception 0 times)
-NO-FAME Peg Perego (6 page views a day)
-NO-FAME Killswitch (video game) (46 page views a day)
-NO-WIKI Aquarius (drink)
-NO-FAME Escada (48 page views a day)
-NO-BELIEF Push present (the article mentions a myth or misconception 0 times)
-NO-TOPIC James Norwood Pratt (a person)
-NO-FAME Biblical conspiracy theory (23 page views a day)
-NO-FAME Knocking on doors (6 page views a day)
-NO-FAME Cradleboard (37 page views a day)
-NO-BELIEF Pickling (the article mentions a myth or misconception 0 times)
-NO-WIKI Bengal Punch
-NO-FAME At attention (35 page views a day)
-NO-FAME Mishloach manot (8 page views a day)
-NO-TOPIC Shibli Nomani (a person)
-NO-FAME Swim diaper (7 page views a day)
-NO-BELIEF Suckling pig (the article mentions a myth or misconception 0 times)
-NO-BELIEF Pickled herring (the article mentions a myth or misconception 0 times)
-NO-BELIEF Breast milk (the article mentions a myth or misconception 0 times)
-NO-BELIEF Cider (the article mentions a myth or misconception 1 times)
-NO-BELIEF Time Cube (the article mentions a myth or misconception 0 times)
-NO-FAME Barcode (drink) (18 page views a day)
-NO-FAME Wistaria Tea House (3 page views a day)
-NO-FAME Scientific Society of Aligarh (2 page views a day)
-NO-FAME Scentura (4 page views a day)
-NO-TOPIC Sheikh Abdullah (educationalist) (a person)
-NO-FAME Baby shampoo (9 page views a day)
-NO-BELIEF Buñuelo (the article mentions a myth or misconception 0 times)
-NO-FAME Bedtime Math (2 page views a day)
-NO-FAME Strawberry pie (22 page views a day)
-NO-BELIEF Cradle cap (the article mentions a myth or misconception 0 times)
-NO-WIKI World Education Services
-NO-BELIEF Stride (gum) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Juicy Fruit (the article mentions a myth or misconception 0 times)
-NO-FAME Sugar soap (44 page views a day)
-NO-TOPIC Walter Diemer (a person)
-NO-FAME Dog Breath (3 page views a day)
-NO-WIKI Helzel
-NO-FAME Allomothering (16 page views a day)
-NO-FAME Kids II, Inc. (16 page views a day)
-NO-FAME Dabang (19 page views a day)
-NO-FAME Kamiza (7 page views a day)
-NO-FAME Shabandar Café (7 page views a day)
-NO-BELIEF Hims & Hers Health (the article mentions a myth or misconception 0 times)
-NO-FAME Framework for authentic intellectual work (1 page views a day)
-NO-WIKI Tofurkey
-NO-BELIEF Forever Living Products (the article mentions a myth or misconception 1 times)
-NO-FAME Cinnamon Roll Day (16 page views a day)
-NO-WIKI Redken
-NO-FAME Juiced ball theory (9 page views a day)
-NO-FAME Bain de Soleil (11 page views a day)
-NO-FAME Chatime (43 page views a day)
-NO-FAME Giant leeches (0 page views a day)
-NO-FAME Travel cot (2 page views a day)
-NO-FAME Chongyang cake (11 page views a day)
-NO-FAME Gender-neutral language (48 page views a day)
-NO-FAME Conspiracy theory (legal term) (3 page views a day)
-NO-FAME Jachnun (53 page views a day)
-NO-WIKI Pithivier
-NO-BELIEF Mayo county football team (the article mentions a myth or misconception 1 times)
-NO-BELIEF Noon chai (the article mentions a myth or misconception 0 times)
-NO-WIKI Surpass
-NO-FAME Cheder metukan (1 page views a day)
-NO-BELIEF Teahouse (the article mentions a myth or misconception 0 times)
-NO-FAME Ali Pasha Mubarak (4 page views a day)
-NO-BELIEF Hamantash (the article mentions a myth or misconception 1 times)
-NO-BELIEF Masala chai (the article mentions a myth or misconception 0 times)
-NO-BELIEF Elevenses (the article mentions a myth or misconception 1 times)
-NO-FAME Curse of LaBonte (1 page views a day)
-NO-WIKI Suave (brand)
-NO-BELIEF Etiquette (the article mentions a myth or misconception 0 times)
-NO-FAME Muhammadan Anglo-Oriental College (41 page views a day)
-NO-FAME Tetsubin (30 page views a day)
-NO-TOPIC Marcia Kilgore (a person)
-NO-BELIEF Bubble tea (the article mentions a myth or misconception 0 times)
-NO-FAME Ashley & Martin (1 page views a day)
-NO-FAME Cultural competence (23 page views a day)
-NO-FAME Belle Baby Carriers (0 page views a day)
-NO-BELIEF Stroopwafel (the article mentions a myth or misconception 1 times)
-NO-TOPIC Lemon (page is not a brand, product or belief)
-NO-WIKI Orris oil
-NO-FAME Bugaboo International (21 page views a day)
-NO-WIKI Diples
-NO-WIKI Buccellato di Lucca
-NO-FAME Monoï oil (15 page views a day)
-NO-FAME Hellenic Quest (2 page views a day)
-NO-FAME Mussie (8 page views a day)
-NO-FAME Creme 21 (7 page views a day)
-NO-WIKI Potato kugel
-NO-FAME Wildroot Cream-Oil (23 page views a day)
-NO-WIKI Hanlin Tea Room
-NO-WIKI Bandoline (hair product)
-NO-WIKI Propel Water
-NO-WIKI Scanlens
-NO-FAME Phoenix Mountain (Chaozhou) (4 page views a day)
-NO-FAME Three-part lesson (2 page views a day)
-NO-FAME Silver Cross (company) (16 page views a day)
-NO-FAME Singapore math (53 page views a day)
-NO-FAME Prell (28 page views a day)
-NO-FAME Brennabor (5 page views a day)
-NO-BELIEF Bergamot essential oil (the article mentions a myth or misconception 0 times)
-NO-FAME Prostration of thanksgiving (2 page views a day)
-NO-BELIEF Teasmade (the article mentions a myth or misconception 1 times)
-NO-WIKI Social graces
-NO-BELIEF Doublemint (the article mentions a myth or misconception 0 times)
-NO-FAME Quala (5 page views a day)
-NO-BELIEF Banana pudding (the article mentions a myth or misconception 0 times)
-NO-FAME Al-Zahawi Café (2 page views a day)
-NO-WIKI Culture circle
-NO-FAME Zalabiyeh (44 page views a day)
-NO-WIKI Candida theae
-NO-WIKI Just for Men
-NO-WIKI Groaty pudding
-NO-WIKI Ballokume
-NO-FAME Gargee'an (16 page views a day)
-NO-BELIEF Kugel (the article mentions a myth or misconception 0 times)
-NO-FAME ELOM-080 (12 page views a day)
-NO-FAME Cigar etiquette (12 page views a day)
-NO-FAME Dainton Report (0 page views a day)
-NO-WIKI Thrills
-NO-STORY Black Volga (0 markers)
-NO-BELIEF Orans (the article mentions a myth or misconception 0 times)
-NO-FAME Tea tasting (6 page views a day)
-NO-FAME Cajeput oil (28 page views a day)
-NO-FAME Lollicup Coffee & Tea (4 page views a day)
-NO-FAME Authentic assessment (5 page views a day)
-NO-BELIEF Green bean casserole (the article mentions a myth or misconception 0 times)
-NO-BELIEF Deep state (the article mentions a myth or misconception 0 times)
-NO-BELIEF Bowing in Japan (the article mentions a myth or misconception 1 times)
-NO-BELIEF Trilateral Commission (the article mentions a myth or misconception 0 times)
-PENDING 0.670 Witch-cult hypothesis
-PENDING 0.575 Strudel
-PENDING 0.649 Christ myth theory
-PENDING 0.696 Strawman theory
-PENDING 0.616 Turbo cancer
-PENDING 0.661 Sauerkraut
-PENDING 0.568 Blue Whale Challenge
-PENDING 0.553 Honey Island Swamp monster
-PENDING 0.654 Dover Demon
-PENDING 0.652 Vanishing hitchhiker
-DROP 0.705 Freeman on the land movement (new candidate)
-PENDING 0.519 Revlon
-PENDING 0.605 Morgellons
-DROP 0.722 Jersey Devil (new candidate)
-PENDING 0.558 Critical pedagogy
-PENDING 0.671 Urban legend
-PENDING 0.491 Talladega Superspeedway
-PENDING 0.550 Suicide of Gleb Korablyov
-DROP 0.709 Conspiracy theory (new candidate)
-PENDING 0.540 NBA G League
-PENDING 0.598 Human–animal breastfeeding
-PENDING 0.616 Mongolian death worm
-DROP 0.742 Time travel claims and urban legends (new candidate)
-PENDING 0.569 John Titor
-PENDING 0.577 Oxfordian theory of Shakespeare authorship
-PENDING 0.646 Black pepper
-DROP 0.790 Modern flat Earth beliefs (history/bank)
-PENDING 0.667 Nandi bear
-PENDING 0.681 Phantom time conspiracy theory
-PENDING 0.618 Toilet training
-PENDING 0.610 Illuminati
-PENDING 0.606 Philadelphia Experiment
-PENDING 0.612 Monkey-man of Delhi
-PENDING 0.582 Rose oil
-PENDING 0.651 Electronic harassment
-PENDING 0.670 Mooncake
-PENDING 0.678 Mince pie
-candidates 1043, resolved with a real story 37, added 0, waiting for a question 600, bank size 130
+removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, archimedes, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, wishbone (tv series), youtube, zoom (software)
+NO-BELIEF Reactive hypoglycemia (the article mentions a myth or misconception 0 times)
+NO-WIKI Cold shower
+SKIP-DUP-CANON Detoxification (alternative medicine)
+SKIP-DUP-CANON Protein supplement
+SKIP-DUP-CANON Chewing gum
+NO-BELIEF Hand sanitizer (the article mentions a myth or misconception 1 times)
+SKIP-DUP-CANON Cold medicine
+NO-BELIEF Coconut water (the article mentions a myth or misconception 1 times)
+NO-BELIEF Acupressure (the article mentions a myth or misconception 0 times)
+NO-WIKI Ear cleaning
+NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
+NO-BELIEF Cold turkey (the article mentions a myth or misconception 0 times)
+NO-WIKI Detergent scent
+NO-WIKI Hair loss shampoo
+NO-FAME Cold compression therapy (8 page views a day)
+NO-WIKI Probiotic yogurt
+SKIP-DUP-TITLE Vitamin C
+NO-WIKI Cheese cravings
+NO-WIKI Nighttime snacks
+NO-BELIEF Cold Water (song) (the article mentions a myth or misconception 0 times)
+NO-WIKI Detergent softener
+SKIP-DUP-CANON Herbal tea
+NO-FAME Nasal spray (50 page views a day)
+NO-FAME Morning Coffee (song) (3 page views a day)
+NO-WIKI Chalky hands
+NO-BELIEF Skin whitening (the article mentions a myth or misconception 0 times)
+NO-WIKI Sunscreen SPF
+NO-WIKI Cold milk
+NO-WIKI Multitasking
+NO-BELIEF Power nap (the article mentions a myth or misconception 0 times)
+NO-FAME Standing desk (35 page views a day)
+NO-WIKI Open office
+SKIP-DUP-CANON Remote work
+NO-WIKI Email check
+SKIP-DUP-TITLE Coffee break
+SKIP-DUP-CANON Whiteboard
+NO-FAME Team building (31 page views a day)
+SKIP-DUP-TITLE Brainstorming
+NO-WIKI Water cooler talk
+NO-FAME Break (work) (23 page views a day)
+NO-WIKI Office plants
+NO-FAME Casual Friday (The Office) (30 page views a day)
+NO-WIKI Standing meetings
+SKIP-DUP-CANON Performance appraisal
+NO-WIKI Office snacks
+NO-WIKI Workplace music
+NO-WIKI Remote meetings
+NO-FAME Digital detox (55 page views a day)
+SKIP-DUP-CANON Timeblocking
+NO-FAME Signature block (20 page views a day)
+NO-WIKI Office thermostat
+NO-BELIEF Mug (the article mentions a myth or misconception 0 times)
+NO-WIKI Desk organizer
+NO-WIKI Work anniversary
+NO-TOPIC Employee of the Month (2006 film) (page is not a brand, product or belief)
+NO-WIKI Office birthday cake
+NO-BELIEF Sugar Rush (British TV series) (the article mentions a myth or misconception 0 times)
+NO-FAME Memory effect (24 page views a day)
+NO-BELIEF Battery charger (the article mentions a myth or misconception 0 times)
+NO-BELIEF Screen time (the article mentions a myth or misconception 0 times)
+NO-WIKI USB‑C durability
+NO-FAME Audio headset (22 page views a day)
+NO-BELIEF Self-checkout (the article mentions a myth or misconception 1 times)
+NO-WIKI Smartwatch health
+NO-WIKI E‑reader eyestrain
+NO-WIKI Streaming quality
+NO-WIKI Password reuse
+NO-WIKI Caps lock shouting
+NO-WIKI Airplane mode battery
+NO-WIKI Phone charging overnight
+NO-WIKI App notifications
+NO-WIKI Cloud storage safety
+NO-WIKI Smart home privacy
+NO-FAME Virtual reality sickness (32 page views a day)
+NO-WIKI 5G health risks
+NO-WIKI E‑mail spam filters
+NO-WIKI Password manager safety
+NO-BELIEF Problematic smartphone use (the article mentions a myth or misconception 0 times)
+NO-WIKI E‑commerce returns
+NO-WIKI Online reviews trust
+NO-WIKI Streaming binge‑watching
+NO-WIKI Password expiration
+NO-WIKI Smart TV ads
+NO-WIKI Laptop overheating
+NO-BELIEF Fast food (the article mentions a myth or misconception 0 times)
+SKIP-DUP-CANON Sneeze
+NO-BELIEF Yawn (the article mentions a myth or misconception 1 times)
+NO-WIKI Walking barefoot
+NO-WIKI Sunscreen SPF myth
+NO-STORY Lateralization of brain function (0 markers)
+NO-WIKI Running joints
+NO-WIKI Swim after eating
+NO-WIKI Dim lighting reading
+NO-WIKI Late night eating
+NO-WIKI Chocolate acne
+NO-WIKI Sugar hyperactivity
+NO-WIKI Red wine heart
+NO-WIKI Milk bones
+NO-WIKI Egg cholesterol
+NO-WIKI Hot water burns
+NO-WIKI Bananas mood
+NO-WIKI Spicy ulcers
+NO-WIKI Coffee dehydration
+NO-WIKI Energy drink crash
+NO-WIKI Multivitamin necessity
+NO-WIKI High five origin
+NO-WIKI Knuckle cracking arthritis
+NO-WIKI Leftovers spoil fast
+NO-WIKI Bottled water purity
+NO-WIKI Sneakers improve posture
+NO-WIKI Yoga flexibility myth
+NO-WIKI Chewing gum after meals
+NO-WIKI Soda empties calories
+NO-FAME Toilet roll holder (11 page views a day)
+NO-FAME Mitchum (16 page views a day)
+NO-FAME Life Alert Emergency Response (22 page views a day)
+NO-BELIEF Remote control (the article mentions a myth or misconception 0 times)
+NO-FAME Playpen (18 page views a day)
+NO-FAME Air Wick (31 page views a day)
+NO-FAME G Fuel (50 page views a day)
+NO-FAME Hype Energy Drinks (10 page views a day)
+NO-BELIEF Caramac (the article mentions a myth or misconception 0 times)
+NO-BELIEF Squash (drink) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Charleston Chew (the article mentions a myth or misconception 0 times)
+NO-BELIEF Chunky (candy bar) (the article mentions a myth or misconception 0 times)
+NO-FAME Swarfega (26 page views a day)
+NO-BELIEF Nectar (loyalty card) (the article mentions a myth or misconception 0 times)
+NO-FAME Ready-to-assemble furniture (29 page views a day)
+NO-FAME Blue Hawaii (cocktail) (59 page views a day)
+NO-FAME Office chair (51 page views a day)
+NO-FAME Shower gel (42 page views a day)
+NO-FAME Laundry ball (17 page views a day)
+NO-FAME Share a Coke (38 page views a day)
+NO-FAME Snuggle (27 page views a day)
+NO-FAME Baby sling (26 page views a day)
+NO-FAME Colon cleansing (57 page views a day)
+NO-FAME Formula 409 (25 page views a day)
+NO-FAME Hai Karate (59 page views a day)
+NO-FAME Pimp Juice (14 page views a day)
+NO-FAME Strawberry cake (30 page views a day)
+NO-BELIEF Sky lantern (the article mentions a myth or misconception 0 times)
+NO-BELIEF SweeTarts (the article mentions a myth or misconception 0 times)
+NO-FAME Juice fasting (24 page views a day)
+NO-FAME Daz (detergent) (12 page views a day)
+NO-FAME Vault (drink) (52 page views a day)
+NO-FAME Rebate (marketing) (40 page views a day)
+NO-FAME Pepsi Stuff (20 page views a day)
+NO-FAME Barbasol (33 page views a day)
+NO-BELIEF McDonald's Monopoly (the article mentions a myth or misconception 1 times)
+NO-BELIEF Terry's Chocolate Orange (the article mentions a myth or misconception 0 times)
+NO-FAME Trading stamp (30 page views a day)
+NO-FAME Lil-lets (3 page views a day)
+NO-FAME Flextime (24 page views a day)
+NO-FAME Consumer electronics store (14 page views a day)
+NO-FAME King of Shaves (6 page views a day)
+NO-FAME Activated charcoal cleanse (13 page views a day)
+NO-BELIEF Credit card (the article mentions a myth or misconception 0 times)
+NO-FAME Hand dryer (14 page views a day)
+NO-FAME Money clip (18 page views a day)
+NO-FAME Bon Ami (54 page views a day)
+NO-FAME CRON-diet (6 page views a day)
+NO-FAME Semtex (drink) (8 page views a day)
+NO-FAME Medical glove (28 page views a day)
+NO-FAME Impulse (body mist) (15 page views a day)
+KEEP 0.633 Influenza vaccine
+DROP 0.773 Vitamin D (history/bank)
+KEEP 0.611 Stretching
+DROP 0.705 Energy drink (history/bank)
+KEEP 0.563 Wood-burning stove
+KEEP 0.603 Garter
+KEEP 0.670 Mooncake
+KEEP 0.663 Mince pie
+KEEP 0.622 Goji
+KEEP 0.622 Toilet training
+KEEP 0.635 Jack-o'-lantern
+KEEP 0.601 Black pepper
+candidates 176, resolved with a real story 12, added 10, waiting for a question 592, bank size 140
