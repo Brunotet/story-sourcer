@@ -1,202 +1,894 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, archimedes, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, wishbone (tv series), youtube, zoom (software)
-NO-BELIEF Reactive hypoglycemia (the article mentions a myth or misconception 0 times)
-NO-WIKI Cold shower
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Milk before bed
-NO-WIKI Garlic immunity
-NO-WIKI Peppermint for headaches
-NO-WIKI Acupressure wristband
-NO-WIKI Egg whites for skin
-NO-WIKI Lemon water detox
-NO-BELIEF Smoothie (the article mentions a myth or misconception 0 times)
-NO-WIKI Chamomile tea sleep
-NO-WIKI Salt water gargle
-NO-WIKI Protein shake after workout
-NO-WIKI Coconut oil skin
-NO-WIKI Apple cider vinegar weight loss
-NO-WIKI Cold coffee benefits
-NO-WIKI Walking after meals
-NO-WIKI Hand sanitizer over soap
-NO-WIKI Spicy food metabolism
-NO-WIKI Ear cleaning with cotton swabs
-NO-WIKI Vitamin C colds
-NO-FAME Detoxification foot pads (16 page views a day)
-NO-WIKI Sunscreen SPF 30 vs 50
-NO-WIKI Banana for cramps
-NO-WIKI Hydrogen water
-NO-WIKI Ice cream for sore throat
-NO-WIKI Coffee after 5pm insomnia
-NO-WIKI Vitamin D sunshine
-NO-WIKI Kombucha probiotics
-NO-WIKI No-shave November facial hair
-NO-WIKI Caffeine dehydration
-NO-WIKI Multitasking
-NO-WIKI Open office
-NO-FAME Standing desk (35 page views a day)
-NO-BELIEF Power nap (the article mentions a myth or misconception 0 times)
-NO-WIKI Email checking
-NO-FAME Team building (31 page views a day)
-SKIP-DUP-TITLE Brainstorming
-NO-FAME Agenda (meeting) (52 page views a day)
-NO-WIKI Office happy hour
-NO-FAME Break (work) (23 page views a day)
-SKIP-DUP-CANON Remote work
-SKIP-DUP-CANON Cubicle
-NO-WIKI Office plants
-SKIP-DUP-CANON Whiteboard
-NO-BELIEF Post-it note (the article mentions a myth or misconception 1 times)
-NO-BELIEF Procrastination (the article mentions a myth or misconception 1 times)
-NO-BELIEF Pomodoro Technique (the article mentions a myth or misconception 0 times)
-NO-BELIEF Goal setting (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Remote work
-NO-WIKI Desk clutter
-NO-BELIEF Dress code (the article mentions a myth or misconception 0 times)
-SKIP-DUP-TITLE Coffee break
-NO-WIKI Water cooler talk
-NO-WIKI Weekly sync
-NO-WIKI Office music
-NO-FAME Stand-up meeting (47 page views a day)
-NO-FAME Digital detox (55 page views a day)
-NO-BELIEF Open Door Policy (the article mentions a myth or misconception 0 times)
-NO-FAME Casual Friday (The Office) (30 page views a day)
-NO-WIKI Skill matrix
-NO-WIKI Airplane peanuts
-NO-WIKI Smartphone battery
-SKIP-DUP-CANON Blue Light (unit)
-NO-WIKI Charging overnight
-NO-WIKI Wi‑Fi radiation
-NO-FAME Password policy (17 page views a day)
-NO-WIKI Screen time limit
-NO-WIKI USB‑C universal
-NO-WIKI Smartwatch health
-NO-WIKI Bluetooth earbuds
-NO-WIKI Streaming quality
-NO-WIKI E‑book reading
-NO-BELIEF Coupon (the article mentions a myth or misconception 0 times)
-NO-WIKI Social media detox
-NO-WIKI Laptop overheating
-NO-WIKI Cloud storage loss
-NO-WIKI Emoji meaning
-NO-WIKI Video call fatigue
-NO-WIKI Password asterisk
-NO-WIKI Smart fridge alerts
-NO-FAME Virtual reality sickness (32 page views a day)
-NO-WIKI Streaming ads skip
-NO-WIKI Auto‑update bugs
-NO-WIKI Bluetooth pairing
-NO-FAME Application permissions (7 page views a day)
-NO-WIKI Self‑checkout speed
-NO-WIKI E‑mail read receipts
-NO-WIKI Smart home privacy
-NO-WIKI Phone antenna myth
-SKIP-DUP-TITLE Breakfast cereal
-SKIP-DUP-CANON Protein supplement
-NO-WIKI Morning jog
-NO-FAME Multivitamin (51 page views a day)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-SKIP-DUP-CANON Cold Pizza
-NO-BELIEF Sneakers (the article mentions a myth or misconception 0 times)
-SKIP-DUP-TITLE Vitamin C
-NO-FAME Superfood (41 page views a day)
-NO-FAME Meal preparation (35 page views a day)
-NO-BELIEF Sneakers (the article mentions a myth or misconception 0 times)
-NO-WIKI Gym membership
-NO-FAME Protein bar (50 page views a day)
-NO-FAME Sleep tracking (6 page views a day)
-NO-FAME Cold brew (8 page views a day)
-NO-BELIEF Sunscreen (the article mentions a myth or misconception 0 times)
-NO-BELIEF Fasting (the article mentions a myth or misconception 1 times)
-SKIP-DUP-TITLE High five
-SKIP-DUP-TITLE Stretching
-NO-FAME Yoga mat (18 page views a day)
-SKIP-DUP-CANON Protein supplement
-SKIP-DUP-CANON Smartwatch
-NO-WIKI Airplane seat recline
-NO-WIKI Board game night
-NO-BELIEF Puzzle (the article mentions a myth or misconception 0 times)
-NO-FAME Share a Coke (38 page views a day)
-NO-BELIEF Christmas pyramid (the article mentions a myth or misconception 1 times)
-NO-FAME Canopy bed (58 page views a day)
-NO-BELIEF Surround sound (the article mentions a myth or misconception 1 times)
-NO-FAME Floodlight (45 page views a day)
-NO-FAME Wincarnis (9 page views a day)
-NO-FAME G Fuel (50 page views a day)
-NO-BELIEF Gin and tonic (the article mentions a myth or misconception 0 times)
-NO-BELIEF Credit card (the article mentions a myth or misconception 0 times)
-NO-FAME Money clip (18 page views a day)
-NO-FAME Hai Karate (59 page views a day)
-NO-FAME Playpen (18 page views a day)
-NO-FAME Office chair (51 page views a day)
-NO-FAME Hay diet (41 page views a day)
-NO-BELIEF Seersucker (the article mentions a myth or misconception 0 times)
-NO-BELIEF Turkish delight (the article mentions a myth or misconception 1 times)
-NO-BELIEF Caramac (the article mentions a myth or misconception 0 times)
-NO-FAME Air Wick (31 page views a day)
-NO-FAME Vampiro (cocktail) (27 page views a day)
-NO-FAME Laundry ball (17 page views a day)
-NO-BELIEF Toque (the article mentions a myth or misconception 1 times)
-NO-BELIEF Blundstone Footwear (the article mentions a myth or misconception 0 times)
-NO-FAME Natura (31 page views a day)
-NO-FAME Rubicon Drinks (45 page views a day)
-NO-BELIEF Primo Brands (the article mentions a myth or misconception 0 times)
-NO-FAME Acqua di Giò (8 page views a day)
-NO-FAME Trading stamp (30 page views a day)
-NO-FAME Semtex (drink) (8 page views a day)
-NO-TOPIC Blue Hawaii (page is not a brand, product or belief)
-NO-FAME Demon Energy (4 page views a day)
-NO-BELIEF Charleston Chew (the article mentions a myth or misconception 0 times)
-NO-BELIEF Vimto (the article mentions a myth or misconception 0 times)
-SKIP-DUP-TITLE Red Bull
-NO-BELIEF Abercrombie & Fitch (the article mentions a myth or misconception 1 times)
-NO-BELIEF Muff (handwarmer) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Nectar (loyalty card) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Gucci (the article mentions a myth or misconception 0 times)
-NO-FAME Wine rack (4 page views a day)
-NO-FAME Majblomma (3 page views a day)
-NO-FAME Virginia Is for Lovers (58 page views a day)
-NO-FAME Pussy (energy drink) (46 page views a day)
-NO-FAME Fine to Flush (5 page views a day)
-NO-FAME SABA (hygiene products) (2 page views a day)
-NO-BELIEF Chrismukkah (the article mentions a myth or misconception 0 times)
-NO-FAME Life Alert Emergency Response (22 page views a day)
-NO-BELIEF Pager (the article mentions a myth or misconception 0 times)
-NO-FAME Liquid X (2 page views a day)
-NO-FAME Tripp Trapp (25 page views a day)
-NO-FAME Colon cleansing (57 page views a day)
-NO-BELIEF McDonald's Monopoly (the article mentions a myth or misconception 1 times)
-NO-FAME Ecover (20 page views a day)
-NO-FAME Toilet roll holder (11 page views a day)
-NO-BELIEF Squash (drink) (the article mentions a myth or misconception 0 times)
-NO-FAME Daz (detergent) (12 page views a day)
-NO-FAME Mitchum (16 page views a day)
-NO-FAME Taco Liberty Bell (11 page views a day)
-NO-FAME International No Diet Day (2 page views a day)
-NO-FAME Juice fasting (24 page views a day)
-NO-FAME Baby sling (26 page views a day)
-NO-FAME Sugar bowl (8 page views a day)
-NO-FAME Bon Ami (54 page views a day)
-NO-FAME Virtual workplace (9 page views a day)
-NO-BELIEF Chunky (candy bar) (the article mentions a myth or misconception 0 times)
-NO-FAME Snuggle (27 page views a day)
-NO-FAME Ready-to-assemble furniture (29 page views a day)
-NO-FAME Hand dryer (14 page views a day)
-NO-FAME Pepsi Stuff (20 page views a day)
-NO-FAME Scouring powder (14 page views a day)
-NO-FAME Foreo (6 page views a day)
-NO-FAME Mate cocido (24 page views a day)
-NO-FAME Coke Zero Facial Profiler (1 page views a day)
-NO-BELIEF Talkboy (the article mentions a myth or misconception 0 times)
-NO-FAME Rebate (marketing) (40 page views a day)
-NO-BELIEF Liquorice allsorts (the article mentions a myth or misconception 0 times)
-NO-FAME Pocket protector (32 page views a day)
-NO-FAME Formula 409 (25 page views a day)
-NO-BELIEF Remote control (the article mentions a myth or misconception 0 times)
-NO-BELIEF Terry's Chocolate Orange (the article mentions a myth or misconception 0 times)
-NO-BELIEF Santa suit (the article mentions a myth or misconception 0 times)
-KEEP 0.692 Vitamin B12
-DROP 0.707 Energy drink (history/bank)
-DROP 0.806 Seat belt (history/bank)
-DROP 0.867 Sports drink (history/bank)
-KEEP 0.630 Bad breath
-KEEP 0.609 Bombardino
-candidates 200, resolved with a real story 6, added 3, waiting for a question 598, bank size 155
+removed from bank: airline meal, archimedes, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chewing gum, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, persil, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine, wishbone (tv series)
+wiki lists: 6 pages, 440 entries, 2 fresh candidate titles
+wiki categories: 14 seeds, 62 categories read, 888 fresh candidate titles
+NO-BELIEF No-pan kissa (the article mentions a myth or misconception 0 times)
+NO-FAME Parental dividend (1 page views a day)
+NO-BELIEF Topping out (the article mentions a myth or misconception 1 times)
+NO-BELIEF Bobbin lace (the article mentions a myth or misconception 0 times)
+NO-FAME First solo flight (16 page views a day)
+NO-BELIEF Ragamuffin parade (the article mentions a myth or misconception 0 times)
+NO-FAME Gustavian style (14 page views a day)
+NO-FAME Fashion illustration (16 page views a day)
+NO-FAME Dadchelor party (4 page views a day)
+NO-WIKI Tubada (coat)
+NO-WIKI Key Largo (board game)
+NO-FAME Dipo (18 page views a day)
+NO-FAME Designer clothing (30 page views a day)
+NO-FAME Sole custody (11 page views a day)
+NO-WIKI Director's chair
+NO-FAME St. Petersburg green benches (2 page views a day)
+NO-FAME Icing (game) (50 page views a day)
+NO-FAME Figolla (5 page views a day)
+NO-BELIEF Procession (the article mentions a myth or misconception 0 times)
+NO-BELIEF Maiden and married names (the article mentions a myth or misconception 0 times)
+NO-FAME Payment for ecosystem services (11 page views a day)
+NO-FAME Draped garment (21 page views a day)
+NO-WIKI Louis period styles
+NO-BELIEF The Landlord's Game (the article mentions a myth or misconception 1 times)
+NO-FAME Tarmida (5 page views a day)
+NO-FAME Patolli (40 page views a day)
+NO-FAME Five Tribes (board game) (4 page views a day)
+NO-FAME Chawmos (4 page views a day)
+NO-FAME Marriage prohibition (2 page views a day)
+NO-FAME Louis XIII style (15 page views a day)
+NO-FAME Wigwag (flag signals) (25 page views a day)
+NO-BELIEF He never married (the article mentions a myth or misconception 0 times)
+NO-FAME Rococo Revival (26 page views a day)
+NO-FAME Household production function (2 page views a day)
+NO-WIKI Marriage proposal planner
+NO-WIKI Cultural consumer
+NO-FAME Alnage (2 page views a day)
+NO-FAME Matrifocal family (34 page views a day)
+NO-FAME Fast Fit (0 page views a day)
+NO-WIKI Margent
+NO-FAME Dragon of Shandon (6 page views a day)
+NO-BELIEF Mod (subculture) (the article mentions a myth or misconception 0 times)
+NO-WIKI Grass-in-ear behavior
+NO-WIKI Feasibility condition
+NO-WIKI Mat release
+NO-BELIEF Upanayana (the article mentions a myth or misconception 0 times)
+NO-WIKI Desk and bench
+NO-FAME L-Arginine ethyl ester (2 page views a day)
+NO-FAME Omophorion (45 page views a day)
+NO-FAME Consumer socialization (2 page views a day)
+NO-FAME Legend tripping (33 page views a day)
+NO-FAME Fuyao (fashion) (3 page views a day)
+NO-FAME Haunted attraction (37 page views a day)
+NO-FAME Pastiera (25 page views a day)
+NO-BELIEF Consummation (the article mentions a myth or misconception 1 times)
+NO-FAME French furniture (4 page views a day)
+NO-FAME Copenhagen Cabinetmakers' Guild Exhibition (1 page views a day)
+NO-BELIEF Methylsulfonylmethane (the article mentions a myth or misconception 0 times)
+NO-BELIEF Mid-century modern (the article mentions a myth or misconception 0 times)
+NO-FAME Twelve Auspicious Rites (3 page views a day)
+NO-FAME Champagne Standard Lamps (2 page views a day)
+NO-FAME Spornosexual (29 page views a day)
+NO-BELIEF Fagging (the article mentions a myth or misconception 0 times)
+NO-BELIEF Tarkhan dress (the article mentions a myth or misconception 0 times)
+NO-FAME Consumerism and social media (6 page views a day)
+NO-FAME Auxenochlorella protothecoides (2 page views a day)
+NO-FAME Marshmallow sofa (23 page views a day)
+NO-FAME Marriage and health (3 page views a day)
+NO-FAME Action Office (25 page views a day)
+NO-FAME Liquid oxygen supplement (4 page views a day)
+NO-BELIEF Capture the flag (the article mentions a myth or misconception 0 times)
+NO-FAME Knole settee (1 page views a day)
+NO-FAME Waterfall furniture (8 page views a day)
+NO-FAME Dynamic creative optimization (1 page views a day)
+NO-BELIEF 1991 Halloween blizzard (the article mentions a myth or misconception 0 times)
+NO-FAME Louis XIV furniture (17 page views a day)
+NO-BELIEF Colour guard (the article mentions a myth or misconception 0 times)
+NO-FAME Calceology (5 page views a day)
+NO-WIKI Style analysis
+NO-FAME 1970s in furniture (8 page views a day)
+NO-FAME Tenterground (23 page views a day)
+NO-FAME The Four Ceremonial Occasions (8 page views a day)
+NO-BELIEF Spirit Halloween (the article mentions a myth or misconception 0 times)
+NO-FAME Jieba (34 page views a day)
+NO-BELIEF Long-distance relationship (the article mentions a myth or misconception 0 times)
+NO-WIKI Blackout date
+NO-FAME Fashion tourism (2 page views a day)
+NO-BELIEF Liber XV, The Gnostic Mass (the article mentions a myth or misconception 0 times)
+NO-BELIEF Bonfire (the article mentions a myth or misconception 1 times)
+NO-WIKI Howard & Sons
+NO-BELIEF Biedermeier (the article mentions a myth or misconception 1 times)
+NO-BELIEF Sumptuary law (the article mentions a myth or misconception 0 times)
+NO-BELIEF Halloween documents (the article mentions a myth or misconception 1 times)
+NO-FAME Mantle (monastic vesture) (21 page views a day)
+NO-BELIEF Ludus latrunculorum (the article mentions a myth or misconception 1 times)
+NO-FAME Joggling board (11 page views a day)
+NO-WIKI Hydrolysate
+NO-FAME Louis XVI furniture (20 page views a day)
+NO-FAME Repast (funeral) (27 page views a day)
+NO-FAME Forbidden Desert (9 page views a day)
+NO-BELIEF Royal Game of Ur (the article mentions a myth or misconception 1 times)
+NO-FAME Ecocitex (0 page views a day)
+NO-FAME 2020 Quebec City stabbing (16 page views a day)
+NO-FAME Appeal to fear (16 page views a day)
+NO-BELIEF Blót (the article mentions a myth or misconception 0 times)
+NO-FAME Narrativity (5 page views a day)
+NO-FAME Mehen (game) (35 page views a day)
+NO-FAME Catholic funeral (24 page views a day)
+NO-BELIEF Pedigree collapse (the article mentions a myth or misconception 0 times)
+NO-FAME 2003 Halloween solar storms (35 page views a day)
+NO-WIKI Craftsman furniture
+NO-FAME Fashion psychology (14 page views a day)
+NO-FAME Mini blind (5 page views a day)
+NO-FAME Doreen Yarwood (1 page views a day)
+NO-WIKI 5-Methyl-7-methoxyisoflavone
+NO-FAME Prosumer (35 page views a day)
+NO-FAME Radonitsa (15 page views a day)
+NO-FAME Digital fashion (11 page views a day)
+NO-FAME Bogwera and bojale (2 page views a day)
+NO-FAME Sneaker collecting (39 page views a day)
+NO-WIKI Frock Me!
+NO-BELIEF Bride price (the article mentions a myth or misconception 1 times)
+NO-BELIEF Matrilocal residence (the article mentions a myth or misconception 0 times)
+NO-FAME Samskara (rite of passage) (43 page views a day)
+NO-WIKI Chemical free
+NO-FAME Tunicle (10 page views a day)
+NO-FAME Marriage commissioner (1 page views a day)
+NO-FAME Louis XV furniture (17 page views a day)
+NO-BELIEF Vintage clothing (the article mentions a myth or misconception 0 times)
+NO-FAME Fortisip (19 page views a day)
+NO-FAME Sexual rites of passage (54 page views a day)
+NO-BELIEF Pin-up model (the article mentions a myth or misconception 0 times)
+NO-FAME Mobexpert (4 page views a day)
+NO-FAME Isidas (3 page views a day)
+NO-FAME Eastlake movement (43 page views a day)
+NO-FAME Settle (furniture) (24 page views a day)
+NO-WIKI Third-party custody
+NO-BELIEF Stocking (the article mentions a myth or misconception 0 times)
+NO-FAME Fashion influencer (13 page views a day)
+NO-FAME Panzer General: Russian Assault (1 page views a day)
+NO-FAME Modern Gothic style (5 page views a day)
+NO-FAME Bride-show (23 page views a day)
+NO-BELIEF Memphis Group (the article mentions a myth or misconception 0 times)
+NO-WIKI Presidential inauguration
+NO-FAME Photo shoot (40 page views a day)
+NO-WIKI Rietveld joint
+NO-FAME Ancient furniture (29 page views a day)
+NO-BELIEF Fashion capital (the article mentions a myth or misconception 0 times)
+NO-WIKI Flag throwing
+NO-FAME Domestic furnishing in early modern Scotland (5 page views a day)
+NO-BELIEF Elopement (the article mentions a myth or misconception 0 times)
+NO-FAME Return to Dark Tower (14 page views a day)
+NO-FAME California Closets (11 page views a day)
+NO-WIKI Tsuitate
+NO-FAME Dove release (15 page views a day)
+NO-FAME Doorbuster (29 page views a day)
+NO-BELIEF Mattress (the article mentions a myth or misconception 0 times)
+NO-FAME Four-cornered hats (0 page views a day)
+NO-BELIEF PVC clothing (the article mentions a myth or misconception 0 times)
+NO-FAME Stool (seat) (52 page views a day)
+NO-FAME 1911 Grand Rapids furniture workers' strike (1 page views a day)
+NO-FAME Rolltop desk (39 page views a day)
+NO-FAME Kulich (bread) (37 page views a day)
+NO-BELIEF Marital debt (the article mentions a myth or misconception 0 times)
+NO-WIKI Buddy bench
+NO-FAME Hip and buttock padding (31 page views a day)
+NO-FAME Roycroft (27 page views a day)
+NO-BELIEF Flag of convenience (the article mentions a myth or misconception 0 times)
+NO-WIKI Bragoro
+NO-TOPIC Cycloastragenol (page is not a brand, product or belief)
+NO-FAME Environmental impacts of fur farming (10 page views a day)
+NO-FAME Tri-nim (0 page views a day)
+NO-BELIEF Ulwaluko (the article mentions a myth or misconception 0 times)
+NO-FAME Hanssem (3 page views a day)
+NO-WIKI Vitsœ
+NO-BELIEF Bee pollen (the article mentions a myth or misconception 0 times)
+NO-BELIEF Choline (the article mentions a myth or misconception 0 times)
+NO-WIKI Bismillah ceremony
+NO-FAME Sustainable fashion (59 page views a day)
+NO-BELIEF Sprezzatura (the article mentions a myth or misconception 0 times)
+NO-WIKI Draught excluder
+NO-BELIEF Huda Beauty (the article mentions a myth or misconception 0 times)
+NO-FAME BDTH2 (2 page views a day)
+NO-FAME Ben Cooper (company) (31 page views a day)
+NO-FAME 2025–2026 Canadian boycott of the United States (29 page views a day)
+NO-FAME Žudije (0 page views a day)
+NO-BELIEF Nudie suit (the article mentions a myth or misconception 0 times)
+NO-BELIEF Rumspringa (the article mentions a myth or misconception 0 times)
+NO-WIKI Samare
+NO-FAME Kichō (9 page views a day)
+NO-FAME Islamic fashion (7 page views a day)
+NO-TOPIC Trailer (promotion) (page is not a brand, product or belief)
+NO-FAME Nude mod (19 page views a day)
+NO-FAME Tall Betsy (40 page views a day)
+NO-BELIEF Cloak (the article mentions a myth or misconception 0 times)
+NO-FAME Halloween Haunt (Canada's Wonderland) (5 page views a day)
+NO-FAME Hounds and jackals (30 page views a day)
+NO-FAME Pōwhiri (34 page views a day)
+NO-FAME Bachelorette (28 page views a day)
+NO-BELIEF Halloween Baking Championship (the article mentions a myth or misconception 0 times)
+NO-FAME Directoire style (39 page views a day)
+NO-FAME Nunta mortului (2 page views a day)
+NO-FAME Higg Index (9 page views a day)
+NO-FAME Calling of an Engineer (42 page views a day)
+NO-FAME French Restoration style (6 page views a day)
+NO-FAME Maritime fur trade (26 page views a day)
+NO-BELIEF Sequin (the article mentions a myth or misconception 0 times)
+NO-FAME First haircut (32 page views a day)
+NO-FAME Marginal rate of substitution (30 page views a day)
+NO-WIKI Knossos board game
+NO-BELIEF Dorney Park & Wildwater Kingdom (the article mentions a myth or misconception 0 times)
+NO-FAME Clothing in the ragtime era (0 page views a day)
+NO-WIKI Orsippus
+NO-FAME Public duties (13 page views a day)
+NO-FAME Cincture (40 page views a day)
+NO-BELIEF Religious habit (the article mentions a myth or misconception 0 times)
+NO-FAME Chapayev (game) (15 page views a day)
+NO-BELIEF -core (the article mentions a myth or misconception 0 times)
+NO-FAME Social game (22 page views a day)
+NO-FAME Trashion (9 page views a day)
+NO-FAME Pangangaluluwa (13 page views a day)
+NO-FAME Laundry wastewater (1 page views a day)
+NO-BELIEF Mandala (the article mentions a myth or misconception 0 times)
+NO-WIKI Blood wings
+NO-FAME Meitei marriage (4 page views a day)
+NO-FAME Benny's Bar bombing (6 page views a day)
+NO-BELIEF Half-mast (the article mentions a myth or misconception 1 times)
+NO-FAME Neoclassicism in France (33 page views a day)
+NO-FAME Louis Philippe style (9 page views a day)
+NO-FAME Fathers' rights movement (20 page views a day)
+NO-FAME Tie-in (52 page views a day)
+NO-FAME Kingdomino (14 page views a day)
+NO-FAME Line sheet (2 page views a day)
+NO-WIKI Ché Studios
+NO-FAME Tying (commerce) (22 page views a day)
+NO-FAME Grade-taking (3 page views a day)
+NO-FAME Mass-market theory (1 page views a day)
+NO-FAME Jewelry Television (23 page views a day)
+NO-FAME Dalmatic (56 page views a day)
+NO-FAME Punkie Night (17 page views a day)
+NO-FAME Dokimasia (12 page views a day)
+NO-WIKI Foord & Massey Furniture Company Building
+NO-FAME Seeding trial (3 page views a day)
+NO-BELIEF Hazing (the article mentions a myth or misconception 0 times)
+NO-FAME Internet bench (1 page views a day)
+NO-FAME Google bombing (25 page views a day)
+NO-FAME Snob effect (10 page views a day)
+NO-TOPIC Gac (page is not a brand, product or belief)
+NO-FAME Rowac (1 page views a day)
+NO-BELIEF Mitre (the article mentions a myth or misconception 0 times)
+NO-FAME Fear of commitment (35 page views a day)
+NO-FAME Kidcore (23 page views a day)
+NO-FAME Striking the colors (37 page views a day)
+NO-FAME Lost Experience (22 page views a day)
+NO-FAME Builders' rites (17 page views a day)
+NO-FAME Squaw dress (8 page views a day)
+NO-FAME Policosanol (7 page views a day)
+NO-BELIEF Shibori (the article mentions a myth or misconception 1 times)
+NO-STORY Marriage (0 markers)
+NO-FAME Royal entry (20 page views a day)
+NO-FAME Goat throwing (16 page views a day)
+NO-BELIEF Human physical appearance (the article mentions a myth or misconception 0 times)
+NO-FAME Diosmin (36 page views a day)
+NO-FAME 4-Androstene-3,6,17-trione (2 page views a day)
+NO-WIKI Memorial bench
+NO-FAME Cut and sew (12 page views a day)
+NO-FAME Epitrachelion (14 page views a day)
+NO-FAME Marketing buzz (9 page views a day)
+NO-FAME Aftermarket (merchandise) (10 page views a day)
+NO-WIKI Långa Soffan
+NO-FAME Sticharion (12 page views a day)
+NO-FAME Zhuazhou (58 page views a day)
+NO-BELIEF Sagging (fashion) (the article mentions a myth or misconception 0 times)
+NO-FAME Inca checkerboard tunics (0 page views a day)
+NO-BELIEF Great Pumpkin (the article mentions a myth or misconception 1 times)
+NO-FAME Patrilocal residence (26 page views a day)
+NO-BELIEF Diksha (the article mentions a myth or misconception 0 times)
+NO-FAME Til árs ok friðar (5 page views a day)
+NO-FAME Bofinger chair (2 page views a day)
+NO-FAME Student accommodation (26 page views a day)
+NO-FAME Marital surplus (0 page views a day)
+NO-FAME Will It Blend? (44 page views a day)
+NO-WIKI Máximo Gómez Park
+NO-BELIEF Space Hulk (the article mentions a myth or misconception 0 times)
+NO-FAME Friendship bench (8 page views a day)
+NO-FAME Cat's Paw (brand) (14 page views a day)
+NO-FAME Navajo song ceremonial complex (9 page views a day)
+NO-FAME Red-carpet fashion (2 page views a day)
+NO-FAME Clothing in Sudan (19 page views a day)
+NO-WIKI Furniture History Society
+NO-BELIEF Supermodel (the article mentions a myth or misconception 1 times)
+NO-FAME William and Mary style (15 page views a day)
+NO-WIKI Uniformology
+NO-FAME Rabin Ajaw (2 page views a day)
+NO-FAME Buyer (fashion) (17 page views a day)
+NO-FAME Visual markers of marital status (22 page views a day)
+NO-WIKI Chair of Reniseneb
+NO-BELIEF Empire silhouette (the article mentions a myth or misconception 0 times)
+NO-FAME Secretary desk (25 page views a day)
+NO-FAME Egg decorating in Slavic culture (50 page views a day)
+NO-WIKI Kolpak (hat)
+NO-FAME Portière (19 page views a day)
+NO-FAME Openwashing (10 page views a day)
+NO-FAME Fashion merchandising (7 page views a day)
+NO-FAME Saci Day (10 page views a day)
+NO-FAME Instagram tourism (22 page views a day)
+NO-BELIEF Consumption (economics) (the article mentions a myth or misconception 0 times)
+NO-TOPIC Mark Haskell Smith (a person)
+NO-BELIEF Trunk-or-treating (the article mentions a myth or misconception 0 times)
+NO-FAME Clothing technology (15 page views a day)
+NO-FAME Cubicle curtain (3 page views a day)
+NO-FAME Scream Or Dance (3 page views a day)
+NO-BELIEF Allhallowtide (the article mentions a myth or misconception 0 times)
+NO-TOPIC Walkabout (film) (page is not a brand, product or belief)
+NO-FAME Fashion victim (12 page views a day)
+NO-BELIEF Marketing strategy (the article mentions a myth or misconception 1 times)
+NO-FAME Chlorophyllin (15 page views a day)
+NO-FAME Portal A Interactive (4 page views a day)
+NO-WIKI Spinet desk
+NO-BELIEF Huel (the article mentions a myth or misconception 0 times)
+NO-WIKI Circular Monday
+NO-WIKI Leela (game)
+NO-FAME Fox games (41 page views a day)
+NO-FAME Parents' rights movement (11 page views a day)
+NO-BELIEF Arts and Crafts movement (the article mentions a myth or misconception 1 times)
+NO-FAME Sari-inspired dress (7 page views a day)
+NO-FAME Signing ceremony (4 page views a day)
+NO-BELIEF Burial at sea (the article mentions a myth or misconception 0 times)
+NO-FAME Marriage bond (5 page views a day)
+NO-FAME Caloian (5 page views a day)
+NO-FAME Artificial rice (19 page views a day)
+NO-BELIEF Tights (the article mentions a myth or misconception 0 times)
+NO-FAME Bärenpark (2 page views a day)
+NO-TOPIC All Japan Student Go Federation (page is not a brand, product or belief)
+NO-FAME Grand illumination (2 page views a day)
+NO-FAME Dísablót (24 page views a day)
+NO-WIKI Bough pot
+NO-WIKI Fermented wheat germ extract
+NO-FAME Rantic (1 page views a day)
+NO-FAME Čuvari Hristovog groba (1 page views a day)
+NO-BELIEF Masque (the article mentions a myth or misconception 0 times)
+NO-FAME Modelnomics (0 page views a day)
+NO-FAME Daniel Starch (1 page views a day)
+NO-WIKI Posting the Colors
+NO-BELIEF The Duke of Edinburgh's Award (the article mentions a myth or misconception 0 times)
+NO-WIKI Helmet boxing
+NO-FAME Conservation and restoration of flags and banners (1 page views a day)
+NO-WIKI The Nevermore Haunt
+NO-BELIEF Curtain (the article mentions a myth or misconception 0 times)
+NO-BELIEF Ordination (the article mentions a myth or misconception 0 times)
+NO-WIKI Kolpos
+NO-FAME Marañuela (1 page views a day)
+NO-FAME Stanford Mausoleum (18 page views a day)
+NO-FAME Phelonion (24 page views a day)
+NO-FAME Mortgage burning (4 page views a day)
+NO-TOPIC Dana Thomas (a person)
+NO-FAME Permanent income hypothesis (45 page views a day)
+NO-FAME Chyavanprash (59 page views a day)
+NO-WIKI Flag-flying day
+NO-FAME Marriage officiant (49 page views a day)
+NO-FAME Stunt casting (22 page views a day)
+NO-FAME Fashion matrix (2 page views a day)
+NO-FAME Earned media (23 page views a day)
+NO-FAME A Taxonomy of Office Chairs (5 page views a day)
+NO-TOPIC Anisodus tanguticus (page is not a brand, product or belief)
+NO-FAME Space jurisdiction (3 page views a day)
+NO-FAME Whitewashing (beauty) (8 page views a day)
+NO-BELIEF Bachelor party (the article mentions a myth or misconception 0 times)
+NO-WIKI Repetition variation
+NO-FAME Bardot (fashion label) (4 page views a day)
+NO-FAME Williams Furniture Company (3 page views a day)
+NO-FAME Ji Li (ceremony) (13 page views a day)
+NO-FAME Savika (6 page views a day)
+NO-FAME Direct marketing (43 page views a day)
+NO-FAME Philippi Collection (4 page views a day)
+NO-TOPIC Lisa McNeill (page is not a brand, product or belief)
+NO-FAME Armenian draughts (5 page views a day)
+NO-FAME Elizabethan and Jacobean furniture (7 page views a day)
+NO-BELIEF Methylhexanamine (the article mentions a myth or misconception 0 times)
+NO-FAME Warhammer Quest (30 page views a day)
+NO-FAME Berg Encyclopedia of World Dress and Fashion (1 page views a day)
+NO-FAME Neolocal residence (11 page views a day)
+NO-FAME PowerBar (19 page views a day)
+NO-FAME Marriage of state (28 page views a day)
+NO-FAME Capstone model of marriage (3 page views a day)
+NO-FAME Lebollo la banna (22 page views a day)
+NO-FAME Holy Week procession (6 page views a day)
+NO-FAME Pop-up retail (59 page views a day)
+NO-FAME Effects of marriage (3 page views a day)
+NO-FAME Social video marketing (2 page views a day)
+NO-BELIEF Cashiering (the article mentions a myth or misconception 0 times)
+NO-WIKI Bliss point (economics)
+NO-WIKI A&E Design
+NO-TOPIC Polygonatum (page is not a brand, product or belief)
+NO-WIKI Giganten (board game)
+NO-FAME Scandinavian design (49 page views a day)
+NO-TOPIC The True Cost (page is not a brand, product or belief)
+NO-FAME Marketing of Grand Theft Auto VI (6 page views a day)
+NO-FAME Scythian clothing (17 page views a day)
+NO-FAME Fashion activism (11 page views a day)
+NO-BELIEF Grand Tour (the article mentions a myth or misconception 0 times)
+NO-BELIEF Stay-at-home mother (the article mentions a myth or misconception 0 times)
+NO-FAME Environmental pricing reform (2 page views a day)
+NO-FAME Castle Panic (12 page views a day)
+NO-WIKI Amylomaize
+NO-FAME Chocolate bar strike (2 page views a day)
+NO-BELIEF Mésalliance (the article mentions a myth or misconception 0 times)
+NO-WIKI John Jefferys
+NO-FAME Pwo (6 page views a day)
+NO-TOPIC Clothes in Poland (page is not a brand, product or belief)
+NO-FAME Bora (Australian) (20 page views a day)
+NO-WIKI Easter seals (philately)
+NO-FAME Textile Research Centre (0 page views a day)
+NO-WIKI Flag dipping
+NO-BELIEF Window blind (the article mentions a myth or misconception 0 times)
+NO-FAME Danish modern (20 page views a day)
+NO-WIKI Stibadium
+NO-FAME Bandhani (49 page views a day)
+NO-FAME Lifestyle creep (36 page views a day)
+NO-FAME Trickle-up fashion (7 page views a day)
+NO-FAME Divorce party (12 page views a day)
+NO-FAME Matrilateral (2 page views a day)
+NO-FAME SOSTAC (6 page views a day)
+NO-WIKI Upe
+NO-TOPIC Kostojčinoski fulling mill and gristmill (page is not a brand, product or belief)
+NO-BELIEF Senet (the article mentions a myth or misconception 1 times)
+NO-BELIEF Tiny Jesus (the article mentions a myth or misconception 0 times)
+NO-WIKI Nascent iodine (dietary supplement)
+NO-FAME Poland's Wedding to the Sea (9 page views a day)
+NO-WIKI Stolovača
+NO-FAME Social network advertising (11 page views a day)
+NO-WIKI Drob
+NO-WIKI Kraut juice
+NO-FAME Clothing swap (15 page views a day)
+NO-FAME Bailey v. Drexel Furniture Co. (5 page views a day)
+NO-FAME Green bank (12 page views a day)
+NO-FAME Chu Hua Yuan (4 page views a day)
+NO-FAME Relationship education (3 page views a day)
+NO-BELIEF Vena amoris (the article mentions a myth or misconception 1 times)
+NO-BELIEF Ceremony (the article mentions a myth or misconception 1 times)
+NO-FAME Tree credits (0 page views a day)
+NO-FAME Whalley Abbey vestments (1 page views a day)
+NO-FAME Fire screen (9 page views a day)
+NO-FAME Research on Inuit clothing (4 page views a day)
+NO-WIKI Ovia-Osese Festival
+NO-BELIEF Hope chest (the article mentions a myth or misconception 0 times)
+NO-BELIEF Hop-tu-Naa (the article mentions a myth or misconception 0 times)
+NO-WIKI Ambilocal residence
+NO-FAME General Headquarters (game) (7 page views a day)
+NO-FAME Textile recycling (21 page views a day)
+NO-BELIEF Homemaking (the article mentions a myth or misconception 1 times)
+NO-BELIEF Vestment (the article mentions a myth or misconception 0 times)
+NO-FAME Annual Customs of Dahomey (32 page views a day)
+NO-FAME Focale (12 page views a day)
+NO-FAME Marketing co-operation (4 page views a day)
+NO-FAME Victorian decorative arts (35 page views a day)
+NO-FAME The Mansion of Happiness (16 page views a day)
+NO-WIKI Ateronon
+NO-FAME Microplastics and human health (40 page views a day)
+NO-FAME Egyptian cultural dress (54 page views a day)
+NO-FAME Workers' Club (Alexander Rodchenko work) (7 page views a day)
+NO-BELIEF Louis XIV style (the article mentions a myth or misconception 0 times)
+NO-BELIEF Loss aversion (the article mentions a myth or misconception 1 times)
+NO-FAME Granny dress (8 page views a day)
+NO-FAME Allantide (36 page views a day)
+NO-FAME Rubber mask (15 page views a day)
+NO-FAME Fast fashion in China (18 page views a day)
+NO-FAME Test market (15 page views a day)
+NO-FAME Joint custody (24 page views a day)
+NO-FAME Syneisaktism (14 page views a day)
+NO-FAME Utility bench (4 page views a day)
+NO-FAME G.E.V. (board game) (3 page views a day)
+NO-FAME Masquerade (trope) (39 page views a day)
+NO-FAME Fashion brand (15 page views a day)
+NO-FAME Terror in Meeple City (3 page views a day)
+NO-FAME Outfit of the day (21 page views a day)
+NO-FAME Wooton desk (9 page views a day)
+NO-WIKI SnackWell effect
+NO-FAME Introductory rate (4 page views a day)
+NO-FAME Waka huia (4 page views a day)
+NO-FAME Ernest Dichter (13 page views a day)
+NO-FAME Lectisternium (15 page views a day)
+NO-WIKI Death Makes a Holiday
+NO-WIKI Matchy-matchy
+NO-WIKI Smarketing
+NO-FAME Funerary Helmets (7 page views a day)
+NO-FAME Parenting plan (3 page views a day)
+NO-BELIEF Carpet (the article mentions a myth or misconception 1 times)
+NO-BELIEF Clothing in ancient Rome (the article mentions a myth or misconception 1 times)
+NO-BELIEF Seoul Halloween crowd crush (the article mentions a myth or misconception 0 times)
+NO-FAME Flaouna (9 page views a day)
+NO-BELIEF Chasuble (the article mentions a myth or misconception 0 times)
+NO-FAME Zodiac settle (9 page views a day)
+NO-FAME White coat ceremony (52 page views a day)
+NO-FAME Chinoiserie in fashion (19 page views a day)
+NO-FAME Choir dress (55 page views a day)
+NO-FAME Views on circumcision (23 page views a day)
+NO-BELIEF Carnitine (the article mentions a myth or misconception 1 times)
+NO-BELIEF Nudity in India (the article mentions a myth or misconception 0 times)
+NO-WIKI Military rites
+NO-TOPIC Deadpool and Korg React (page is not a brand, product or belief)
+NO-WIKI Marriage promotion
+NO-FAME Interactive kiosk (25 page views a day)
+NO-BELIEF Dress (the article mentions a myth or misconception 0 times)
+NO-BELIEF Child support (the article mentions a myth or misconception 1 times)
+NO-BELIEF Nike, Inc. (the article mentions a myth or misconception 0 times)
+NO-BELIEF Smock-frock (the article mentions a myth or misconception 0 times)
+NO-FAME Jayne Mansfield's leopard spot bikini (26 page views a day)
+NO-FAME Nude psychotherapy (25 page views a day)
+NO-BELIEF Bachelorette party (the article mentions a myth or misconception 0 times)
+NO-BELIEF Marital status (the article mentions a myth or misconception 0 times)
+NO-FAME Virginia Pumpkin Festival (0 page views a day)
+NO-FAME Economic Blackout (12 page views a day)
+NO-FAME Marzēaḥ (5 page views a day)
+NO-FAME Fascia (sash) (31 page views a day)
+NO-FAME Sagan (ceremony) (5 page views a day)
+NO-FAME Locals casino (12 page views a day)
+NO-FAME Sakkos (9 page views a day)
+NO-FAME Benecol (25 page views a day)
+NO-BELIEF Metrosexual (the article mentions a myth or misconception 0 times)
+NO-FAME Church crown (17 page views a day)
+NO-FAME Lebollo la basadi (21 page views a day)
+NO-FAME Secular coming-of-age ceremony (8 page views a day)
+NO-BELIEF Shirt (the article mentions a myth or misconception 0 times)
+NO-FAME Jointure (15 page views a day)
+NO-FAME Cotton recycling (7 page views a day)
+NO-FAME Summoner Wars: Second Edition (1 page views a day)
+NO-FAME Cabinet-Maker and Upholsterer's Guide (1 page views a day)
+NO-BELIEF Last Post (the article mentions a myth or misconception 0 times)
+NO-FAME Antam Sanskar (21 page views a day)
+NO-WIKI Artois (cloak)
+NO-FAME Godzilla Game (6 page views a day)
+NO-FAME Ceremonial weapon (33 page views a day)
+NO-FAME Palais du Mobilier Bonn Frères (0 page views a day)
+NO-FAME Fashion cigarettes (16 page views a day)
+NO-FAME Consumption smoothing (22 page views a day)
+NO-BELIEF Military tattoo (the article mentions a myth or misconception 0 times)
+NO-FAME Shinbyu (11 page views a day)
+NO-FAME Separatio Leprosorum (4 page views a day)
+NO-WIKI La-Trel
+NO-WIKI Wetdown
+NO-FAME Color-blocking (30 page views a day)
+NO-BELIEF Baptism (the article mentions a myth or misconception 1 times)
+NO-WIKI Born to Buy
+NO-BELIEF Hell house (the article mentions a myth or misconception 0 times)
+NO-FAME Handkerchief skirt (4 page views a day)
+NO-FAME Bodging (48 page views a day)
+NO-FAME Álfablót (28 page views a day)
+NO-BELIEF Zucchetto (the article mentions a myth or misconception 0 times)
+NO-FAME Camp Granada (16 page views a day)
+NO-BELIEF Mourning (the article mentions a myth or misconception 0 times)
+NO-WIKI Holy Week in Braga
+NO-FAME Secretlab (39 page views a day)
+NO-BELIEF Streaking (the article mentions a myth or misconception 1 times)
+NO-FAME Sacraments of initiation (19 page views a day)
+NO-FAME Age of Napoleon (board game) (1 page views a day)
+NO-WIKI Sonnerie aux morts
+NO-FAME Navjote (25 page views a day)
+NO-BELIEF Marketing mix (the article mentions a myth or misconception 0 times)
+NO-WIKI Havana (board game)
+NO-BELIEF Public sex (the article mentions a myth or misconception 0 times)
+NO-FAME Cog (advertisement) (25 page views a day)
+NO-FAME Fashion of Audrey Hepburn (22 page views a day)
+NO-FAME Attribution (marketing) (12 page views a day)
+NO-FAME Lvcrft (12 page views a day)
+NO-BELIEF Blanket (the article mentions a myth or misconception 0 times)
+NO-FAME Chinese furniture (26 page views a day)
+NO-BELIEF Berocca (the article mentions a myth or misconception 1 times)
+NO-FAME Drapery (30 page views a day)
+NO-FAME Opening ceremony (27 page views a day)
+NO-FAME Travellers' Tour Through the United States (2 page views a day)
+NO-BELIEF Religion and circumcision (the article mentions a myth or misconception 1 times)
+NO-FAME Marriage loan (17 page views a day)
+NO-WIKI Skirt-bag
+NO-WIKI Japandi
+NO-FAME Beggars Night (53 page views a day)
+NO-WIKI Glückshaus
+NO-WIKI SONCAS
+NO-WIKI Harvey Duncan Dalda film
+NO-FAME Intonjane (5 page views a day)
+NO-BELIEF Digital marketing (the article mentions a myth or misconception 0 times)
+NO-FAME Marriage privatization (7 page views a day)
+NO-FAME Sadhbhakshan (9 page views a day)
+NO-STORY Clothing in ancient Greece (0 markers)
+NO-FAME Brandmobile (11 page views a day)
+NO-BELIEF Breastfeeding in public (the article mentions a myth or misconception 0 times)
+NO-FAME Kingseat Hospital (New Zealand) (20 page views a day)
+NO-WIKI Metamucil
+NO-BELIEF Living apart together (the article mentions a myth or misconception 0 times)
+NO-BELIEF Biblical clothing (the article mentions a myth or misconception 0 times)
+NO-FAME Third-pound burger (54 page views a day)
+NO-BELIEF Baptism by fire (the article mentions a myth or misconception 0 times)
+NO-FAME Glamour (49 page views a day)
+NO-BELIEF Tippet (the article mentions a myth or misconception 0 times)
+NO-FAME Rand Show (1 page views a day)
+NO-FAME Tag management system (46 page views a day)
+NO-FAME Jorabs (4 page views a day)
+NO-FAME Trickle-down fashion (7 page views a day)
+NO-FAME Tjurunga (17 page views a day)
+NO-FAME Horsehair bed (11 page views a day)
+NO-FAME Modified citrus pectin (4 page views a day)
+SKIP-DUP-TITLE Mischief Night
+NO-FAME Korean ceremonial food (4 page views a day)
+NO-FAME Pre-game ceremony (6 page views a day)
+NO-FAME Interactive media (44 page views a day)
+NO-BELIEF Poppy seed roll (the article mentions a myth or misconception 0 times)
+NO-WIKI Casing of the Colors
+NO-FAME Queen Anne style furniture (31 page views a day)
+NO-FAME Fashion Revolution (6 page views a day)
+NO-FAME Basilinda (6 page views a day)
+NO-FAME Advertainment (5 page views a day)
+NO-WIKI World Marriage Day
+NO-WIKI Posting (laundering process)
+NO-BELIEF Quinceañera (the article mentions a myth or misconception 0 times)
+NO-FAME Royal tonsure ceremony (1 page views a day)
+NO-FAME Liubo (28 page views a day)
+NO-WIKI Susan Kozma-Orlay
+NO-FAME Grand Howl (14 page views a day)
+NO-BELIEF Go (game) (the article mentions a myth or misconception 1 times)
+NO-WIKI Henogamy
+NO-FAME 1984 Marval turkey strike (1 page views a day)
+NO-FAME Louis XV style (25 page views a day)
+NO-FAME Precision marketing (1 page views a day)
+NO-BELIEF Cowl (the article mentions a myth or misconception 0 times)
+NO-BELIEF Confirmation (the article mentions a myth or misconception 0 times)
+NO-FAME Rithmomachia (24 page views a day)
+NO-FAME Green beer (9 page views a day)
+NO-FAME Korean idols in advertising (3 page views a day)
+NO-FAME Egg rolling (17 page views a day)
+NO-FAME Civil ceremony (49 page views a day)
+NO-FAME Boukout (3 page views a day)
+NO-TOPIC Murder of Lisa Ann French (a person)
+NO-FAME Akari (lamp) (45 page views a day)
+NO-BELIEF Overconsumption (the article mentions a myth or misconception 0 times)
+NO-FAME Illimat (0 page views a day)
+NO-FAME Zone (vestment) (12 page views a day)
+NO-FAME Flag signals (20 page views a day)
+NO-BELIEF Cassock (the article mentions a myth or misconception 0 times)
+NO-FAME Publius Enigma (42 page views a day)
+NO-FAME Summerween (54 page views a day)
+NO-FAME Korean birthday celebrations (26 page views a day)
+NO-BELIEF Instagram egg (the article mentions a myth or misconception 0 times)
+NO-FAME Easter witch (16 page views a day)
+NO-WIKI Pagash
+NO-WIKI Curtain rod
+NO-FAME Micro-series (9 page views a day)
+NO-FAME Misteri di Trapani (1 page views a day)
+NO-FAME Dress history (6 page views a day)
+NO-FAME Wetting-down (7 page views a day)
+NO-FAME Angusticlavia (11 page views a day)
+NO-FAME Halloween music (37 page views a day)
+NO-FAME Six Flags Fright Fest (19 page views a day)
+NO-FAME Stool (seat) (52 page views a day)
+NO-FAME Prasterone (22 page views a day)
+NO-FAME Seven on 7 (43 page views a day)
+NO-FAME Sso (rite) (0 page views a day)
+NO-FAME Reactive marketing (1 page views a day)
+NO-FAME Window shopping (40 page views a day)
+NO-FAME Encaenia (10 page views a day)
+NO-BELIEF Mormon missionary (the article mentions a myth or misconception 0 times)
+NO-FAME Buddhist initiation (8 page views a day)
+NO-FAME Window covering (11 page views a day)
+NO-BELIEF Line-crossing ceremony (the article mentions a myth or misconception 0 times)
+NO-FAME Social media use in the fashion industry (6 page views a day)
+NO-TOPIC Bitter orange (page is not a brand, product or belief)
+NO-FAME Intent marketing (1 page views a day)
+NO-FAME October 2021 Tokyo attack (35 page views a day)
+NO-BELIEF Cornerstone (the article mentions a myth or misconception 1 times)
+NO-WIKI Hampton & Sons
+NO-FAME Alquerque (48 page views a day)
+NO-FAME Jews and Halloween (32 page views a day)
+NO-FAME Stag and doe (23 page views a day)
+NO-FAME Colonial Diplomacy (2 page views a day)
+NO-FAME Louis XVI style (47 page views a day)
+NO-FAME Fashion law (4 page views a day)
+NO-FAME Single women in the Middle Ages (22 page views a day)
+NO-FAME Iron supplement (59 page views a day)
+NO-FAME Marriage leave (6 page views a day)
+NO-FAME 2025 United States boycott (18 page views a day)
+NO-FAME Klismos (18 page views a day)
+NO-FAME Lakota Puberty Ball Ceremony (2 page views a day)
+NO-FAME Eligible bachelor (15 page views a day)
+NO-FAME Salo, Finland (32 page views a day)
+NO-FAME Tiger's Milk (nutrition bar) (27 page views a day)
+NO-FAME Once Upon A Child (14 page views a day)
+NO-BELIEF Dower (the article mentions a myth or misconception 0 times)
+NO-BELIEF Club Med (the article mentions a myth or misconception 0 times)
+NO-BELIEF Alb (the article mentions a myth or misconception 0 times)
+NO-FAME Reef burials (10 page views a day)
+NO-BELIEF Stole (vestment) (the article mentions a myth or misconception 0 times)
+NO-WIKI Buy Till you Die
+NO-BELIEF Engagement (the article mentions a myth or misconception 0 times)
+NO-FAME Tooth ablation (22 page views a day)
+NO-WIKI The World of Anna Sui
+NO-WIKI Ground ceremony
+NO-BELIEF Apple bobbing (the article mentions a myth or misconception 0 times)
+NO-BELIEF American Craftsman (the article mentions a myth or misconception 0 times)
+NO-TOPIC Gustav Ecke (a person)
+NO-FAME Dark (Spanish TV channel) (2 page views a day)
+NO-FAME Body activism (4 page views a day)
+NO-FAME 300 Club (31 page views a day)
+NO-BELIEF Palm Sunday (the article mentions a myth or misconception 1 times)
+NO-FAME Fright Nights (3 page views a day)
+NO-WIKI Concept video
+NO-BELIEF Sweet sixteen (birthday) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Initiation (the article mentions a myth or misconception 0 times)
+NO-FAME Peronai (1 page views a day)
+NO-FAME Market-based environmental policy instruments (3 page views a day)
+NO-BELIEF Skirt (the article mentions a myth or misconception 0 times)
+NO-BELIEF Beauty (the article mentions a myth or misconception 0 times)
+NO-FAME Market governance mechanism (1 page views a day)
+NO-BELIEF Revealed preference (the article mentions a myth or misconception 0 times)
+NO-FAME Marriage stone (4 page views a day)
+NO-FAME Vogue World 2024 (8 page views a day)
+NO-WIKI Serovera
+NO-BELIEF Video game console (the article mentions a myth or misconception 1 times)
+NO-BELIEF Clerical clothing (the article mentions a myth or misconception 0 times)
+NO-FAME Illuminated mannequin (0 page views a day)
+NO-FAME ZMA (supplement) (16 page views a day)
+NO-FAME Balloon release (19 page views a day)
+NO-FAME Carnosine (56 page views a day)
+NO-BELIEF Biretta (the article mentions a myth or misconception 0 times)
+NO-BELIEF Coming of age (the article mentions a myth or misconception 0 times)
+NO-FAME Pontifical vestments (37 page views a day)
+NO-FAME Bristol perambulation (1 page views a day)
+NO-FAME Fashion entrepreneur (1 page views a day)
+NO-FAME Awards ceremony (44 page views a day)
+NO-FAME Neewollah (8 page views a day)
+NO-FAME Indigo (board game) (3 page views a day)
+NO-FAME Classic Lolita (26 page views a day)
+NO-FAME High-low skirt (8 page views a day)
+NO-WIKI Parade of Lost Souls
+NO-FAME De Ceremoniis (18 page views a day)
+NO-FAME Stripping of the Altar (4 page views a day)
+NO-BELIEF Pew (the article mentions a myth or misconception 0 times)
+NO-FAME Thyine wood (8 page views a day)
+NO-WIKI Organic wool
+NO-FAME John Patrick (fashion designer) (1 page views a day)
+NO-FAME Bride service (12 page views a day)
+NO-BELIEF Noren (the article mentions a myth or misconception 0 times)
+NO-WIKI Kato'aga
+NO-BELIEF Collar (clothing) (the article mentions a myth or misconception 0 times)
+NO-FAME Nailing the colours (10 page views a day)
+NO-FAME Acetylcarnitine (58 page views a day)
+NO-WIKI Balzarine
+NO-WIKI Curtain ring
+NO-BELIEF Rite of passage (the article mentions a myth or misconception 0 times)
+NO-BELIEF Bar and bat mitzvah (the article mentions a myth or misconception 0 times)
+NO-WIKI Federal furniture
+NO-FAME Eternity ring (42 page views a day)
+NO-FAME Death wail (15 page views a day)
+NO-BELIEF Wife guy (the article mentions a myth or misconception 0 times)
+NO-FAME The Mad Magazine Game (12 page views a day)
+NO-FAME Green textile (2 page views a day)
+NO-FAME Gebrüder Thonet (27 page views a day)
+NO-WIKI Sheraton style
+NO-FAME The Beistle Company (11 page views a day)
+NO-BELIEF Clothing in the ancient world (the article mentions a myth or misconception 1 times)
+NO-TOPIC Chlorella (page is not a brand, product or belief)
+NO-FAME Newlywed (22 page views a day)
+NO-BELIEF Vision quest (the article mentions a myth or misconception 0 times)
+NO-BELIEF Buyer's remorse (the article mentions a myth or misconception 0 times)
+NO-BELIEF Leather (the article mentions a myth or misconception 0 times)
+NO-FAME Marriage migration (0 page views a day)
+NO-FAME Marriage license (52 page views a day)
+NO-FAME Butter lamb (15 page views a day)
+NO-WIKI Ludus Coriovalli
+NO-WIKI Rasol (cabbage brine)
+NO-FAME Kurentovanje (23 page views a day)
+NO-FAME Fashion plate (15 page views a day)
+NO-FAME Coming of Age (Unitarian Universalism) (4 page views a day)
+NO-FAME 17th-century French art (9 page views a day)
+NO-FAME Adventus (ceremony) (25 page views a day)
+NO-FAME Fashion icon (38 page views a day)
+NO-FAME Environmental impact of fashion (26 page views a day)
+NO-FAME Quiff (horse) (0 page views a day)
+NO-BELIEF Mizuage (the article mentions a myth or misconception 0 times)
+NO-BELIEF Gynostemma pentaphyllum (the article mentions a myth or misconception 0 times)
+NO-BELIEF 1977 Nestlé boycott (the article mentions a myth or misconception 1 times)
+NO-BELIEF Patagonia, Inc. (the article mentions a myth or misconception 0 times)
+NO-WIKI Blue Moon City
+NO-BELIEF Colostrum (the article mentions a myth or misconception 0 times)
+NO-BELIEF Homage (feudal) (the article mentions a myth or misconception 0 times)
+NO-FAME Origins of ecclesiastical vestments (24 page views a day)
+NO-BELIEF Honey packet (the article mentions a myth or misconception 0 times)
+NO-WIKI Vegan design
+NO-FAME Weavers' cottage (7 page views a day)
+NO-FAME Lactagen (1 page views a day)
+NO-FAME Internality (4 page views a day)
+NO-FAME Knobstick wedding (14 page views a day)
+NO-WIKI Endeavour recycled clothing
+NO-FAME Ammonia fuming (13 page views a day)
+NO-FAME Guan Li (22 page views a day)
+NO-BELIEF Cope (the article mentions a myth or misconception 0 times)
+NO-BELIEF Sock (the article mentions a myth or misconception 1 times)
+NO-WIKI Dressing overall
+NO-FAME Siren suit (44 page views a day)
+NO-WIKI Léon Heuzey
+NO-FAME Marriage gap (5 page views a day)
+NO-WIKI Erikae
+NO-BELIEF October 31 (the article mentions a myth or misconception 0 times)
+NO-WIKI Hemline index
+NO-FAME Virginia furniture (2 page views a day)
+NO-FAME Cross merchandising (2 page views a day)
+NO-BELIEF Channel stuffing (the article mentions a myth or misconception 0 times)
+NO-WIKI Pomegranate (phone)
+NO-FAME Mapero (3 page views a day)
+NO-FAME 3M bookshelf game series (32 page views a day)
+NO-FAME Bergnein (5 page views a day)
+NO-FAME Regional Clean Air Incentives Market (0 page views a day)
+NO-WIKI Mae West Lips Sofa
+NO-TOPIC Louis Rossmann (a person)
+NO-FAME Profession of faith (19 page views a day)
+NO-FAME Prussian Homage (26 page views a day)
+NO-BELIEF Bachelor (the article mentions a myth or misconception 0 times)
+NO-BELIEF Philippine debut (the article mentions a myth or misconception 0 times)
+NO-BELIEF Pelisse (the article mentions a myth or misconception 0 times)
+NO-FAME Adornment (31 page views a day)
+NO-FAME Religious initiation rites (5 page views a day)
+NO-FAME Jean-Baptiste-Claude Sené (1 page views a day)
+NO-FAME Body cathexis (3 page views a day)
+NO-WIKI Passenger (company)
+NO-BELIEF Marquetry (the article mentions a myth or misconception 0 times)
+NO-TOPIC Jack Skellington (page is not a brand, product or belief)
+NO-FAME Six Flags Fright Fest (19 page views a day)
+NO-BELIEF Thomas Chippendale (the article mentions a myth or misconception 1 times)
+NO-FAME Epigonation (9 page views a day)
+NO-FAME Referral marketing (12 page views a day)
+NO-FAME Unboxing (53 page views a day)
+NO-BELIEF Sluagh (the article mentions a myth or misconception 1 times)
+NO-FAME Groundbreaking (40 page views a day)
+NO-BELIEF Intimate part (the article mentions a myth or misconception 0 times)
+NO-FAME Rising Sun (board game) (7 page views a day)
+NO-WIKI Traid (charity)
+NO-WIKI Camping chair
+NO-WIKI RiverBlue
+NO-FAME Colostrinin (2 page views a day)
+NO-FAME Marriage penalty (12 page views a day)
+NO-FAME International Board Game Studies Association (2 page views a day)
+NO-FAME David Manning (fictitious writer) (21 page views a day)
+NO-FAME Poy Sang Long (4 page views a day)
+NO-FAME Dynamic packaging (2 page views a day)
+NO-BELIEF Boycott (the article mentions a myth or misconception 0 times)
+NO-FAME Calico (board game) (6 page views a day)
+NO-FAME Art Nouveau furniture (20 page views a day)
+NO-FAME American Empire style (13 page views a day)
+NO-FAME Mission style furniture (21 page views a day)
+NO-FAME Chocolate bunny (7 page views a day)
+NO-FAME Abandoned footwear (9 page views a day)
+NO-FAME Eid il-Burbara (52 page views a day)
+NO-BELIEF Game of the Goose (the article mentions a myth or misconception 0 times)
+NO-FAME Cushion (28 page views a day)
+NO-FAME Monterey Furniture (6 page views a day)
+NO-FAME Easter food (13 page views a day)
+NO-FAME Cetyl myristoleate (4 page views a day)
+NO-FAME Crocodile skin (32 page views a day)
+NO-BELIEF Fur clothing (the article mentions a myth or misconception 0 times)
+NO-FAME Matrimonial regime (23 page views a day)
+NO-FAME Marriage plot (8 page views a day)
+PENDING 0.593 Houri
+DROP 1.000 Houri (new candidate)
+PENDING 0.598 False flag
+PENDING 0.553 Mischief Night
+PENDING 0.583 Jewish religious clothing
+PENDING 0.610 Haunted house
+PENDING 0.608 Männerbund
+PENDING 0.624 Funeral
+PENDING 0.628 Liminality
+PENDING 0.563 Human–animal marriage
+PENDING 0.633 Samhain
+PENDING 0.616 Fashion
+PENDING 0.651 Wandering journeyman
+PENDING 0.606 Land diving
+PENDING 0.680 Dowry
+PENDING 0.656 Surplice
+DROP 0.712 Ghost story (new candidate)
+PENDING 0.688 St. Martin's Day
+DROP 0.799 Geography of Halloween (new candidate)
+PENDING 0.553 Microplastics
+PENDING 0.573 Bamboo textile
+PENDING 0.661 Wreath
+PENDING 0.686 Internet aesthetic
+PENDING 0.675 Coming of Age Day
+PENDING 0.573 Stay-at-home dad
+DROP 1.000 Coming of Age Day (new candidate)
+PENDING 0.645 Initiation ritual (mafia)
+DROP 0.739 Jack O'The Lantern (history/bank)
+PENDING 0.661 Nudity
+PENDING 0.590 Tafl games
+PENDING 0.574 Sexuality and marital status of Jesus
+candidates 890, resolved with a real story 31, added 0, waiting for a question 600, bank size 155
