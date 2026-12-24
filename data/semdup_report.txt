@@ -1,16 +1,16 @@
-KEEP 0.589 Mooncake ~ Gelatin desserts
-KEEP 0.473 Lady Godiva ~ Mother's Day
-KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
-KEEP 0.479 Bigfoot ~ Piggly Wiggly
-KEEP 0.579 QWERTY ~ Tea bag
 DROP 0.686 Break a leg ~ Break (work)
-KEEP 0.554 Louis Vuitton ~ Lululemon
-KEEP 0.557 Friday the 13th ~ Daylight saving time
-KEEP 0.544 Cow tipping ~ Got Milk?
-KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
-KEEP 0.442 Great Wall of China ~ Carbon footprint
-KEEP 0.545 Tulip mania ~ Absinthe
-KEEP 0.586 Pasta ~ Carrot
-KEEP 0.571 Black-eyed pea ~ Carrot
-KEEP 0.579 Loch Ness Monster ~ Tooth fairy
-kept 14 of 15 (limit 3, threshold 0.62)
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.498 Standardized test ~ Calorie
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+KEEP 0.577 Gas duster ~ Deodorant
+KEEP 0.599 Halloween ~ Cinco de Mayo
+KEEP 0.553 Louis Vuitton ~ Lululemon
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
+KEEP 0.525 Ouija ~ Deodorant
+KEEP 0.509 Napoleon complex ~ Santa Claus
+KEEP 0.537 Jinx ~ Piggly Wiggly
+KEEP 0.591 Vitamin B12 ~ Breakfast importance
+KEEP 0.499 Eskimo words for snow ~ Tooth fairy
+KEEP 0.576 Chop suey ~ Organic food
+kept 12 of 15 (limit 3, threshold 0.62)
