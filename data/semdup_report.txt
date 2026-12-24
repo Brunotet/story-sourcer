@@ -1,16 +1,16 @@
-KEEP 0.570 Yoga mat ~ Lululemon
+KEEP 0.580 Rabbit's foot ~ Easter Bunny
+KEEP 0.545 Tulip mania ~ Absinthe
+KEEP 0.475 Fan death ~ Red Bull
 DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.590 Crayola ~ Tiffany & Co.
-DROP 0.810 Breakfast ~ Breakfast importance
-KEEP 0.596 Tom Collins ~ 8 Glasses Water
-KEEP 0.596 Christmas market ~ Christmas lights
-KEEP 0.595 Sour Patch Kids ~ Tooth fairy
-KEEP 0.600 Jeans ~ Dress code
-KEEP 0.601 Tiki bar ~ Cocktail party effect
-KEEP 0.545 WW International ~ Diet soda
-KEEP 0.566 Guinness ~ Nespresso
-KEEP 0.547 Luther Burger ~ Carrot
-DROP 0.671 Sugar substitute ~ Calorie
-KEEP 0.583 Rickey (cocktail) ~ Spinach
-KEEP 0.590 Toupée ~ Hair bleaching
+DROP 0.624 Sneeze ~ Deodorant
+KEEP 0.580 420 (cannabis culture) ~ Dress code
+DROP 0.656 Christmas tree ~ Christmas lights
+KEEP 0.601 Black pepper ~ Carrot
+KEEP 0.591 Vitamin B12 ~ Breakfast importance
+KEEP 0.581 Vomitorium ~ Deodorant
+KEEP 0.558 Wood-burning stove ~ Microwave oven
+KEEP 0.484 Horned helmet ~ Dress code
+KEEP 0.586 Let them eat cake ~ Breakfast importance
+KEEP 0.558 Nostradamus ~ Michelin Guide
+KEEP 0.513 Puff, the Magic Dragon ~ Tooth fairy
 kept 12 of 15 (limit 3, threshold 0.62)
