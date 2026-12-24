@@ -1,16 +1,16 @@
-KEEP 0.580 Rabbit's foot ~ Easter Bunny
+KEEP 0.589 Mooncake ~ Gelatin desserts
+KEEP 0.473 Lady Godiva ~ Mother's Day
+KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
+KEEP 0.479 Bigfoot ~ Piggly Wiggly
+KEEP 0.579 QWERTY ~ Tea bag
+DROP 0.686 Break a leg ~ Break (work)
+KEEP 0.554 Louis Vuitton ~ Lululemon
+KEEP 0.557 Friday the 13th ~ Daylight saving time
+KEEP 0.544 Cow tipping ~ Got Milk?
+KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
+KEEP 0.442 Great Wall of China ~ Carbon footprint
 KEEP 0.545 Tulip mania ~ Absinthe
-KEEP 0.475 Fan death ~ Red Bull
-DROP 0.627 Gatorade ~ Diet soda
-DROP 0.624 Sneeze ~ Deodorant
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-DROP 0.656 Christmas tree ~ Christmas lights
-KEEP 0.601 Black pepper ~ Carrot
-KEEP 0.591 Vitamin B12 ~ Breakfast importance
-KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.558 Wood-burning stove ~ Microwave oven
-KEEP 0.484 Horned helmet ~ Dress code
-KEEP 0.586 Let them eat cake ~ Breakfast importance
-KEEP 0.558 Nostradamus ~ Michelin Guide
-KEEP 0.513 Puff, the Magic Dragon ~ Tooth fairy
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.586 Pasta ~ Carrot
+KEEP 0.571 Black-eyed pea ~ Carrot
+KEEP 0.579 Loch Ness Monster ~ Tooth fairy
+kept 14 of 15 (limit 3, threshold 0.62)
