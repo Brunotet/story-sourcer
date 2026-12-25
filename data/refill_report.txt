@@ -1,1131 +1,200 @@
-removed from bank: airline meal, archimedes, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chewing gum, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, persil, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine, wishbone (tv series)
-wiki lists: 6 pages, 440 entries, 0 fresh candidate titles
-wiki categories: 14 seeds, 71 categories read, 1127 fresh candidate titles
-NO-FAME No-Aging Diet (0 page views a day)
-NO-WIKI Vitamin K-dependent protein
-NO-FAME Compact disc bronzing (16 page views a day)
-NO-WIKI Breath Savers
-NO-FAME Photo CD (20 page views a day)
-NO-TOPIC Jessica Ainscough (a person)
-NO-BELIEF Shower (the article mentions a myth or misconception 0 times)
-NO-FAME Goji Electronics (9 page views a day)
-NO-FAME Clean eating (21 page views a day)
-NO-FAME Fire basket (8 page views a day)
-NO-BELIEF Hair clip (the article mentions a myth or misconception 0 times)
-NO-FAME Nasal strip (43 page views a day)
-NO-FAME Wired glove (20 page views a day)
-NO-FAME Cordless telephone (39 page views a day)
-NO-FAME Myrtle wreath at Vergina (5 page views a day)
-NO-FAME Qosmio (19 page views a day)
-NO-FAME Gallon per watt-hour (0 page views a day)
-NO-BELIEF Ketogenic diet (the article mentions a myth or misconception 1 times)
-NO-WIKI Raw agricultural product
-NO-WIKI Hat cord
-NO-FAME Worshipful Company of Glovers (6 page views a day)
-NO-FAME Tommy cooker (19 page views a day)
-NO-BELIEF Nicotinamide (the article mentions a myth or misconception 0 times)
-NO-FAME Legionnaire hat (43 page views a day)
-NO-BELIEF Kitchen stove (the article mentions a myth or misconception 0 times)
-NO-FAME Α-Tocopheryl acetate (33 page views a day)
-NO-BELIEF Atkins diet (the article mentions a myth or misconception 0 times)
-NO-FAME Reformhaus (7 page views a day)
-NO-FAME Oatfield (confectioner) (6 page views a day)
-NO-BELIEF Kenwood Corporation (the article mentions a myth or misconception 0 times)
-NO-FAME Keep case (31 page views a day)
-NO-FAME Chinese fortune telling (31 page views a day)
-NO-WIKI Milbert Amplifiers
-SKIP-DUP-CANON Sega Genesis
-NO-WIKI Būrk
-NO-FAME Isolation valve (10 page views a day)
-NO-BELIEF National (brand) (the article mentions a myth or misconception 0 times)
-NO-FAME Susceptor (16 page views a day)
-NO-BELIEF Paper fortune teller (the article mentions a myth or misconception 0 times)
-NO-WIKI Noseclip
-NO-BELIEF Ascot tie (the article mentions a myth or misconception 1 times)
-NO-FAME Windows Media Center Extender (7 page views a day)
-NO-FAME De nugis curialium (19 page views a day)
-NO-BELIEF Dell XPS (the article mentions a myth or misconception 0 times)
-NO-FAME Piping and plumbing fitting (59 page views a day)
-NO-BELIEF Wimple (the article mentions a myth or misconception 0 times)
-NO-FAME Leichillon (0 page views a day)
-NO-WIKI Pocket video camera
-NO-FAME Sèleco (4 page views a day)
-NO-TOPIC Riccardo Polosa (a person)
-NO-WIKI 8BitDo
-NO-WIKI Mallt-y-Nos
-NO-FAME Mazer v. Stein (1 page views a day)
-NO-FAME Trace heating (16 page views a day)
-NO-FAME Šajkača (37 page views a day)
-NO-FAME Backflow (16 page views a day)
-NO-BELIEF Dell Technologies (the article mentions a myth or misconception 0 times)
-NO-FAME Rosewill (10 page views a day)
-NO-FAME Buchan trap (7 page views a day)
-NO-BELIEF Sony Mobile (the article mentions a myth or misconception 0 times)
-NO-FAME Layered charge storage (0 page views a day)
-NO-FAME Cue sheet (computing) (54 page views a day)
-NO-WIKI Kalamazoo Stove Company
-NO-FAME Türst (8 page views a day)
-NO-BELIEF Light fixture (the article mentions a myth or misconception 0 times)
-NO-BELIEF Dunce (the article mentions a myth or misconception 0 times)
-NO-FAME Tarleton helmet (33 page views a day)
-NO-TOPIC Liver King (a person)
-NO-FAME Mpio (3 page views a day)
-NO-FAME Fred Pescatore (1 page views a day)
-NO-BELIEF LG Electronics (the article mentions a myth or misconception 1 times)
-NO-WIKI Kimeshek
-NO-BELIEF Collars in BDSM (the article mentions a myth or misconception 0 times)
-NO-BELIEF Oven (the article mentions a myth or misconception 1 times)
-NO-FAME Medion (51 page views a day)
-NO-WIKI Α-Tocotrienol
-NO-WIKI National Union of Glovers and Leatherworkers
-NO-FAME Sprouting (57 page views a day)
-NO-FAME Jamana (9 page views a day)
-NO-BELIEF HP Inc. (the article mentions a myth or misconception 1 times)
-NO-FAME Hydronics (41 page views a day)
-NO-FAME Roasting jack (25 page views a day)
-NO-BELIEF Eyepatch (the article mentions a myth or misconception 1 times)
-NO-TOPIC David Perlmutter (a person)
-NO-FAME T5 retrofit conversion (1 page views a day)
-NO-WIKI Barrel barbecue
-NO-FAME Peripheral defocus (3 page views a day)
-NO-BELIEF Meta Quest (the article mentions a myth or misconception 0 times)
-NO-BELIEF Electric stove (the article mentions a myth or misconception 0 times)
-NO-TOPIC Jean-Michel Cohen (a person)
-NO-FAME MSI Wind Netbook (7 page views a day)
-NO-FAME Hat Act 1731 (4 page views a day)
-NO-STORY Boiler (0 markers)
-NO-FAME Gloving (40 page views a day)
-NO-WIKI Celkon
-NO-WIKI Creative MuVo
-NO-BELIEF Headband (the article mentions a myth or misconception 0 times)
-NO-WIKI General Iron Fitters' Association
-NO-FAME Dando's dogs (6 page views a day)
-NO-BELIEF Grilling (the article mentions a myth or misconception 0 times)
-NO-FAME Union Street fire (40 page views a day)
-NO-FAME Chokotoff (10 page views a day)
-NO-FAME Dell XPS desktop computers (11 page views a day)
-NO-FAME Hemann (7 page views a day)
-NO-FAME Mobcap (58 page views a day)
-NO-TOPIC John A. McDougall (a person)
-NO-BELIEF Sabbath mode (the article mentions a myth or misconception 0 times)
-NO-FAME Atkins Nutritionals (10 page views a day)
-NO-FAME Seal (mechanical) (23 page views a day)
-NO-TOPIC William Donald Kelley (a person)
-NO-FAME Perfecthome (3 page views a day)
-NO-WIKI Frisette (wig)
-NO-FAME Surge tank (23 page views a day)
-NO-FAME Fire sprinkler system (54 page views a day)
-NO-FAME Vigroids (25 page views a day)
-NO-WIKI Oven glove
-NO-WIKI World Plumbing Council
-NO-FAME Lappet (21 page views a day)
-NO-FAME Half hat (9 page views a day)
-NO-FAME LG Gram (17 page views a day)
-NO-FAME Cigarette receptacle (9 page views a day)
-NO-TOPIC Rudolf Breuss (a person)
-NO-BELIEF Beanie (seamed cap) (the article mentions a myth or misconception 0 times)
-NO-WIKI Favorite Stove
-NO-WIKI Headache Hat
-NO-FAME Pressure tank (12 page views a day)
-NO-BELIEF Groucho glasses (the article mentions a myth or misconception 0 times)
-NO-FAME Connecticut field pumpkin (31 page views a day)
-NO-BELIEF CMF by Nothing (the article mentions a myth or misconception 0 times)
-NO-FAME Lenovo Yoga (48 page views a day)
-NO-FAME William Frederick Koch (4 page views a day)
-NO-WIKI Stephane (headdress)
-NO-FAME Lampshade hat (2 page views a day)
-NO-BELIEF Folate (the article mentions a myth or misconception 0 times)
-NO-FAME Nicotine salt (36 page views a day)
-NO-FAME Keygoes (0 page views a day)
-NO-FAME Episcopal gloves (9 page views a day)
-NO-TOPIC Richard K. Bernstein (a person)
-NO-FAME Back boiler (10 page views a day)
-NO-FAME Kel-Lite (18 page views a day)
-NO-BELIEF Tobacco pipe (the article mentions a myth or misconception 1 times)
-NO-FAME Fixture unit (3 page views a day)
-NO-FAME Tignon (30 page views a day)
-NO-BELIEF Pyridoxal phosphate (the article mentions a myth or misconception 0 times)
-NO-WIKI Gamsbart
-NO-BELIEF Tic Tac (the article mentions a myth or misconception 0 times)
-NO-FAME Jeep cap (35 page views a day)
-NO-BELIEF Kanzashi (the article mentions a myth or misconception 1 times)
-NO-FAME Cigar box (12 page views a day)
-NO-FAME Bootable business card (17 page views a day)
-NO-BELIEF One-hitter (smoking) (the article mentions a myth or misconception 0 times)
-NO-WIKI Blue Bird Toffee
-NO-FAME I-sala (2 page views a day)
-NO-BELIEF Cistern (the article mentions a myth or misconception 0 times)
-NO-BELIEF Razer Inc. (the article mentions a myth or misconception 0 times)
-NO-FAME Juicing (15 page views a day)
-NO-FAME Top Glove (27 page views a day)
-NO-FAME Rice polisher (10 page views a day)
-NO-FAME Snuff spoon (22 page views a day)
-NO-BELIEF Kambo (drug) (the article mentions a myth or misconception 0 times)
-NO-FAME Magnetophon (34 page views a day)
-NO-FAME HP Spectre (33 page views a day)
-NO-FAME Krampouz (3 page views a day)
-NO-FAME Sewer gas (41 page views a day)
-NO-FAME Nachtstücke (7 page views a day)
-NO-FAME Storage water heater (23 page views a day)
-NO-WIKI Meebox
-NO-FAME Butane torch (24 page views a day)
-NO-BELIEF Burmester Audiosysteme (the article mentions a myth or misconception 0 times)
-NO-FAME Posha (company) (9 page views a day)
-NO-FAME Line stopping (2 page views a day)
-NO-FAME Polarized 3D system (26 page views a day)
-NO-WIKI Apostolnik
-NO-BELIEF Optical disc (the article mentions a myth or misconception 0 times)
-NO-FAME Mesh Computers (5 page views a day)
-NO-BELIEF Alcatel Mobile (the article mentions a myth or misconception 0 times)
-NO-FAME Joshua Ward (8 page views a day)
-NO-FAME Fichu (40 page views a day)
-NO-FAME Portable stove (51 page views a day)
-NO-WIKI Knäck
-NO-FAME CD-Text (36 page views a day)
-NO-BELIEF Methylcobalamin (the article mentions a myth or misconception 0 times)
-NO-FAME Cowon (19 page views a day)
-NO-FAME Pumpkin Queen (3 page views a day)
-NO-FAME Roman lead pipe inscription (8 page views a day)
-NO-WIKI Safeguarding of Industries (Customs Duties) Act 1925
-NO-FAME Nexus Q (18 page views a day)
-NO-FAME Goffa (2 page views a day)
-NO-FAME AIPTEK (4 page views a day)
-NO-FAME Tobacco pouch (9 page views a day)
-NO-FAME Glove prints (19 page views a day)
-NO-FAME Powered air-purifying respirator (24 page views a day)
-NO-FAME Sensa (diet) (6 page views a day)
-NO-FAME BenQ Mobile (14 page views a day)
-NO-BELIEF Neckline (the article mentions a myth or misconception 0 times)
-NO-FAME Acer Swift (10 page views a day)
-NO-BELIEF Chambers stove (the article mentions a myth or misconception 0 times)
-NO-WIKI Onkyo HT-S9100THX
-NO-FAME Drinking fountain (36 page views a day)
-NO-BELIEF Neck gaiter (the article mentions a myth or misconception 1 times)
-NO-BELIEF Redmagic (the article mentions a myth or misconception 0 times)
-NO-FAME Weld-On (2 page views a day)
-NO-BELIEF Nicotinic acid (the article mentions a myth or misconception 0 times)
-NO-TOPIC Vani Hari (a person)
-NO-FAME ProScan (8 page views a day)
-NO-FAME Dawlance (22 page views a day)
-NO-FAME Blinders (poultry) (9 page views a day)
-NO-FAME Flattop grill (28 page views a day)
-NO-WIKI Oatfield Emerald
-NO-BELIEF Kerchief (the article mentions a myth or misconception 0 times)
-NO-WIKI GreenPlumbers
-NO-FAME Rope light (7 page views a day)
-NO-FAME Kano Computing (18 page views a day)
-NO-WIKI Southern Stove Works, Manchester
-NO-FAME Quooker (27 page views a day)
-NO-BELIEF Sink (the article mentions a myth or misconception 1 times)
-NO-TOPIC Lorraine Day (a person)
-NO-BELIEF Smoking jacket (the article mentions a myth or misconception 0 times)
-NO-WIKI Sign language glove
-NO-BELIEF Pipe wrench (the article mentions a myth or misconception 0 times)
-NO-BELIEF Lantern (the article mentions a myth or misconception 0 times)
-NO-FAME Humax (11 page views a day)
-NO-WIKI Micathermic heater
-NO-WIKI Toffifee
-NO-WIKI Woods–Evertz Stove Company Historic District
-NO-WIKI Wedgewood stove
-NO-FAME Riegelhaube (7 page views a day)
-NO-WIKI Grave candle
-NO-BELIEF Discman (the article mentions a myth or misconception 0 times)
-NO-BELIEF InMusic Brands (the article mentions a myth or misconception 0 times)
-NO-WIKI Tank connector
-NO-FAME J. L. Mott Iron Works (5 page views a day)
-NO-FAME Bend radius (14 page views a day)
-NO-FAME Agungi (9 page views a day)
-NO-BELIEF Tretinoin (the article mentions a myth or misconception 0 times)
-NO-FAME Balanced-arm lamp (25 page views a day)
-NO-WIKI Rain chain
-NO-FAME Wrestling headgear (15 page views a day)
-NO-FAME Wakhi hat (0 page views a day)
-NO-FAME Cookie diet (10 page views a day)
-NO-WIKI Boss Audio
-NO-FAME Descaling agent (28 page views a day)
-NO-WIKI Korymbos (headgear)
-NO-FAME Nicotine marketing (41 page views a day)
-NO-FAME Headgear (martial arts) (12 page views a day)
-NO-FAME Hell House (film) (29 page views a day)
-NO-FAME Dyno (company) (5 page views a day)
-NO-FAME Ski helmet (12 page views a day)
-NO-WIKI Fillet (clothing)
-NO-FAME Lanix (6 page views a day)
-NO-FAME Charbroiler (21 page views a day)
-NO-FAME Powermat Technologies (6 page views a day)
-NO-BELIEF Vitamin B6 (the article mentions a myth or misconception 0 times)
-NO-FAME Detoxification foot baths (36 page views a day)
-NO-FAME Protein-sparing modified fast (diet) (41 page views a day)
-NO-BELIEF HP ProBook (the article mentions a myth or misconception 0 times)
-NO-FAME Flavored tobacco (41 page views a day)
-NO-BELIEF Make America Great Again (the article mentions a myth or misconception 0 times)
-NO-WIKI Birrus
-NO-FAME Clarion (company) (32 page views a day)
-NO-FAME Salako (5 page views a day)
-NO-FAME Arakhchin (14 page views a day)
-NO-WIKI Snoopy cap
-NO-WIKI GMKtec
-NO-BELIEF Aseem Malhotra (the article mentions a myth or misconception 0 times)
-NO-WIKI HP MediaSmart Connect
-NO-FAME .cda file (18 page views a day)
-NO-FAME Esse stoves (3 page views a day)
-NO-WIKI Speibecken
-NO-FAME Extended Resolution Compact Disc (10 page views a day)
-NO-FAME Master Cleanse (54 page views a day)
-NO-WIKI Craig Electronics
-NO-FAME Dumalla (11 page views a day)
-NO-FAME Vitreous china (17 page views a day)
-NO-FAME IAUDIO (7 page views a day)
-NO-WIKI Tensor lamp
-NO-BELIEF Gauntlet (glove) (the article mentions a myth or misconception 0 times)
-NO-WIKI Balzo headdress
-NO-WIKI Adenosylcobalamin
-NO-FAME Round Oak Stove Company (6 page views a day)
-NO-WIKI Accent lighting
-NO-FAME Kipper tie (31 page views a day)
-NO-BELIEF Disc rot (the article mentions a myth or misconception 0 times)
-NO-FAME Push-to-pull compression fittings (4 page views a day)
-NO-FAME Optical disc recording technologies (8 page views a day)
-NO-FAME Jilly Juice (35 page views a day)
-NO-WIKI Ettinger (British company)
-NO-BELIEF Keffiyeh (the article mentions a myth or misconception 0 times)
-NO-BELIEF Turkey fryer (the article mentions a myth or misconception 0 times)
-NO-BELIEF Humidor (the article mentions a myth or misconception 0 times)
-NO-FAME Head tie (22 page views a day)
-NO-WIKI Coocaa
-NO-TOPIC Mauro Di Pasquale (a person)
-NO-WIKI Community Cooker
-NO-BELIEF HP Pavilion (the article mentions a myth or misconception 0 times)
-NO-BELIEF Krama (the article mentions a myth or misconception 0 times)
-NO-FAME Matchbox (35 page views a day)
-NO-FAME Albert shako (14 page views a day)
-NO-FAME Pie iron (57 page views a day)
-NO-WIKI Heat trap
-NO-BELIEF Turban (the article mentions a myth or misconception 1 times)
-NO-FAME Menadione (24 page views a day)
-NO-TOPIC Rudolf Breuss (a person)
-NO-FAME Kerosene heater (57 page views a day)
-NO-FAME EyeTap (22 page views a day)
-NO-STORY Gender of connectors and fasteners (0 markers)
-NO-BELIEF Chromecast (the article mentions a myth or misconception 0 times)
-NO-FAME Olympus m:robe (4 page views a day)
-NO-BELIEF War bonnet (the article mentions a myth or misconception 0 times)
-NO-FAME In-car entertainment (30 page views a day)
-NO-WIKI Touch-sensitive lamp
-NO-FAME SlimFast (33 page views a day)
-NO-BELIEF Hitachi (the article mentions a myth or misconception 0 times)
-NO-BELIEF Coffeemaker (the article mentions a myth or misconception 0 times)
-NO-FAME Rollie Eggmaster (10 page views a day)
-NO-FAME Hat Act 1731 (4 page views a day)
-NO-WIKI Healthy Choice
-NO-FAME Kurkhars (5 page views a day)
-NO-FAME EcoZoom (2 page views a day)
-NO-WIKI Feather headdress
-NO-FAME Hauppauge MediaMVP (1 page views a day)
-NO-BELIEF Combat helmet (the article mentions a myth or misconception 0 times)
-NO-FAME Dixons Retail (52 page views a day)
-NO-BELIEF Cigarette pack (the article mentions a myth or misconception 0 times)
-NO-FAME EncryptEase (1 page views a day)
-NO-WIKI Exciter (audio transducer)
-NO-WIKI Coupling (piping)
-NO-WIKI Taj-e Haydari
-NO-FAME Lead service line (24 page views a day)
-NO-FAME Fox's Glacier Mints (23 page views a day)
-NO-FAME Copper tubing (25 page views a day)
-NO-FAME CD single (56 page views a day)
-NO-FAME Giso 404 (0 page views a day)
-NO-WIKI Lead wool
-NO-TOPIC Thread seal tape (page is not a brand, product or belief)
-NO-FAME Rugged smartphone (33 page views a day)
-NO-BELIEF John R. Brinkley (the article mentions a myth or misconception 1 times)
-NO-WIKI Concentric reducer
-NO-FAME I.am+ (27 page views a day)
-NO-FAME Plastic pipework (31 page views a day)
-NO-FAME Invoxia (3 page views a day)
-NO-FAME Converter/descrambler (2 page views a day)
-NO-FAME United States Stove Company (6 page views a day)
-NO-FAME Make-up artist (55 page views a day)
-NO-FAME Remoska (29 page views a day)
-NO-WIKI Intex Technologies
-NO-FAME Gele (headdress) (55 page views a day)
-NO-FAME Glove stretcher (3 page views a day)
-NO-BELIEF Mousetrap (the article mentions a myth or misconception 1 times)
-NO-BELIEF Shure (the article mentions a myth or misconception 1 times)
-NO-FAME Protein Power (5 page views a day)
-NO-TOPIC Abram Hoffer (a person)
-NO-FAME Vaping-associated pulmonary injury (30 page views a day)
-NO-FAME Koukoulion (21 page views a day)
-NO-WIKI Prestressed concrete cylinder pipe
-NO-FAME Sisu (candy) (11 page views a day)
-NO-FAME IRiver (39 page views a day)
-NO-BELIEF Hokey pokey (ice cream) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Cornette (the article mentions a myth or misconception 0 times)
-NO-TOPIC Lair Ribeiro (a person)
-NO-WIKI Silvermints
-NO-FAME Menadione (24 page views a day)
-NO-WIKI Driving cap
-NO-FAME Vail v. Juul Labs, Inc. (0 page views a day)
-NO-FAME Pellet heating (5 page views a day)
-NO-FAME Dynabook Portégé (14 page views a day)
-NO-FAME International Plumbing Code (5 page views a day)
-NO-FAME Caul (headgear) (21 page views a day)
-NO-BELIEF Hydroxocobalamin (the article mentions a myth or misconception 1 times)
-NO-WIKI Gustav Schlickeysen
-NO-FAME Field kitchen (55 page views a day)
-NO-WIKI Blangkon
-NO-BELIEF Ushanka (the article mentions a myth or misconception 0 times)
-NO-FAME Raw feeding (24 page views a day)
-NO-WIKI Shaguma
-NO-BELIEF Haier (the article mentions a myth or misconception 0 times)
-NO-FAME Gaffers and Sattler (3 page views a day)
-NO-WIKI Toffo (toffee)
-NO-FAME Pipeline video inspection (3 page views a day)
-NO-WIKI Discbox slider
-NO-WIKI Vitrite
-NO-BELIEF Siemens (the article mentions a myth or misconception 0 times)
-NO-FAME Bands (neckwear) (43 page views a day)
-NO-FAME Recessed light (16 page views a day)
-NO-FAME Compact disc manufacturing (13 page views a day)
-NO-BELIEF Digital media player (the article mentions a myth or misconception 1 times)
-NO-FAME Arrow (brand) (46 page views a day)
-NO-FAME Thermostatic mixing valve (25 page views a day)
-NO-FAME Plumbing & Drainage Institute (0 page views a day)
-NO-WIKI Electronic eyepiece
-NO-WIKI Penguin Mints
-NO-WIKI Havit
-NO-BELIEF CD-RW (the article mentions a myth or misconception 0 times)
-NO-FAME Nipple (plumbing) (19 page views a day)
-NO-WIKI Lovikkavante
-NO-TOPIC Leslie Kenton (a person)
-NO-WIKI 504 Oakwood Avenue
-NO-FAME Smoke hood (13 page views a day)
-NO-FAME Oatfield (confectioner) (6 page views a day)
-NO-WIKI Seiki Digital
-NO-WIKI Piccadill
-NO-FAME Radiant heating and cooling (28 page views a day)
-NO-BELIEF Purification Rundown (the article mentions a myth or misconception 1 times)
-NO-WIKI Test CD
-NO-FAME Optoma (11 page views a day)
-NO-BELIEF Mini CD (the article mentions a myth or misconception 0 times)
-NO-FAME Deep fryer (56 page views a day)
-NO-FAME Dixons Retail (52 page views a day)
-NO-FAME PMCD (2 page views a day)
-NO-BELIEF Prairie oyster (the article mentions a myth or misconception 0 times)
-NO-WIKI Tantour
-NO-WIKI Uniform Codes
-NO-BELIEF JVC (the article mentions a myth or misconception 1 times)
-NO-FAME Mixed-mode CD (3 page views a day)
-NO-FAME Analogue (video game company) (40 page views a day)
-NO-FAME Dixons Retail (52 page views a day)
-NO-FAME Raw Farm (9 page views a day)
-NO-BELIEF Sanyo (the article mentions a myth or misconception 0 times)
-NO-WIKI Supersonic Electronics
-NO-FAME Rope worms (25 page views a day)
-NO-FAME Dixons Retail (52 page views a day)
-NO-WIKI Cutting ring fitting
-NO-TOPIC Fat Head (page is not a brand, product or belief)
-NO-FAME Home audio (29 page views a day)
-NO-FAME Portable stove (51 page views a day)
-NO-FAME Treuer Eckart (4 page views a day)
-NO-WIKI Šubara
-NO-BELIEF Ruff (clothing) (the article mentions a myth or misconception 1 times)
-NO-FAME Roll-your-own cigarette (42 page views a day)
-NO-FAME Kokyet (2 page views a day)
-NO-FAME Dixons Retail (52 page views a day)
-NO-BELIEF Bidet shower (the article mentions a myth or misconception 0 times)
-NO-FAME AN thread (24 page views a day)
-NO-FAME Bread machine (44 page views a day)
-NO-FAME Face shield (15 page views a day)
-NO-FAME CD Video (39 page views a day)
-NO-FAME Halo hat (17 page views a day)
-NO-FAME Drinking fountains in the United States (10 page views a day)
-NO-BELIEF Tandoor (the article mentions a myth or misconception 0 times)
-NO-FAME Asus Transformer (14 page views a day)
-NO-FAME AllJoyn (10 page views a day)
-NO-FAME Earmuffs (44 page views a day)
-NO-WIKI Band collar
-NO-WIKI Cigar tube
-NO-BELIEF Central heating (the article mentions a myth or misconception 0 times)
-NO-FAME Princo Corp. v. ITC (1 page views a day)
-NO-FAME Matthias Rath (14 page views a day)
-NO-FAME Halloween in Portland, Oregon (3 page views a day)
-NO-WIKI Beelink
-NO-WIKI Supportasse
-NO-FAME Soy milk maker (7 page views a day)
-NO-BELIEF Infrared sauna (the article mentions a myth or misconception 1 times)
-NO-BELIEF Personal computer (the article mentions a myth or misconception 1 times)
-NO-WIKI Red Dog Blue Kat
-NO-WIKI Bone Fone
-NO-BELIEF Stove (the article mentions a myth or misconception 0 times)
-NO-BELIEF Flange (the article mentions a myth or misconception 0 times)
-NO-FAME Causse (1 page views a day)
-NO-BELIEF Shako (the article mentions a myth or misconception 0 times)
-NO-WIKI Pipe tool
-NO-BELIEF Pipe cleaner (the article mentions a myth or misconception 0 times)
-NO-BELIEF Ear candling (the article mentions a myth or misconception 1 times)
-NO-FAME Grease trap (50 page views a day)
-NO-FAME Aigo (13 page views a day)
-NO-TOPIC Alexander Haig (physician) (a person)
-NO-FAME Ochipok (20 page views a day)
-NO-FAME Brown Bobby (10 page views a day)
-NO-FAME IAPMO R&T (1 page views a day)
-NO-FAME Creative Nomad (13 page views a day)
-NO-WIKI Metanx
-NO-FAME LabelTag (10 page views a day)
-NO-BELIEF Kepi (the article mentions a myth or misconception 0 times)
-NO-WIKI 2-Methylnaphthalene-1,4-diamine
-NO-FAME 2019–2020 vaping lung illness outbreak (14 page views a day)
-NO-BELIEF Chandelier (the article mentions a myth or misconception 0 times)
-NO-FAME Nexus Player (20 page views a day)
-NO-TOPIC Michio Kushi (a person)
-NO-FAME Acer Aspire (47 page views a day)
-NO-WIKI Smoking cap
-NO-WIKI Phosco P107
-NO-FAME Tameletjie (4 page views a day)
-NO-FAME Dakou (12 page views a day)
-NO-WIKI Pot filler
-NO-BELIEF Boater (the article mentions a myth or misconception 0 times)
-NO-FAME Powell Manufacturing Company (7 page views a day)
-NO-WIKI Q-Warrior
-NO-FAME Okpu Agu (5 page views a day)
-NO-WIKI Anthony Sattilaro
-NO-BELIEF Video CD (the article mentions a myth or misconception 0 times)
-NO-FAME Chemical drain cleaners (43 page views a day)
-NO-WIKI Why We Get Fat
-NO-WIKI Minisforum
-NO-FAME ...First Do No Harm (44 page views a day)
-NO-BELIEF Jabot (neckwear) (the article mentions a myth or misconception 0 times)
-NO-FAME Pioneer DJ (49 page views a day)
-NO-FAME Dynabook Tecra (11 page views a day)
-NO-FAME SPARS code (21 page views a day)
-NO-BELIEF Pioneer Corporation (the article mentions a myth or misconception 0 times)
-NO-FAME Roach (headdress) (26 page views a day)
-NO-FAME Hot tapping (10 page views a day)
-NO-WIKI Thermal immersion circulator
-NO-FAME Jetstream furnace (3 page views a day)
-NO-BELIEF Monocle (the article mentions a myth or misconception 1 times)
-NO-WIKI Curb box
-NO-FAME Necklet (11 page views a day)
-NO-FAME G.I. pocket stove (13 page views a day)
-NO-FAME Sony Multimedia CD-ROM Player (6 page views a day)
-NO-WIKI Beethoven's Ninth Symphony CD-ROM
-NO-FAME Faucet aerator (27 page views a day)
-NO-FAME Putty (53 page views a day)
-NO-FAME HP Envy (42 page views a day)
-NO-FAME Oatfield (confectioner) (6 page views a day)
-NO-FAME Aprovecho (4 page views a day)
-NO-TOPIC Morris Krok (a person)
-NO-FAME HP Omen (48 page views a day)
-NO-BELIEF Kioxia (the article mentions a myth or misconception 1 times)
-NO-FAME Vaping cessation (10 page views a day)
-NO-WIKI Comal (cookware)
-NO-FAME Maxi single (45 page views a day)
-NO-FAME Stillman diet (57 page views a day)
-NO-FAME Body for Life (25 page views a day)
-NO-FAME Energy poverty and cooking (15 page views a day)
-NO-FAME Makarapa (3 page views a day)
-NO-WIKI Kyoto Electronics
-NO-BELIEF Kokoshnik (the article mentions a myth or misconception 0 times)
-NO-FAME O'Keefe and Merritt (10 page views a day)
-NO-FAME Fire pot (13 page views a day)
-NO-TOPIC Adelle Davis (a person)
-NO-FAME Funai (56 page views a day)
-NO-FAME Floor drain (10 page views a day)
-NO-FAME Joseph Wallace (vegetarian) (0 page views a day)
-NO-FAME Thermostatic radiator valve (56 page views a day)
-NO-FAME Stillman diet (57 page views a day)
-NO-WIKI Joyroom
-NO-BELIEF Orangeburg pipe (the article mentions a myth or misconception 0 times)
-NO-BELIEF Plumbing (the article mentions a myth or misconception 1 times)
-NO-FAME Hat Act 1731 (4 page views a day)
-NO-WIKI Motoring hood
-NO-WIKI Rokoko (company)
-NO-FAME Labbadeh (7 page views a day)
-NO-BELIEF B vitamins (the article mentions a myth or misconception 0 times)
-NO-FAME LYF (37 page views a day)
-NO-FAME Egg boiler (13 page views a day)
-NO-FAME Vape shop (18 page views a day)
-NO-WIKI Corolla (headgear)
-NO-FAME Barbecue grill (41 page views a day)
-NO-FAME Harii (22 page views a day)
-NO-FAME Packard Bell Corporation (21 page views a day)
-NO-FAME Archos (23 page views a day)
-NO-BELIEF Cathode ray tube (the article mentions a myth or misconception 0 times)
-NO-FAME Vittae (10 page views a day)
-NO-FAME Cooker (13 page views a day)
-NO-FAME Gigabeat (6 page views a day)
-NO-FAME Mackie (company) (25 page views a day)
-NO-FAME Smint (32 page views a day)
-NO-FAME Leak (40 page views a day)
-NO-BELIEF Stone Group (the article mentions a myth or misconception 0 times)
-NO-BELIEF Satellite dish (the article mentions a myth or misconception 1 times)
-NO-BELIEF Induction cooking (the article mentions a myth or misconception 0 times)
-NO-WIKI Musée des Lunettes et Lorgnettes Pierre Marly
-NO-FAME Mackintosh's Toffee (29 page views a day)
-NO-WIKI Household hardware
-NO-FAME Compression fitting (39 page views a day)
-NO-WIKI Auto reignition
-NO-FAME Fred Pescatore (1 page views a day)
-NO-BELIEF Glove (the article mentions a myth or misconception 0 times)
-NO-FAME Bring Back My Ghouls (1 page views a day)
-NO-FAME Benkan (41 page views a day)
-NO-FAME Asus Vivo (36 page views a day)
-NO-FAME Café Gratitude (13 page views a day)
-NO-TOPIC Alfredo Bowman (a person)
-NO-FAME Double-walled pipe (3 page views a day)
-NO-FAME Vesta case (20 page views a day)
-NO-FAME Flow limiter (4 page views a day)
-NO-WIKI Burjiko
-NO-FAME Campaign cord (5 page views a day)
-NO-BELIEF Anker (the article mentions a myth or misconception 0 times)
-NO-FAME Chimney starter (8 page views a day)
-NO-WIKI Toffee hammer
-NO-WIKI Sabamobil
-NO-FAME Bush (electronics brand) (55 page views a day)
-NO-FAME Ti'i langga (2 page views a day)
-NO-TOPIC Lelord Kordel (a person)
-NO-FAME Sego (diet drink) (8 page views a day)
-NO-FAME Mechanix Wear (11 page views a day)
-NO-BELIEF Certs (the article mentions a myth or misconception 0 times)
-NO-FAME Lavabre Cadet (1 page views a day)
-NO-FAME Neck guard (44 page views a day)
-NO-FAME Hat box (10 page views a day)
-NO-WIKI Utility cover
-NO-FAME Uniform Swimming Pool, Spa and Hot Tub Code (2 page views a day)
-NO-WIKI Tāj-i 'Izzat
-NO-FAME Pipe plug (2 page views a day)
-NO-FAME Quattron (12 page views a day)
-NO-BELIEF Ayds (the article mentions a myth or misconception 1 times)
-NO-FAME Detachable collar (54 page views a day)
-NO-FAME Netgear Digital Entertainer (1 page views a day)
-NO-FAME Chocolatiere (5 page views a day)
-NO-BELIEF Dell XPS laptops (the article mentions a myth or misconception 0 times)
-NO-BELIEF Hot tub (the article mentions a myth or misconception 0 times)
-NO-FAME Acemagic (18 page views a day)
-NO-WIKI CDVU+
-NO-FAME Traditional lighting equipment of Japan (46 page views a day)
-NO-FAME Perfumed gloves (8 page views a day)
-NO-WIKI Lamp harp
-NO-TOPIC Mehmet Oz (a person)
-NO-FAME Overflow relief gully (3 page views a day)
-NO-FAME View-limiting device (16 page views a day)
-NO-FAME Sseugaechima (12 page views a day)
-NO-FAME Corn roaster (2 page views a day)
-NO-TOPIC Arnold DeVries (a person)
-NO-WIKI Cigarette tube
-NO-FAME Foot stove (14 page views a day)
-NO-FAME Herla (31 page views a day)
-NO-FAME Olight (39 page views a day)
-NO-WIKI Taranga (clothing)
-NO-FAME AV receiver (39 page views a day)
-NO-FAME Kenya Ceramic Jiko (3 page views a day)
-NO-FAME Pellet stove (29 page views a day)
-NO-FAME Iket (1 page views a day)
-NO-FAME Acer TravelMate (15 page views a day)
-NO-BELIEF Super Audio CD (the article mentions a myth or misconception 0 times)
-NO-FAME Drain cleaner (44 page views a day)
-NO-BELIEF Samsung Galaxy (the article mentions a myth or misconception 0 times)
-NO-WIKI Headpiece
-NO-BELIEF HP ZBook (the article mentions a myth or misconception 0 times)
-NO-FAME Fortune telling fraud (18 page views a day)
-NO-FAME Neck knife (10 page views a day)
-NO-FAME Paag (16 page views a day)
-NO-WIKI Cointoise
-NO-FAME Chechia (28 page views a day)
-NO-WIKI Woodstock Fruit Festival
-NO-BELIEF Apple Pippin (the article mentions a myth or misconception 0 times)
-NO-BELIEF Helmet (the article mentions a myth or misconception 0 times)
-NO-WIKI Mr. Rooter
-NO-WIKI Bzigo
-NO-WIKI IAPMO Standards
-NO-WIKI Hoàng Cầm stove
-NO-FAME Bridal crown (13 page views a day)
-NO-WIKI Plume (feather)
-NO-BELIEF MacBook (the article mentions a myth or misconception 0 times)
-NO-FAME Golden-i (3 page views a day)
-NO-FAME Collar of the Order of Saint Michael (4 page views a day)
-NO-FAME Air gap (plumbing) (25 page views a day)
-NO-FAME Klobuk (30 page views a day)
-NO-BELIEF Cigar (the article mentions a myth or misconception 0 times)
-NO-FAME Algerian Kardoun (3 page views a day)
-NO-FAME Blu-spec (10 page views a day)
-NO-WIKI Chicago fitting
-NO-FAME Health food trends (1 page views a day)
-NO-FAME Mess kit (42 page views a day)
-NO-BELIEF NEC (the article mentions a myth or misconception 0 times)
-NO-FAME Manuel Pinto Coelho (3 page views a day)
-NO-WIKI Nemes
-NO-FAME IQAir (37 page views a day)
-NO-BELIEF Boss of the Plains (the article mentions a myth or misconception 0 times)
-NO-FAME Akira (brand) (14 page views a day)
-NO-FAME Witte Wiwer (11 page views a day)
-NO-FAME Aigrette (28 page views a day)
-NO-FAME Street elbow (15 page views a day)
-NO-FAME Sigri (stove) (3 page views a day)
-NO-FAME High Definition Compatible Digital (33 page views a day)
-NO-BELIEF Cap (the article mentions a myth or misconception 1 times)
-NO-BELIEF Solar cooker (the article mentions a myth or misconception 0 times)
-NO-WIKI Knit tie
-NO-WIKI Evolveo
-NO-FAME Pressure-balanced valve (6 page views a day)
-NO-FAME Vitamin K deficiency (32 page views a day)
-NO-FAME BioLite (6 page views a day)
-NO-FAME Gluten-free, casein-free diet (16 page views a day)
-NO-FAME Threaded pipe (8 page views a day)
-NO-WIKI Boom Boom Ox
-NO-BELIEF CD-R (the article mentions a myth or misconception 0 times)
-NO-FAME Għonnella (29 page views a day)
-NO-FAME Arise India (4 page views a day)
-NO-WIKI DTVPal
-NO-FAME Visor (armor) (25 page views a day)
-NO-FAME Vacuum flange (16 page views a day)
-NO-BELIEF IdeaPad (the article mentions a myth or misconception 0 times)
-NO-TOPIC Rashid Buttar (a person)
-NO-FAME Slim 10 (18 page views a day)
-NO-FAME Powered speakers (14 page views a day)
-NO-FAME Samsung Notebook (18 page views a day)
-NO-WIKI Bowl sink
-NO-FAME Dragoon helmet (40 page views a day)
-NO-FAME Electrofusion (6 page views a day)
-NO-FAME Collar (order) (24 page views a day)
-NO-BELIEF Lenovo Legion (the article mentions a myth or misconception 0 times)
-NO-FAME Erin Elizabeth (26 page views a day)
-NO-WIKI Plumber wrench
-NO-FAME Gooseneck (fixture) (9 page views a day)
-NO-BELIEF Cross-linked polyethylene (the article mentions a myth or misconception 0 times)
-NO-FAME MovieCD (8 page views a day)
-NO-WIKI Solder ring fitting
-NO-FAME Dents (15 page views a day)
-NO-FAME Kummah (0 page views a day)
-NO-FAME Creative Zen (58 page views a day)
-NO-FAME Cinram (9 page views a day)
-NO-FAME Trouser press (16 page views a day)
-NO-FAME Dipped Products (3 page views a day)
-NO-BELIEF Water heating (the article mentions a myth or misconception 1 times)
-NO-BELIEF Nicotine poisoning (the article mentions a myth or misconception 0 times)
-NO-WIKI Khizam
-NO-BELIEF Street light (the article mentions a myth or misconception 1 times)
-NO-FAME Pipeline video inspection (3 page views a day)
-NO-TOPIC Paul Saladino (a person)
-NO-STORY Pipe (fluid conveyance) (0 markers)
-NO-TOPIC Dean Ornish (a person)
-NO-FAME Palace lantern (5 page views a day)
-NO-FAME Rolling paper (54 page views a day)
-NO-FAME Electronic pest control (13 page views a day)
-NO-WIKI Block Error Rate
-NO-FAME Phono stage (12 page views a day)
-NO-WIKI Four Winds hat
-NO-FAME Hair drop (8 page views a day)
-NO-FAME Compressed audio optical disc (11 page views a day)
-NO-FAME Majestic Radios (7 page views a day)
-NO-FAME Pod mod (6 page views a day)
-NO-TOPIC Robert Walter (physician) (a person)
-NO-BELIEF Micromax Informatics (the article mentions a myth or misconception 0 times)
-NO-WIKI CD-i Ready
-NO-BELIEF Headgear (the article mentions a myth or misconception 0 times)
-NO-FAME LG Optimus series (10 page views a day)
-NO-FAME Cloud-chasing (15 page views a day)
-NO-WIKI Riser clamp
-NO-FAME O-Succinylbenzoate—CoA ligase (0 page views a day)
-NO-BELIEF Rotisserie (the article mentions a myth or misconception 0 times)
-NO-BELIEF Onida Electronics (the article mentions a myth or misconception 0 times)
-NO-FAME Panasonic Toughpad (10 page views a day)
-NO-FAME Ben NanoNote (10 page views a day)
-NO-BELIEF Clerical collar (the article mentions a myth or misconception 0 times)
-NO-WIKI M4Tel
-NO-TOPIC Lendon Smith (a person)
-NO-BELIEF Riboflavin (the article mentions a myth or misconception 1 times)
-NO-FAME Predicta (18 page views a day)
-NO-WIKI Kolah-e Naderi
-NO-FAME Wet grinder (12 page views a day)
-NO-FAME Igbo regalia and headdresses (41 page views a day)
-NO-BELIEF ModRetro (the article mentions a myth or misconception 0 times)
-NO-FAME Doggles (9 page views a day)
-NO-WIKI Ear saver
-NO-FAME Popcorn maker (39 page views a day)
-NO-FAME Ashtray (35 page views a day)
-NO-WIKI Kiss-me-quick hat
-NO-FAME Cross-interleaved Reed–Solomon coding (10 page views a day)
-NO-BELIEF Krówki (the article mentions a myth or misconception 0 times)
-NO-WIKI Cu Đơ candy
-NO-FAME Ballistic eyewear (15 page views a day)
-NO-BELIEF Harman Kardon (the article mentions a myth or misconception 0 times)
-NO-FAME Tudong (40 page views a day)
-NO-BELIEF Hibachi (the article mentions a myth or misconception 0 times)
-NO-WIKI Lumencraft
-NO-FAME Wreath (attire) (38 page views a day)
-NO-BELIEF Hydraulic shock (the article mentions a myth or misconception 0 times)
-NO-FAME Dell (brand) (22 page views a day)
-NO-WIKI Kupiah
-NO-BELIEF Roku (the article mentions a myth or misconception 0 times)
-NO-FAME Pimlico Plumbers (55 page views a day)
-NO-FAME Livestreamed news (8 page views a day)
-NO-FAME 4-Amino-2-methyl-1-naphthol (1 page views a day)
-NO-FAME Bumpits (12 page views a day)
-NO-FAME Roto-Rooter (32 page views a day)
-NO-FAME 2024 Orlando Halloween shooting (25 page views a day)
-NO-FAME Dormarch (14 page views a day)
-NO-FAME Inspiron laptops (3 page views a day)
-NO-BELIEF Microgreen (the article mentions a myth or misconception 0 times)
-NO-FAME Emerson Radio (45 page views a day)
-NO-BELIEF Amazon Fire TV (the article mentions a myth or misconception 0 times)
-NO-BELIEF Ricola (the article mentions a myth or misconception 0 times)
-NO-BELIEF HP EliteBook (the article mentions a myth or misconception 0 times)
-NO-BELIEF Philco (the article mentions a myth or misconception 0 times)
-NO-FAME Hackle (52 page views a day)
-NO-WIKI Hexamine stove
-NO-FAME Devil's grandmother (14 page views a day)
-NO-FAME Hazen–Williams equation (53 page views a day)
-NO-TOPIC St. Louis Estes (a person)
-NO-FAME Amkette EvoTV (1 page views a day)
-NO-FAME Tengkolok (17 page views a day)
-NO-FAME Cherry (brand) (32 page views a day)
-NO-FAME Construction of electronic cigarettes (55 page views a day)
-NO-WIKI HighMAT
-NO-FAME Absolute Time in Pregroove (5 page views a day)
-NO-WIKI Fufu machine
-NO-BELIEF High-definition video (the article mentions a myth or misconception 0 times)
-NO-TOPIC D. C. Jarvis (a person)
-NO-FAME Pregap (49 page views a day)
-NO-TOPIC Henry Valentine Knaggs (a person)
-NO-FAME Elizabeth's Gone Raw (1 page views a day)
-NO-FAME Peineta (comb) (22 page views a day)
-NO-FAME Track (optical disc) (8 page views a day)
-NO-FAME ROXi (8 page views a day)
-NO-FAME Fontange (23 page views a day)
-NO-BELIEF Dell Latitude (the article mentions a myth or misconception 0 times)
-NO-FAME MyPhone (57 page views a day)
-NO-BELIEF Necktie (the article mentions a myth or misconception 0 times)
-NO-FAME Dortch Stove Works (3 page views a day)
-NO-WIKI Sylvania (brand)
-NO-BELIEF Acer Inc. (the article mentions a myth or misconception 0 times)
-NO-FAME Snap case (12 page views a day)
-NO-TOPIC Roger Hardy (a person)
-NO-FAME Turban helmet (27 page views a day)
-NO-WIKI Plumbing code
-NO-WIKI Sherwood (company)
-NO-BELIEF Panthenol (the article mentions a myth or misconception 0 times)
-NO-FAME Santa Compaña (54 page views a day)
-NO-FAME Electronic skip protection (8 page views a day)
-NO-FAME Dynabook Satellite (18 page views a day)
-NO-FAME SMS Audio (14 page views a day)
-NO-FAME Composition of electronic cigarette aerosol (32 page views a day)
-NO-FAME Eyewear (36 page views a day)
-NO-FAME Sweet'n Low (55 page views a day)
-NO-WIKI Blinkbot
-NO-FAME Water recycling shower (5 page views a day)
-NO-WIKI Menadiol
-NO-WIKI Foltx
-NO-FAME Cigar cutter (17 page views a day)
-NO-BELIEF ISO 9660 (the article mentions a myth or misconception 1 times)
-NO-WIKI ProCare
-NO-WIKI MAP test
-NO-FAME Broaster Company (25 page views a day)
-NO-WIKI Aquastat
-NO-TOPIC Imogen Heap (a person)
-NO-FAME Primus stove (54 page views a day)
-NO-BELIEF Plunger (the article mentions a myth or misconception 0 times)
-NO-FAME Slimming World (13 page views a day)
-NO-WIKI Southern Stove Works
-NO-BELIEF Pyridoxine (the article mentions a myth or misconception 0 times)
-NO-FAME Moss people (53 page views a day)
-NO-FAME Bamboo stove (1 page views a day)
-NO-FAME Basin wrench (19 page views a day)
-NO-TOPIC Robert O. Young (a person)
-NO-BELIEF Brazier (the article mentions a myth or misconception 0 times)
-NO-FAME Oatfield (confectioner) (6 page views a day)
-NO-BELIEF Thermomix (the article mentions a myth or misconception 0 times)
-NO-FAME Longbox (20 page views a day)
-NO-FAME Dolby AC-4 (19 page views a day)
-NO-FAME Halloween Adventure (2 page views a day)
-NO-WIKI Mir:ror
-NO-WIKI Valve exerciser
-NO-FAME Element Electronics (16 page views a day)
-NO-FAME Weighted-knuckle glove (50 page views a day)
-NO-BELIEF Durag (the article mentions a myth or misconception 0 times)
-NO-FAME CD+G (55 page views a day)
-NO-FAME Swedish torch (37 page views a day)
-NO-WIKI Progesterone/hydroxyprogesterone heptanoate/α-tocopherol palmitate
-NO-BELIEF Spittoon (the article mentions a myth or misconception 0 times)
-NO-FAME IdeaPad Flex (9 page views a day)
-NO-FAME Marman clamp (22 page views a day)
-NO-BELIEF Fortune teller machine (the article mentions a myth or misconception 0 times)
-NO-FAME Lennox Merit Series air conditioner (1 page views a day)
-NO-WIKI Tainia (costume)
-NO-WIKI C2 error
-NO-FAME Towel warmer (18 page views a day)
-NO-BELIEF Altoids (the article mentions a myth or misconception 0 times)
-NO-FAME Chelation therapy for autism (2 page views a day)
-NO-FAME Clean-burning stove (2 page views a day)
-NO-BELIEF Bidet (the article mentions a myth or misconception 0 times)
-NO-WIKI Tie press
-NO-FAME Agada (3 page views a day)
-NO-FAME Muzik (company) (1 page views a day)
-NO-FAME Dual piping (1 page views a day)
-NO-WIKI Pilgrim's hat
-NO-WIKI Picture CD
-NO-FAME Standard (mail collar) (10 page views a day)
-NO-FAME Scrum cap (36 page views a day)
-NO-FAME Compact Disc subcode (8 page views a day)
-NO-FAME Sony Digital Audio Disc Corporation (16 page views a day)
-NO-WIKI Dumle
-NO-FAME Ammama (38 page views a day)
-NO-FAME Acer Predator (26 page views a day)
-NO-FAME Interactive music CD-ROM (2 page views a day)
-NO-FAME Plumbing fixture (18 page views a day)
-NO-BELIEF Hypervitaminosis A (the article mentions a myth or misconception 0 times)
-NO-FAME Lò trấu (1 page views a day)
-NO-FAME Cigar case (2 page views a day)
-NO-FAME Video sender (3 page views a day)
-NO-FAME External water spray system (0 page views a day)
-NO-WIKI Old Weir Stove Building
-NO-FAME WEA Manufacturing (4 page views a day)
-NO-FAME Pipe-in-pipe system (3 page views a day)
-NO-BELIEF Framework Computer (the article mentions a myth or misconception 0 times)
-NO-FAME Purism (company) (52 page views a day)
-NO-FAME Kelaghayi (12 page views a day)
-NO-BELIEF Sonos (the article mentions a myth or misconception 0 times)
-NO-FAME Pañuelo (31 page views a day)
-NO-FAME Epiphany Eyewear (4 page views a day)
-NO-WIKI Western Holly
-NO-FAME Uniform Plumbing Code (5 page views a day)
-NO-FAME Wax vinok (2 page views a day)
-NO-FAME Gable hood (47 page views a day)
-NO-FAME Queen Puabi's headdress (18 page views a day)
-NO-FAME Claw clip (29 page views a day)
-NO-TOPIC Blood Fire Death (page is not a brand, product or belief)
-NO-BELIEF Pussy bow (the article mentions a myth or misconception 0 times)
-NO-BELIEF Tobacco and Vapes Act 2026 (the article mentions a myth or misconception 0 times)
-NO-FAME Pipe bag (3 page views a day)
-NO-FAME Latvian mittens (2 page views a day)
-NO-FAME Chapeau (26 page views a day)
-NO-FAME Shughni hat (0 page views a day)
-NO-FAME Environmental impact of cigarettes (2 page views a day)
-NO-FAME Lean Cuisine (26 page views a day)
-NO-BELIEF Almond Roca (the article mentions a myth or misconception 0 times)
-NO-BELIEF Garbage disposal unit (the article mentions a myth or misconception 0 times)
-NO-WIKI Γ-Tocotrienol
-NO-WIKI Riley's Toffee Rolls
-NO-FAME Casquette d'Afrique (8 page views a day)
-NO-FAME Chocolate pot (9 page views a day)
-NO-FAME Stone lantern (42 page views a day)
-NO-FAME American Residential Services (11 page views a day)
-NO-FAME Cap comforter (23 page views a day)
-NO-BELIEF Bernie Sanders mittens meme (the article mentions a myth or misconception 0 times)
-NO-BELIEF Catcher (the article mentions a myth or misconception 0 times)
-NO-BELIEF British Standard Pipe (the article mentions a myth or misconception 0 times)
-NO-FAME Aftershock PC (11 page views a day)
-NO-FAME Combi steamer (12 page views a day)
-NO-TOPIC George S. Weger (a person)
-NO-FAME Polish plumber (28 page views a day)
-NO-BELIEF Bonnet (headgear) (the article mentions a myth or misconception 0 times)
-NO-FAME Epanokalimavkion (10 page views a day)
-NO-FAME Secrete (helmet) (13 page views a day)
-NO-BELIEF Shichirin (the article mentions a myth or misconception 1 times)
-NO-FAME Deely bobber (35 page views a day)
-NO-FAME Electronic cigarette marketing (0 page views a day)
-NO-FAME Astell & Kern (14 page views a day)
-NO-FAME Universal remote (34 page views a day)
-NO-WIKI Ulefos Esco
-NO-BELIEF Cestus (boxing) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Magnavox (the article mentions a myth or misconception 0 times)
-NO-FAME Hair tie (53 page views a day)
-NO-BELIEF Jilbāb (the article mentions a myth or misconception 0 times)
-NO-FAME Flare fitting (16 page views a day)
-NO-FAME Patio heater (5 page views a day)
-NO-FAME Peter Pan collar (43 page views a day)
-NO-BELIEF Cleaner (the article mentions a myth or misconception 0 times)
-NO-FAME Lloyd's Electronics (16 page views a day)
-NO-FAME Air lock (13 page views a day)
-NO-FAME Jeotex (3 page views a day)
-NO-FAME SanDisk portable media players (53 page views a day)
-NO-FAME Geekom (23 page views a day)
-NO-BELIEF Vitamin K2 (the article mentions a myth or misconception 1 times)
-NO-FAME Hobo stove (26 page views a day)
-NO-BELIEF Trojan Room coffee pot (the article mentions a myth or misconception 0 times)
-NO-BELIEF Samsung Electronics (the article mentions a myth or misconception 1 times)
-NO-TOPIC Hulda Regehr Clark (a person)
-NO-WIKI Schneider Rundfunkwerke
-NO-FAME Akadema (2 page views a day)
-NO-TOPIC Friday Brown (a person)
-NO-WIKI Printer's hat
-NO-FAME Cut-out (recording industry) (19 page views a day)
-NO-BELIEF Akai (the article mentions a myth or misconception 0 times)
-NO-WIKI Yard light
-NO-BELIEF Rocket stove (the article mentions a myth or misconception 0 times)
-NO-WIKI GameSir
-NO-FAME King Stakh's Wild Hunt (10 page views a day)
-NO-FAME Binasal occlusion (2 page views a day)
-NO-WIKI Ionithermie
-NO-WIKI Alice band
-NO-FAME Chasse-galerie (48 page views a day)
-NO-BELIEF Trap (plumbing) (the article mentions a myth or misconception 0 times)
-NO-WIKI Arm warmer
-NO-BELIEF Marantz (the article mentions a myth or misconception 0 times)
-NO-FAME Samsung Telecommunications (7 page views a day)
-NO-FAME Curtis Mathes Corporation (43 page views a day)
-NO-BELIEF Pirate decryption (the article mentions a myth or misconception 0 times)
-NO-FAME Dipper well (4 page views a day)
-NO-WIKI Compact Disc File System
-NO-FAME Menatetrenone (7 page views a day)
-NO-FAME The Lampshade (3 page views a day)
-NO-FAME Mitznefet (Israeli military) (53 page views a day)
-NO-BELIEF Pinhole glasses (the article mentions a myth or misconception 0 times)
-NO-FAME Balmuda (11 page views a day)
-NO-FAME Shutter shades (33 page views a day)
-NO-BELIEF Tap (valve) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Shirataki noodles (the article mentions a myth or misconception 0 times)
-NO-FAME Pancake machine (9 page views a day)
-NO-BELIEF Smartglasses (the article mentions a myth or misconception 0 times)
-NO-BELIEF Headscarf (the article mentions a myth or misconception 0 times)
-NO-WIKI Attifet
-NO-FAME Multi-fuel stove (4 page views a day)
-NO-BELIEF BenQ (the article mentions a myth or misconception 0 times)
-NO-BELIEF Elgato (the article mentions a myth or misconception 0 times)
-NO-WIKI Troffer
-NO-BELIEF Gorget (the article mentions a myth or misconception 0 times)
-NO-FAME Dell Vostro (41 page views a day)
-NO-BELIEF Electric stove (the article mentions a myth or misconception 0 times)
-NO-FAME Cooktop (46 page views a day)
-NO-FAME Ambient device (4 page views a day)
-NO-FAME Quick connect fitting (8 page views a day)
-NO-TOPIC Nathan Pritikin (a person)
-NO-BELIEF Daewoo (the article mentions a myth or misconception 1 times)
-NO-WIKI Selbuvott
-NO-FAME Inspiron (3 page views a day)
-NO-BELIEF Roku, Inc. (the article mentions a myth or misconception 0 times)
-NO-FAME Philips GoGear (8 page views a day)
-NO-FAME Orion Electronics (8 page views a day)
-NO-BELIEF Coffee percolator (the article mentions a myth or misconception 0 times)
-NO-FAME Vapor Technology Association (1 page views a day)
-NO-FAME Crompton Greaves Consumer Electricals (59 page views a day)
-NO-FAME Samsung Galaxy Glasses (29 page views a day)
-NO-WIKI Dead leg (plumbing)
-NO-FAME The Moon of Gomrath (15 page views a day)
-NO-BELIEF Polo (confectionery) (the article mentions a myth or misconception 1 times)
-NO-FAME High efficiency glandless circulating pump (1 page views a day)
-NO-FAME Surge control (1 page views a day)
-NO-FAME Snake-stone (26 page views a day)
-NO-BELIEF Party City (the article mentions a myth or misconception 0 times)
-NO-WIKI AgInSbTe
-NO-BELIEF Dehumidifier (the article mentions a myth or misconception 0 times)
-NO-FAME Grenade Gloves (10 page views a day)
-NO-FAME Metrecal (42 page views a day)
-NO-BELIEF Gunmetal (the article mentions a myth or misconception 0 times)
-NO-FAME Vitamin K deficiency bleeding (27 page views a day)
-NO-BELIEF Fascinator (the article mentions a myth or misconception 0 times)
-NO-BELIEF Health effects of electronic cigarettes (the article mentions a myth or misconception 1 times)
-NO-WIKI Sou'wester
-NO-FAME Dixons Retail (52 page views a day)
-NO-FAME Hot plate (45 page views a day)
-NO-TOPIC Herbert Sutcliffe (alternative health advocate) (a person)
-NO-FAME Pipe dope (17 page views a day)
-NO-BELIEF National pipe thread (the article mentions a myth or misconception 0 times)
-NO-FAME Stick PC (23 page views a day)
-NO-WIKI Modius (headdress)
-NO-WIKI Gold compact disc
-NO-FAME Wet grinder (12 page views a day)
-NO-FAME Effects of nicotine on human brain development (22 page views a day)
-NO-WIKI Glove fetishism
-NO-WIKI Perak (headdress)
-NO-FAME Dual (brand) (16 page views a day)
-NO-TOPIC Susanna Way Dodds (a person)
-NO-FAME Minties (18 page views a day)
-NO-BELIEF Denon (the article mentions a myth or misconception 0 times)
-NO-FAME Elope, Inc. (2 page views a day)
-NO-FAME Alternating occlusion training (1 page views a day)
-NO-FAME Tile drainage (28 page views a day)
-NO-FAME Drain (plumbing) (34 page views a day)
-NO-BELIEF Pantothenic acid (the article mentions a myth or misconception 0 times)
-NO-BELIEF Home appliance (the article mentions a myth or misconception 1 times)
-NO-FAME Rio Audio (9 page views a day)
-NO-WIKI Llawt'u
-NO-FAME Dell G Series (21 page views a day)
-NO-FAME Hairnet (19 page views a day)
-NO-FAME Oatfield (confectioner) (6 page views a day)
-NO-BELIEF Valve (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Compact disc
-NO-WIKI Clevo
-NO-BELIEF Balaclava (clothing) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Barbecue (the article mentions a myth or misconception 0 times)
-NO-FAME Uniform Solar Energy and Hydronics Code (0 page views a day)
-NO-WIKI Extra Strong Mints
-NO-FAME Cornelia James (company) (3 page views a day)
-NO-FAME X-Ray Specs (comic strip) (1 page views a day)
-NO-FAME 4-Amino-2-methyl-1-naphthol (1 page views a day)
-NO-FAME Expansion tank (35 page views a day)
-NO-BELIEF Nitrile rubber (the article mentions a myth or misconception 0 times)
-NO-WIKI Shodhana
-NO-WIKI Agal (accessory)
-NO-FAME Legality of fortune-telling (23 page views a day)
-NO-FAME PEL (company) (9 page views a day)
-NO-FAME The Night Battles (27 page views a day)
-NO-FAME Moerman Therapy (2 page views a day)
-NO-BELIEF Toaster (the article mentions a myth or misconception 1 times)
-NO-FAME Telpek (24 page views a day)
-NO-FAME Laurel Mellin (1 page views a day)
-NO-BELIEF Vitamin B3 (the article mentions a myth or misconception 0 times)
-NO-WIKI Crêpe maker
-NO-FAME Orle (helmet decoration) (8 page views a day)
-NO-FAME Backflow prevention device (35 page views a day)
-NO-FAME TrueCookPlus (2 page views a day)
-NO-FAME Warner Premium Sound (0 page views a day)
-NO-FAME Clear Body, Clear Mind (3 page views a day)
-NO-FAME Raw milk movement in the United States (19 page views a day)
-NO-WIKI Slimcea
-NO-FAME CD single (56 page views a day)
-NO-FAME Ewiger Jäger (14 page views a day)
-NO-BELIEF Siemens Mobile (the article mentions a myth or misconception 0 times)
-NO-BELIEF Humidifier (the article mentions a myth or misconception 0 times)
-NO-WIKI Internet Digital DIOS
-NO-BELIEF Energy dome (the article mentions a myth or misconception 1 times)
-NO-FAME Frisk (confectionery) (17 page views a day)
-NO-BELIEF Portable toilet (the article mentions a myth or misconception 0 times)
-NO-FAME Samskara (Ayurveda) (0 page views a day)
-NO-BELIEF Cyanocobalamin (the article mentions a myth or misconception 0 times)
-NO-BELIEF Regulation of electronic cigarettes (the article mentions a myth or misconception 1 times)
-NO-FAME RCA Lyra (13 page views a day)
-NO-FAME Shaped compact disc (24 page views a day)
-NO-BELIEF CD-ROM (the article mentions a myth or misconception 1 times)
-NO-FAME BrightHouse (retailer) (22 page views a day)
-NO-FAME Plumber's snake (43 page views a day)
-NO-WIKI Electrolier
-PENDING 0.487 Gwyneth Paltrow
-PENDING 0.563 Chelation therapy
-PENDING 0.548 CD-i
-PENDING 0.645 Coffee enema
-PENDING 0.632 Escoffion
-PENDING 0.572 Gwyn ap Nudd
-PENDING 0.642 Cupping therapy
-PENDING 0.623 Fortune-telling
-PENDING 0.513 Fujitsu
-PENDING 0.646 Sony
-PENDING 0.633 Litham
-PENDING 0.587 Herne the Hunter
-PENDING 0.596 Perchta
-DROP 0.766 Cŵn Annwn (new candidate)
-PENDING 0.536 Ghost Riders in the Sky
-PENDING 0.607 Regional variations of barbecue
-PENDING 0.650 Leatherneck
-PENDING 0.685 Gas stove
-DROP 1.000 Litham (new candidate)
-PENDING 0.635 Miracle Mineral Supplement
-PENDING 0.606 Anthony William
-PENDING 0.632 Sinterklaas
-PENDING 0.644 Dell
-PENDING 0.624 The Wild Hunt of Odin
-PENDING 0.635 Einherjar
-PENDING 0.674 Computer
-PENDING 0.641 VideoNow
-PENDING 0.637 Huawei
-PENDING 0.631 Electronic cigarette
-PENDING 0.603 Lampshades made from human skin
-PENDING 0.613 Mask
-PENDING 0.563 Raw Egg Nationalist
-DROP 0.744 Wild Hunt (new candidate)
-PENDING 0.650 Biotin
-PENDING 0.698 Lenovo
-PENDING 0.602 Frau Holle
-PENDING 0.592 Master of Animals
-PENDING 0.684 Hisense
-candidates 1127, resolved with a real story 38, added 0, waiting for a question 600, bank size 166
+removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, archimedes, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, wishbone (tv series), youtube, zoom (software)
+SKIP-DUP-CANON Protein supplement
+NO-WIKI Detox water
+NO-WIKI Energy bar
+NO-WIKI Low‑fat milk
+NO-BELIEF Sugar substitute (the article mentions a myth or misconception 0 times)
+NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
+NO-FAME Cold brew (8 page views a day)
+NO-FAME Meal preparation (35 page views a day)
+NO-BELIEF Smoothie (the article mentions a myth or misconception 0 times)
+NO-BELIEF Almond milk (the article mentions a myth or misconception 0 times)
+SKIP-DUP-TITLE Kombucha
+NO-WIKI Zero‑calorie soda
+NO-FAME Meal replacement (37 page views a day)
+NO-FAME Whole30 (11 page views a day)
+NO-WIKI Bulletproof coffee
+NO-BELIEF Vegan cheese (the article mentions a myth or misconception 0 times)
+NO-WIKI Protein pancakes
+NO-BELIEF Apple cider vinegar (the article mentions a myth or misconception 0 times)
+NO-FAME Superfood (41 page views a day)
+SKIP-DUP-CANON Organic food
+SKIP-DUP-CANON Meal kit
+NO-WIKI Low‑carb diet
+NO-WIKI Plant‑based meat
+NO-WIKI Breakfast bar
+NO-FAME Fibre supplements (12 page views a day)
+NO-BELIEF Energy Brands (the article mentions a myth or misconception 1 times)
+SKIP-DUP-CANON Detoxification (alternative medicine)
+NO-WIKI Zero‑sugar gum
+NO-WIKI Probiotic yogurt
+NO-WIKI Low‑sodium soup
+NO-FAME Hydration pack (15 page views a day)
+NO-WIKI Sugar‑free candy
+NO-TOPIC Cashback (film) (page is not a brand, product or belief)
+NO-WIKI Store Loyalty Card
+NO-WIKI Buy One Get One
+SKIP-DUP-CANON Free shipping
+NO-WIKI Price Matching
+NO-WIKI Coupon Stacking
+SKIP-DUP-CANON Black Friday (shopping)
+SKIP-DUP-CANON Credit score
+NO-WIKI Interest Free
+NO-FAME Layaway (42 page views a day)
+NO-FAME Extended warranty (11 page views a day)
+NO-WIKI Bulk Buying
+NO-WIKI Sale Sign
+NO-WIKI Limited Time Offer
+NO-WIKI Clearance Rack
+NO-WIKI Membership Discount
+NO-WIKI Free Sample
+NO-BELIEF Gift card (the article mentions a myth or misconception 0 times)
+NO-TOPIC Cash Only (film) (page is not a brand, product or belief)
+NO-BELIEF Price Tag (the article mentions a myth or misconception 0 times)
+NO-WIKI Loyalty Points
+NO-WIKI Online Review
+NO-WIKI Best Price Guarantee
+NO-WIKI Flash Sale
+NO-WIKI Discount Code
+NO-WIKI Price Per Unit
+NO-WIKI Free Return
+NO-BELIEF Cash register (the article mentions a myth or misconception 1 times)
+NO-WIKI Early Bird Discount
+SKIP-DUP-CANON Private label
+NO-BELIEF Price gouging (the article mentions a myth or misconception 1 times)
+NO-WIKI Reward Points
+SKIP-DUP-CANON Wedding registry
+NO-WIKI Champagne toast
+NO-FAME First date (28 page views a day)
+NO-FAME Gift wrapping (25 page views a day)
+SKIP-DUP-CANON Christmas lights
+NO-FAME New Year's resolution (15 page views a day)
+NO-WIKI Office party
+SKIP-DUP-CANON Family reunion
+NO-BELIEF Potluck (the article mentions a myth or misconception 0 times)
+NO-FAME Birthday card (16 page views a day)
+NO-FAME Engagement party (21 page views a day)
+SKIP-DUP-TITLE Bridal shower
+NO-BELIEF White wedding (the article mentions a myth or misconception 0 times)
+SKIP-DUP-CANON Handshake
+NO-BELIEF Toasting (Jamaican music) (the article mentions a myth or misconception 0 times)
+NO-WIKI Cutting the cake
+NO-STORY God bless you (0 markers)
+NO-WIKI Opening presents
+NO-BELIEF Secret Santa (the article mentions a myth or misconception 0 times)
+NO-FAME Egg hunt (25 page views a day)
+SKIP-DUP-CANON Halloween costume
+SKIP-DUP-CANON Thanksgiving dinner
+NO-FAME First haircut (32 page views a day)
+NO-WIKI Housewarming gift
+NO-WIKI Candle lighting
+NO-WIKI Anniversary flower
+NO-FAME Dry shampoo (41 page views a day)
+NO-FAME Hair straightening (50 page views a day)
+NO-WIKI Sunscreen SPF
+NO-WIKI Cold water laundry
+NO-FAME Fabric softener (59 page views a day)
+NO-WIKI Anti‑aging cream
+SKIP-DUP-CANON Detoxification (alternative medicine)
+NO-WIKI Car seat heating
+NO-WIKI Turbo boost
+NO-WIKI Leather seats
+SKIP-DUP-CANON Candle
+NO-BELIEF Essential oil (the article mentions a myth or misconception 0 times)
+NO-FAME Reuse of bottles (16 page views a day)
+NO-BELIEF Fast fashion (the article mentions a myth or misconception 0 times)
+NO-BELIEF Compression stockings (the article mentions a myth or misconception 1 times)
+NO-FAME Air freshener (58 page views a day)
+NO-FAME Shaving cream (52 page views a day)
+NO-BELIEF Hair coloring (the article mentions a myth or misconception 0 times)
+NO-WIKI Moisturizer SPF
+NO-BELIEF Sweatpants (the article mentions a myth or misconception 0 times)
+NO-BELIEF Leather jacket (the article mentions a myth or misconception 0 times)
+NO-WIKI Heated steering wheel
+NO-WIKI Silicone pillowcase
+NO-WIKI Low‑sugar toothpaste
+NO-FAME Cushion (28 page views a day)
+NO-FAME Carpet cleaning (44 page views a day)
+NO-BELIEF Cold brew coffee (the article mentions a myth or misconception 0 times)
+NO-BELIEF Hair conditioner (the article mentions a myth or misconception 0 times)
+NO-WIKI Stretch denim
+NO-BELIEF Air purifier (the article mentions a myth or misconception 1 times)
+NO-BELIEF Remote control (the article mentions a myth or misconception 0 times)
+NO-FAME Air Wick (31 page views a day)
+NO-BELIEF Porridge (the article mentions a myth or misconception 0 times)
+NO-FAME Life Alert Emergency Response (22 page views a day)
+NO-FAME Halloween card (5 page views a day)
+NO-FAME Flextime (24 page views a day)
+NO-BELIEF Desk (the article mentions a myth or misconception 0 times)
+NO-BELIEF SweeTarts (the article mentions a myth or misconception 0 times)
+NO-BELIEF Dragon's beard candy (the article mentions a myth or misconception 1 times)
+NO-BELIEF Krating Daeng (the article mentions a myth or misconception 1 times)
+NO-FAME Wine rack (4 page views a day)
+NO-BELIEF B-52 (cocktail) (the article mentions a myth or misconception 0 times)
+NO-FAME Baby sling (26 page views a day)
+NO-FAME Good Girl (fragrance) (8 page views a day)
+NO-FAME Pin-back button (33 page views a day)
+NO-BELIEF Caramac (the article mentions a myth or misconception 0 times)
+NO-WIKI Fogg
+NO-FAME Snuggle (27 page views a day)
+NO-FAME Shower gel (42 page views a day)
+SKIP-DUP-TITLE Red Bull
+NO-FAME Money clip (18 page views a day)
+NO-FAME Scouring powder (14 page views a day)
+NO-BELIEF Turkish delight (the article mentions a myth or misconception 1 times)
+NO-FAME Colon cleansing (57 page views a day)
+NO-FAME Vault (drink) (52 page views a day)
+NO-FAME Juice fasting (24 page views a day)
+NO-FAME Playpen (18 page views a day)
+NO-FAME Ready-to-assemble furniture (29 page views a day)
+NO-BELIEF Liquorice allsorts (the article mentions a myth or misconception 0 times)
+NO-FAME Tripp Trapp (25 page views a day)
+NO-FAME Cigarette case (36 page views a day)
+NO-FAME Hand dryer (14 page views a day)
+NO-BELIEF Squash (drink) (the article mentions a myth or misconception 0 times)
+NO-BELIEF McDonald's Monopoly (the article mentions a myth or misconception 1 times)
+NO-FAME Aqua Velva (43 page views a day)
+NO-FAME Pocket protector (32 page views a day)
+NO-FAME Ambronite (1 page views a day)
+NO-BELIEF Talkboy (the article mentions a myth or misconception 0 times)
+NO-BELIEF Christmas pyramid (the article mentions a myth or misconception 1 times)
+NO-FAME Coca Colla (13 page views a day)
+NO-FAME Semtex (drink) (8 page views a day)
+NO-FAME G Fuel (50 page views a day)
+NO-FAME Bon Ami (54 page views a day)
+NO-FAME Formula 409 (25 page views a day)
+NO-FAME Earplug (43 page views a day)
+NO-FAME Mitchum (16 page views a day)
+NO-BELIEF Nerds Gummy Clusters (the article mentions a myth or misconception 0 times)
+NO-FAME Canopy bed (58 page views a day)
+NO-FAME Lil-lets (3 page views a day)
+NO-BELIEF Seersucker (the article mentions a myth or misconception 0 times)
+NO-FAME Activated charcoal cleanse (13 page views a day)
+NO-FAME Sani Flush (8 page views a day)
+NO-FAME Daz (detergent) (12 page views a day)
+SKIP-DUP-CANON Chanel No. 5
+NO-FAME Acqua di Giò (8 page views a day)
+NO-BELIEF Banker's lamp (the article mentions a myth or misconception 0 times)
+NO-FAME SABA (hygiene products) (2 page views a day)
+NO-FAME The New Yorker tote bag (0 page views a day)
+NO-BELIEF Must See TV (the article mentions a myth or misconception 0 times)
+NO-BELIEF Night owl (the article mentions a myth or misconception 0 times)
+NO-BELIEF Gold Blend couple (the article mentions a myth or misconception 0 times)
+NO-FAME Laundry ball (17 page views a day)
+NO-BELIEF Gin and tonic (the article mentions a myth or misconception 0 times)
+NO-FAME Barbasol (33 page views a day)
+NO-BELIEF Celsius (the article mentions a myth or misconception 0 times)
+NO-BELIEF Charleston Chew (the article mentions a myth or misconception 0 times)
+NO-FAME King of Shaves (6 page views a day)
+DROP 0.712 Baby shower (history/bank)
+DROP 0.706 Wedding (history/bank)
+KEEP 0.656 Christmas stocking
+KEEP 0.571 Glasses
+DROP 0.727 Gas stove (history/bank)
+KEEP 0.663 Bread and salt
+KEEP 0.667 Miracle Mineral Supplement
+KEEP 0.672 Biotin
+DROP 0.710 Wreath (new candidate)
+KEEP 0.531 Stay-at-home dad
+KEEP 0.628 Cupping therapy
+candidates 198, resolved with a real story 11, added 7, waiting for a question 595, bank size 173
