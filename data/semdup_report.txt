@@ -1,16 +1,16 @@
-DROP 0.686 Break a leg ~ Break (work)
+KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
+DROP 0.656 Christmas tree ~ Christmas lights
 DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.498 Standardized test ~ Calorie
-KEEP 0.569 Fortune cookie ~ Breakfast importance
-KEEP 0.577 Gas duster ~ Deodorant
-KEEP 0.599 Halloween ~ Cinco de Mayo
-KEEP 0.553 Louis Vuitton ~ Lululemon
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
-KEEP 0.525 Ouija ~ Deodorant
 KEEP 0.509 Napoleon complex ~ Santa Claus
-KEEP 0.537 Jinx ~ Piggly Wiggly
-KEEP 0.591 Vitamin B12 ~ Breakfast importance
-KEEP 0.499 Eskimo words for snow ~ Tooth fairy
-KEEP 0.576 Chop suey ~ Organic food
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.563 Birthday cake ~ Gelatin desserts
+KEEP 0.604 Hawthorne effect ~ Cocktail party effect
+KEEP 0.578 Mozart effect ~ Cocktail party effect
+KEEP 0.599 Halloween ~ Cinco de Mayo
+KEEP 0.565 Toothpaste ~ Gillette
+KEEP 0.553 Louis Vuitton ~ Lululemon
+KEEP 0.526 Learning styles ~ Brainstorming
+KEEP 0.481 Paul is dead ~ 10
+KEEP 0.471 Black cat ~ Piggly Wiggly
+KEEP 0.614 Paleolithic diet ~ Organic food
+KEEP 0.553 Gendered associations of pink and blue ~ Dress code
+kept 13 of 15 (limit 3, threshold 0.62)
