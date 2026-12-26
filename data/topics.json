@@ -690,5 +690,37 @@
   {
     "q": "Why do people believe cupping therapy cures illnesses?",
     "title": "Cupping therapy"
+  },
+  {
+    "q": "Why do people distrust using a password manager?",
+    "title": "Password manager"
+  },
+  {
+    "q": "Why do people believe longer passwords are always more secure?",
+    "title": "Password strength"
+  },
+  {
+    "q": "Why do people assume influencer marketing always tricks buyers?",
+    "title": "Influencer marketing"
+  },
+  {
+    "q": "Why do people believe video calls cause more fatigue than phone calls?",
+    "title": "Videotelephony"
+  },
+  {
+    "q": "Why do people believe Pavlova is a low-calorie dessert?",
+    "title": "Pavlova"
+  },
+  {
+    "q": "Why do people believe Pan de muerto is only eaten during Easter?",
+    "title": "Pan de muerto"
+  },
+  {
+    "q": "Why do people think lutefisk is a sweet dessert?",
+    "title": "Lutefisk"
+  },
+  {
+    "q": "Why do people believe gumbo is just a soup?",
+    "title": "Gumbo"
   }
 ]
