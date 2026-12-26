@@ -1,200 +1,462 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, archimedes, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, wishbone (tv series), youtube, zoom (software)
-SKIP-DUP-CANON Protein supplement
-NO-WIKI Detox water
-NO-WIKI Energy bar
-NO-WIKI Low‑fat milk
-NO-BELIEF Sugar substitute (the article mentions a myth or misconception 0 times)
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-FAME Cold brew (8 page views a day)
-NO-FAME Meal preparation (35 page views a day)
-NO-BELIEF Smoothie (the article mentions a myth or misconception 0 times)
-NO-BELIEF Almond milk (the article mentions a myth or misconception 0 times)
-SKIP-DUP-TITLE Kombucha
-NO-WIKI Zero‑calorie soda
-NO-FAME Meal replacement (37 page views a day)
-NO-FAME Whole30 (11 page views a day)
-NO-WIKI Bulletproof coffee
-NO-BELIEF Vegan cheese (the article mentions a myth or misconception 0 times)
-NO-WIKI Protein pancakes
-NO-BELIEF Apple cider vinegar (the article mentions a myth or misconception 0 times)
-NO-FAME Superfood (41 page views a day)
-SKIP-DUP-CANON Organic food
-SKIP-DUP-CANON Meal kit
-NO-WIKI Low‑carb diet
-NO-WIKI Plant‑based meat
-NO-WIKI Breakfast bar
-NO-FAME Fibre supplements (12 page views a day)
-NO-BELIEF Energy Brands (the article mentions a myth or misconception 1 times)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Zero‑sugar gum
-NO-WIKI Probiotic yogurt
-NO-WIKI Low‑sodium soup
-NO-FAME Hydration pack (15 page views a day)
-NO-WIKI Sugar‑free candy
-NO-TOPIC Cashback (film) (page is not a brand, product or belief)
-NO-WIKI Store Loyalty Card
-NO-WIKI Buy One Get One
-SKIP-DUP-CANON Free shipping
-NO-WIKI Price Matching
-NO-WIKI Coupon Stacking
-SKIP-DUP-CANON Black Friday (shopping)
-SKIP-DUP-CANON Credit score
-NO-WIKI Interest Free
-NO-FAME Layaway (42 page views a day)
-NO-FAME Extended warranty (11 page views a day)
-NO-WIKI Bulk Buying
-NO-WIKI Sale Sign
-NO-WIKI Limited Time Offer
-NO-WIKI Clearance Rack
-NO-WIKI Membership Discount
-NO-WIKI Free Sample
-NO-BELIEF Gift card (the article mentions a myth or misconception 0 times)
-NO-TOPIC Cash Only (film) (page is not a brand, product or belief)
-NO-BELIEF Price Tag (the article mentions a myth or misconception 0 times)
-NO-WIKI Loyalty Points
-NO-WIKI Online Review
-NO-WIKI Best Price Guarantee
-NO-WIKI Flash Sale
-NO-WIKI Discount Code
-NO-WIKI Price Per Unit
-NO-WIKI Free Return
-NO-BELIEF Cash register (the article mentions a myth or misconception 1 times)
-NO-WIKI Early Bird Discount
-SKIP-DUP-CANON Private label
-NO-BELIEF Price gouging (the article mentions a myth or misconception 1 times)
-NO-WIKI Reward Points
-SKIP-DUP-CANON Wedding registry
-NO-WIKI Champagne toast
-NO-FAME First date (28 page views a day)
-NO-FAME Gift wrapping (25 page views a day)
-SKIP-DUP-CANON Christmas lights
-NO-FAME New Year's resolution (15 page views a day)
-NO-WIKI Office party
-SKIP-DUP-CANON Family reunion
-NO-BELIEF Potluck (the article mentions a myth or misconception 0 times)
-NO-FAME Birthday card (16 page views a day)
-NO-FAME Engagement party (21 page views a day)
-SKIP-DUP-TITLE Bridal shower
-NO-BELIEF White wedding (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Handshake
-NO-BELIEF Toasting (Jamaican music) (the article mentions a myth or misconception 0 times)
-NO-WIKI Cutting the cake
-NO-STORY God bless you (0 markers)
-NO-WIKI Opening presents
-NO-BELIEF Secret Santa (the article mentions a myth or misconception 0 times)
-NO-FAME Egg hunt (25 page views a day)
-SKIP-DUP-CANON Halloween costume
-SKIP-DUP-CANON Thanksgiving dinner
-NO-FAME First haircut (32 page views a day)
-NO-WIKI Housewarming gift
-NO-WIKI Candle lighting
-NO-WIKI Anniversary flower
-NO-FAME Dry shampoo (41 page views a day)
-NO-FAME Hair straightening (50 page views a day)
-NO-WIKI Sunscreen SPF
-NO-WIKI Cold water laundry
-NO-FAME Fabric softener (59 page views a day)
-NO-WIKI Anti‑aging cream
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Car seat heating
-NO-WIKI Turbo boost
-NO-WIKI Leather seats
-SKIP-DUP-CANON Candle
-NO-BELIEF Essential oil (the article mentions a myth or misconception 0 times)
-NO-FAME Reuse of bottles (16 page views a day)
-NO-BELIEF Fast fashion (the article mentions a myth or misconception 0 times)
-NO-BELIEF Compression stockings (the article mentions a myth or misconception 1 times)
-NO-FAME Air freshener (58 page views a day)
-NO-FAME Shaving cream (52 page views a day)
-NO-BELIEF Hair coloring (the article mentions a myth or misconception 0 times)
-NO-WIKI Moisturizer SPF
-NO-BELIEF Sweatpants (the article mentions a myth or misconception 0 times)
-NO-BELIEF Leather jacket (the article mentions a myth or misconception 0 times)
-NO-WIKI Heated steering wheel
-NO-WIKI Silicone pillowcase
-NO-WIKI Low‑sugar toothpaste
-NO-FAME Cushion (28 page views a day)
-NO-FAME Carpet cleaning (44 page views a day)
-NO-BELIEF Cold brew coffee (the article mentions a myth or misconception 0 times)
-NO-BELIEF Hair conditioner (the article mentions a myth or misconception 0 times)
-NO-WIKI Stretch denim
-NO-BELIEF Air purifier (the article mentions a myth or misconception 1 times)
-NO-BELIEF Remote control (the article mentions a myth or misconception 0 times)
-NO-FAME Air Wick (31 page views a day)
-NO-BELIEF Porridge (the article mentions a myth or misconception 0 times)
-NO-FAME Life Alert Emergency Response (22 page views a day)
-NO-FAME Halloween card (5 page views a day)
-NO-FAME Flextime (24 page views a day)
-NO-BELIEF Desk (the article mentions a myth or misconception 0 times)
-NO-BELIEF SweeTarts (the article mentions a myth or misconception 0 times)
-NO-BELIEF Dragon's beard candy (the article mentions a myth or misconception 1 times)
-NO-BELIEF Krating Daeng (the article mentions a myth or misconception 1 times)
-NO-FAME Wine rack (4 page views a day)
-NO-BELIEF B-52 (cocktail) (the article mentions a myth or misconception 0 times)
-NO-FAME Baby sling (26 page views a day)
-NO-FAME Good Girl (fragrance) (8 page views a day)
-NO-FAME Pin-back button (33 page views a day)
-NO-BELIEF Caramac (the article mentions a myth or misconception 0 times)
-NO-WIKI Fogg
-NO-FAME Snuggle (27 page views a day)
-NO-FAME Shower gel (42 page views a day)
-SKIP-DUP-TITLE Red Bull
-NO-FAME Money clip (18 page views a day)
-NO-FAME Scouring powder (14 page views a day)
-NO-BELIEF Turkish delight (the article mentions a myth or misconception 1 times)
-NO-FAME Colon cleansing (57 page views a day)
-NO-FAME Vault (drink) (52 page views a day)
-NO-FAME Juice fasting (24 page views a day)
-NO-FAME Playpen (18 page views a day)
-NO-FAME Ready-to-assemble furniture (29 page views a day)
-NO-BELIEF Liquorice allsorts (the article mentions a myth or misconception 0 times)
-NO-FAME Tripp Trapp (25 page views a day)
-NO-FAME Cigarette case (36 page views a day)
-NO-FAME Hand dryer (14 page views a day)
-NO-BELIEF Squash (drink) (the article mentions a myth or misconception 0 times)
-NO-BELIEF McDonald's Monopoly (the article mentions a myth or misconception 1 times)
-NO-FAME Aqua Velva (43 page views a day)
-NO-FAME Pocket protector (32 page views a day)
-NO-FAME Ambronite (1 page views a day)
-NO-BELIEF Talkboy (the article mentions a myth or misconception 0 times)
-NO-BELIEF Christmas pyramid (the article mentions a myth or misconception 1 times)
-NO-FAME Coca Colla (13 page views a day)
-NO-FAME Semtex (drink) (8 page views a day)
-NO-FAME G Fuel (50 page views a day)
-NO-FAME Bon Ami (54 page views a day)
-NO-FAME Formula 409 (25 page views a day)
-NO-FAME Earplug (43 page views a day)
-NO-FAME Mitchum (16 page views a day)
-NO-BELIEF Nerds Gummy Clusters (the article mentions a myth or misconception 0 times)
-NO-FAME Canopy bed (58 page views a day)
-NO-FAME Lil-lets (3 page views a day)
-NO-BELIEF Seersucker (the article mentions a myth or misconception 0 times)
-NO-FAME Activated charcoal cleanse (13 page views a day)
-NO-FAME Sani Flush (8 page views a day)
-NO-FAME Daz (detergent) (12 page views a day)
-SKIP-DUP-CANON Chanel No. 5
-NO-FAME Acqua di Giò (8 page views a day)
-NO-BELIEF Banker's lamp (the article mentions a myth or misconception 0 times)
-NO-FAME SABA (hygiene products) (2 page views a day)
-NO-FAME The New Yorker tote bag (0 page views a day)
-NO-BELIEF Must See TV (the article mentions a myth or misconception 0 times)
-NO-BELIEF Night owl (the article mentions a myth or misconception 0 times)
-NO-BELIEF Gold Blend couple (the article mentions a myth or misconception 0 times)
-NO-FAME Laundry ball (17 page views a day)
-NO-BELIEF Gin and tonic (the article mentions a myth or misconception 0 times)
-NO-FAME Barbasol (33 page views a day)
-NO-BELIEF Celsius (the article mentions a myth or misconception 0 times)
-NO-BELIEF Charleston Chew (the article mentions a myth or misconception 0 times)
-NO-FAME King of Shaves (6 page views a day)
-DROP 0.712 Baby shower (history/bank)
-DROP 0.706 Wedding (history/bank)
-KEEP 0.656 Christmas stocking
-KEEP 0.571 Glasses
-DROP 0.727 Gas stove (history/bank)
-KEEP 0.663 Bread and salt
-KEEP 0.667 Miracle Mineral Supplement
-KEEP 0.672 Biotin
-DROP 0.710 Wreath (new candidate)
-KEEP 0.531 Stay-at-home dad
-KEEP 0.628 Cupping therapy
-candidates 198, resolved with a real story 11, added 7, waiting for a question 595, bank size 173
+removed from bank: airline meal, archimedes, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chewing gum, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, persil, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine, wishbone (tv series)
+wiki lists: 6 pages, 440 entries, 0 fresh candidate titles
+wiki categories: 14 seeds, 55 categories read, 458 fresh candidate titles
+NO-FAME Etiquette in Latin America (7 page views a day)
+NO-FAME Cupeta (3 page views a day)
+NO-WIKI Order of precedence in Sweden
+NO-FAME Etiquette in Myanmar (2 page views a day)
+NO-FAME Enrober (18 page views a day)
+NO-FAME Dominostein (54 page views a day)
+NO-BELIEF Bibingka (the article mentions a myth or misconception 0 times)
+NO-FAME Ch'ang Ming (2 page views a day)
+NO-WIKI Pandama
+NO-FAME Cane gun (48 page views a day)
+NO-FAME Hard sauce (55 page views a day)
+NO-FAME Gender star (13 page views a day)
+NO-FAME Generic antecedent (5 page views a day)
+NO-FAME Bottle Caps (candy) (47 page views a day)
+NO-FAME Dutch customs and etiquette (13 page views a day)
+NO-BELIEF Christmas ham (the article mentions a myth or misconception 0 times)
+NO-TOPIC Letitia Baldrige (a person)
+NO-FAME Decreet of Ranking of 1606 (1 page views a day)
+NO-FAME Gender-neutral title (46 page views a day)
+NO-WIKI Neapolitans (chocolate)
+NO-WIKI Order of precedence in Greece
+NO-BELIEF Latinx (the article mentions a myth or misconception 0 times)
+NO-FAME Arisaid (47 page views a day)
+NO-FAME Ecclesiastical ring (34 page views a day)
+NO-FAME Order of precedence in Israel (13 page views a day)
+NO-FAME Vine staff (32 page views a day)
+NO-BELIEF Figgy pudding (the article mentions a myth or misconception 0 times)
+NO-FAME Bigu (grain avoidance) (25 page views a day)
+NO-BELIEF Significant other (the article mentions a myth or misconception 0 times)
+NO-FAME Fazer Blue (19 page views a day)
+NO-WIKI Pålægschokolade
+NO-BELIEF French toast (the article mentions a myth or misconception 1 times)
+NO-FAME Order of precedence in the Republic of Ireland (3 page views a day)
+NO-FAME Order of precedence in Lithuania (0 page views a day)
+NO-BELIEF Pallium (the article mentions a myth or misconception 0 times)
+NO-FAME Order of precedence in Thailand (4 page views a day)
+NO-FAME Dukaism (2 page views a day)
+NO-FAME Order of precedence in the Polish–Lithuanian Commonwealth (2 page views a day)
+NO-FAME Order of precedence in Kazakhstan (1 page views a day)
+NO-FAME Ghorayeba (52 page views a day)
+NO-FAME Klenät (23 page views a day)
+NO-WIKI Laufabrauð
+NO-FAME Etiquette in the United States (4 page views a day)
+NO-TOPIC Elizabeth Post (a person)
+NO-FAME Paelya (22 page views a day)
+NO-FAME Chinese pre-wedding customs (24 page views a day)
+NO-BELIEF Christmas carp (the article mentions a myth or misconception 0 times)
+NO-BELIEF Baton (military) (the article mentions a myth or misconception 0 times)
+NO-WIKI Lanttulaatikko
+NO-FAME Ministerial ranking (13 page views a day)
+NO-FAME Haik (garment) (39 page views a day)
+NO-WIKI Whistle Pops
+NO-WIKI Aletria
+NO-FAME Order of precedence in Chile (0 page views a day)
+NO-FAME Genderless language (32 page views a day)
+NO-BELIEF Fourragère (the article mentions a myth or misconception 1 times)
+NO-FAME Order of precedence in Hong Kong (3 page views a day)
+NO-BELIEF Christmas wafer (the article mentions a myth or misconception 0 times)
+NO-BELIEF Ital (the article mentions a myth or misconception 0 times)
+NO-BELIEF KFC in Japan (the article mentions a myth or misconception 0 times)
+NO-WIKI Fatost
+NO-BELIEF Order of precedence in the British Army (the article mentions a myth or misconception 0 times)
+NO-FAME Etiquette in Europe (7 page views a day)
+NO-FAME Couque de Dinant (11 page views a day)
+NO-WIKI Kidyo
+NO-WIKI Order of precedence in India
+NO-FAME Ring Pop (57 page views a day)
+NO-WIKI Jamawar
+NO-BELIEF Aaron's rod (the article mentions a myth or misconception 0 times)
+NO-WIKI Pathin
+NO-FAME Order of precedence in South Korea (6 page views a day)
+NO-FAME Order of precedence in Spain (3 page views a day)
+NO-WIKI Cuccidati
+NO-FAME Devotional pictures for swallowing (9 page views a day)
+NO-FAME Customs and etiquette in Hawaii (5 page views a day)
+NO-WIKI Pava borracha
+NO-FAME Order of precedence in Australia (14 page views a day)
+NO-FAME Chocolate letter (36 page views a day)
+NO-FAME Etiquette in Asia (13 page views a day)
+NO-BELIEF Doughnut (the article mentions a myth or misconception 0 times)
+NO-FAME Etiquette in Indonesia (13 page views a day)
+NO-WIKI Coussin de Lyon
+NO-BELIEF Gingerbread man (the article mentions a myth or misconception 0 times)
+NO-BELIEF Himation (the article mentions a myth or misconception 0 times)
+NO-WIKI Panforte
+NO-FAME Theyby (9 page views a day)
+NO-BELIEF Dum Dums (the article mentions a myth or misconception 0 times)
+NO-BELIEF Mozartkugel (the article mentions a myth or misconception 0 times)
+NO-WIKI Magenbrot
+NO-WIKI Christmas sandwich
+NO-BELIEF Ganache (the article mentions a myth or misconception 0 times)
+NO-WIKI Bocconotto
+NO-FAME Gender neutrality in Spanish (21 page views a day)
+NO-BELIEF White chocolate (the article mentions a myth or misconception 1 times)
+NO-TOPIC Goose as food (page is not a brand, product or belief)
+NO-BELIEF Cornish game hen (the article mentions a myth or misconception 0 times)
+NO-BELIEF Chocolate chip (the article mentions a myth or misconception 0 times)
+NO-BELIEF Pasteles (the article mentions a myth or misconception 0 times)
+NO-FAME Khes (8 page views a day)
+NO-WIKI Guyanese pepperpot
+NO-FAME Boilo (25 page views a day)
+NO-FAME Kūčiukai (18 page views a day)
+NO-FAME Faixa (23 page views a day)
+NO-WIKI Weed World Candies
+NO-WIKI Cadbury Old Gold
+NO-FAME Order of precedence in Japan (Imperial family) (11 page views a day)
+NO-FAME Tempered chocolate (51 page views a day)
+NO-BELIEF Chocolate bloom (the article mentions a myth or misconception 0 times)
+NO-WIKI Cougnou
+NO-FAME Frittella (doughnut) (26 page views a day)
+NO-FAME Bean-to-bar (21 page views a day)
+NO-BELIEF Lungi (the article mentions a myth or misconception 0 times)
+NO-WIKI Broa de mel
+NO-BELIEF Types of chocolate (the article mentions a myth or misconception 0 times)
+NO-FAME Jødekager (14 page views a day)
+NO-FAME Order of precedence in the Philippines (22 page views a day)
+NO-FAME Melhfa (11 page views a day)
+NO-FAME Epicenity (36 page views a day)
+NO-WIKI European Cocoa and Chocolate Directive
+NO-BELIEF Calavera (the article mentions a myth or misconception 0 times)
+NO-FAME Tami Lancut Leibovitz (0 page views a day)
+NO-FAME Gender reform in Esperanto (20 page views a day)
+NO-FAME Staff of office (38 page views a day)
+NO-BELIEF Cocoa bean (the article mentions a myth or misconception 0 times)
+NO-WIKI Pan de jamón
+NO-FAME Camauro (41 page views a day)
+NO-BELIEF Crozier (the article mentions a myth or misconception 0 times)
+NO-BELIEF King cake (the article mentions a myth or misconception 1 times)
+NO-FAME Order of precedence in France (6 page views a day)
+NO-FAME Order of precedence in Portugal (1 page views a day)
+NO-FAME Assistive cane (26 page views a day)
+NO-FAME Arabic rice (22 page views a day)
+NO-FAME Order of precedence in Italy (4 page views a day)
+NO-BELIEF Hallaca (the article mentions a myth or misconception 0 times)
+NO-FAME Lizzie Post (4 page views a day)
+NO-WIKI Procyanidin B5
+NO-WIKI Pilgrim's staff
+NO-BELIEF Kinder Joy (the article mentions a myth or misconception 0 times)
+NO-FAME Peppermint bark (48 page views a day)
+NO-FAME Aliénor de Poitiers (3 page views a day)
+NO-BELIEF Christmas cake (the article mentions a myth or misconception 0 times)
+NO-WIKI Agrun
+NO-WIKI Lahori chaddar
+NO-FAME Yeomanry order of precedence (4 page views a day)
+NO-BELIEF Cocoa bean (the article mentions a myth or misconception 0 times)
+NO-WIKI Opekanec
+NO-WIKI Bebinca
+NO-FAME Chocolate syrup (34 page views a day)
+NO-FAME Order of precedence in Argentina (3 page views a day)
+NO-BELIEF Shepherd's crook (the article mentions a myth or misconception 0 times)
+NO-WIKI Order of precedence in Brunei
+NO-WIKI Xicolatada
+NO-BELIEF Papal tiara (the article mentions a myth or misconception 1 times)
+NO-FAME Selection box (9 page views a day)
+NO-WIKI Response to sneezing
+NO-WIKI Finskepinner
+NO-WIKI Ayam rica-rica
+NO-FAME Etiquette in the Middle East (9 page views a day)
+NO-FAME Christmas food (3 page views a day)
+NO-BELIEF Lebkuchen (the article mentions a myth or misconception 0 times)
+NO-WIKI Eierpunsch
+NO-WIKI Jellied veal
+NO-BELIEF Dupatta (the article mentions a myth or misconception 0 times)
+NO-FAME Gulai (38 page views a day)
+NO-FAME Magical tools in Wicca (36 page views a day)
+NO-BELIEF Emily Post (the article mentions a myth or misconception 0 times)
+NO-WIKI Order of precedence in Nepal
+NO-FAME Order of precedence in Ireland (1897–1922) (1 page views a day)
+NO-BELIEF Christian dietary laws (the article mentions a myth or misconception 0 times)
+NO-FAME Si deus si dea (7 page views a day)
+NO-FAME Gender neutrality in languages with grammatical gender (23 page views a day)
+NO-TOPIC Gloria Winters (a person)
+NO-FAME Order of precedence in Liechtenstein (1 page views a day)
+NO-FAME Order of precedence in Barbados (2 page views a day)
+NO-FAME Customs and etiquette in Chinese dining (48 page views a day)
+NO-FAME Order of precedence in New Zealand (6 page views a day)
+NO-WIKI Order of precedence in Nigeria
+NO-WIKI Sugar crust
+NO-BELIEF Butter cookie (the article mentions a myth or misconception 0 times)
+NO-FAME Lamba (garment) (25 page views a day)
+NO-WIKI Order of precedence in Singapore
+NO-WIKI Vlokken
+NO-WIKI Ganzeltopf
+NO-WIKI Pastel de Gloria
+NO-FAME Order of precedence in Norway (2 page views a day)
+NO-WIKI Mon Chéri
+NO-WIKI Sabira Merchant
+NO-WIKI Crows (candy)
+NO-WIKI Order of precedence in Indonesia
+NO-FAME South African military decorations order of wearing (7 page views a day)
+NO-FAME Order of precedence in Belgium (2 page views a day)
+NO-WIKI Angola (shawl)
+NO-BELIEF Lamb and mutton (the article mentions a myth or misconception 0 times)
+NO-FAME Cappon magro (24 page views a day)
+NO-BELIEF Eggnog (the article mentions a myth or misconception 0 times)
+NO-TOPIC Magdalena Ribbing (a person)
+NO-WIKI Mendiant
+NO-FAME Humeral veil (16 page views a day)
+NO-BELIEF Wand (the article mentions a myth or misconception 0 times)
+NO-BELIEF Glögg (the article mentions a myth or misconception 0 times)
+NO-BELIEF Mandarin orange (the article mentions a myth or misconception 0 times)
+NO-FAME Drusilla Beyfus (13 page views a day)
+NO-FAME Ghorayeba (52 page views a day)
+NO-BELIEF Theobroma cacao (the article mentions a myth or misconception 0 times)
+NO-FAME Etiquette in Japan (55 page views a day)
+NO-FAME Joulupöytä (31 page views a day)
+NO-FAME Ada and Abere (12 page views a day)
+NO-WIKI Jin Zhengkun
+NO-FAME Fiambre (39 page views a day)
+NO-WIKI Neula
+NO-BELIEF Christmas cookie (the article mentions a myth or misconception 0 times)
+NO-FAME Makila (17 page views a day)
+NO-FAME Manila shawl (24 page views a day)
+NO-BELIEF Devils on horseback (the article mentions a myth or misconception 0 times)
+NO-WIKI Bredele
+NO-FAME The Handbook of Nonsexist Writing (1 page views a day)
+NO-BELIEF Bannock (British and Irish food) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Nut (food) (the article mentions a myth or misconception 0 times)
+NO-FAME Eat Salmon on Christmas! (13 page views a day)
+NO-BELIEF Coquito (the article mentions a myth or misconception 0 times)
+NO-FAME Limpa (24 page views a day)
+NO-BELIEF Carp (the article mentions a myth or misconception 1 times)
+NO-FAME Order of precedence in Finland (2 page views a day)
+NO-BELIEF Cake pop (the article mentions a myth or misconception 0 times)
+NO-WIKI Maksalaatikko
+NO-FAME Mynthon (7 page views a day)
+NO-BELIEF Arroz con gandules (the article mentions a myth or misconception 0 times)
+NO-BELIEF Ruby chocolate (the article mentions a myth or misconception 0 times)
+NO-FAME Divinity (confectionery) (41 page views a day)
+NO-BELIEF Luann de Lesseps (the article mentions a myth or misconception 0 times)
+NO-FAME Jhatka Parkash (0 page views a day)
+NO-FAME Mustacciuoli (53 page views a day)
+NO-FAME Embutido (Filipino cuisine) (26 page views a day)
+NO-BELIEF Orders of precedence in the United Kingdom (the article mentions a myth or misconception 0 times)
+NO-FAME Morcón (Filipino cuisine) (13 page views a day)
+NO-FAME Etiquette in South Korea (17 page views a day)
+NO-FAME Order of precedence in Jamaica (2 page views a day)
+NO-BELIEF Military chocolate (United States) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Menudo (Mexican soup) (the article mentions a myth or misconception 0 times)
+NO-WIKI Ischoklad
+NO-FAME Xicanx (19 page views a day)
+NO-BELIEF Champurrado (the article mentions a myth or misconception 0 times)
+NO-WIKI Sport szelet
+NO-FAME Robin Abrahams (2 page views a day)
+NO-FAME Banket (pastry) (14 page views a day)
+NO-BELIEF Order of precedence in the United States (the article mentions a myth or misconception 0 times)
+NO-WIKI Kinutil
+NO-FAME Berner Haselnusslebkuchen (6 page views a day)
+NO-WIKI Fouta towel
+NO-FAME Chicken galantina (10 page views a day)
+NO-FAME Order of precedence in Guatemala (0 page views a day)
+NO-WIKI Borș de burechiușe
+NO-FAME Makówki (23 page views a day)
+NO-FAME Paisley shawls (10 page views a day)
+NO-FAME Order of precedence in Poland (6 page views a day)
+NO-BELIEF Afghan (blanket) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Japanese sword mountings (the article mentions a myth or misconception 0 times)
+NO-FAME Galway shawl (18 page views a day)
+NO-WIKI Haapsalu shawl
+NO-TOPIC Marjabelle Young Stewart (a person)
+NO-FAME Order of precedence in Germany (16 page views a day)
+NO-WIKI Greek-style fish
+NO-FAME Chocolate ice cream (45 page views a day)
+NO-FAME Shoulder insignia (55 page views a day)
+NO-BELIEF Cocoa bean (the article mentions a myth or misconception 0 times)
+NO-FAME Asopao (15 page views a day)
+NO-BELIEF Cappelletti (the article mentions a myth or misconception 0 times)
+NO-BELIEF Order of precedence in China (the article mentions a myth or misconception 0 times)
+NO-FAME Gender differences in Japanese (42 page views a day)
+NO-WIKI Aguayo (cloth)
+NO-FAME Father (honorific) (6 page views a day)
+NO-WIKI Pavlovo Posad shawl
+NO-FAME Gambanteinn (10 page views a day)
+NO-FAME Apollo (candy) (8 page views a day)
+NO-FAME Types of cocoa beans (25 page views a day)
+NO-BELIEF Word of Wisdom (Latter Day Saints) (the article mentions a myth or misconception 0 times)
+NO-WIKI Bacalhau com todos
+NO-FAME Australian Aboriginal avoidance practices (44 page views a day)
+NO-BELIEF Rod of Asclepius (the article mentions a myth or misconception 0 times)
+NO-WIKI Clams oreganata
+NO-FAME Chocolate in savory cooking (13 page views a day)
+NO-FAME Cola de mono (39 page views a day)
+NO-BELIEF Swordstick (the article mentions a myth or misconception 0 times)
+NO-WIKI Bethmännchen
+NO-BELIEF Cocoa bean (the article mentions a myth or misconception 0 times)
+NO-WIKI Pernil
+NO-FAME Etiquette in Australia and New Zealand (7 page views a day)
+NO-BELIEF Sengol (the article mentions a myth or misconception 0 times)
+NO-FAME Cocoa bean fermentation (23 page views a day)
+NO-TOPIC Amy Vanderbilt (a person)
+NO-WIKI Clovamide
+NO-BELIEF Bread pudding (the article mentions a myth or misconception 0 times)
+NO-FAME Faroese shawl (8 page views a day)
+NO-FAME Orarion (17 page views a day)
+NO-WIKI Bread sauce
+NO-WIKI Melanger
+NO-FAME Judith Martin (58 page views a day)
+NO-WIKI Namelaka
+NO-WIKI Pestiños
+NO-WIKI Mary Killen
+NO-TOPIC Virginia Graham (English writer) (a person)
+NO-BELIEF Kutia (the article mentions a myth or misconception 0 times)
+NO-FAME Cookie Dough Bites (candy) (10 page views a day)
+NO-FAME Baked apple (30 page views a day)
+NO-FAME Bradley Smith Company (4 page views a day)
+NO-FAME Table manners in North America (6 page views a day)
+NO-FAME Agnolotti pavesi (6 page views a day)
+NO-TOPIC Myka Meier (a person)
+NO-BELIEF Chocolatier (the article mentions a myth or misconception 0 times)
+NO-FAME Hashachar Ha'ole (7 page views a day)
+NO-FAME Bisciola (8 page views a day)
+NO-BELIEF Kolach (bread) (the article mentions a myth or misconception 0 times)
+NO-FAME Fios de ovos (31 page views a day)
+NO-FAME Order of precedence in Sri Lanka (6 page views a day)
+NO-FAME Meat consumption among Sikhs (9 page views a day)
+NO-BELIEF Gammon (meat) (the article mentions a myth or misconception 0 times)
+NO-WIKI Hojuela
+NO-FAME Gender neutrality in languages with gendered third-person pronouns (54 page views a day)
+NO-FAME Trekking pole (22 page views a day)
+NO-FAME Gender neutrality in genderless languages (33 page views a day)
+NO-FAME Fève (38 page views a day)
+NO-FAME Order of precedence in Colombia (1 page views a day)
+NO-BELIEF Mx. (the article mentions a myth or misconception 0 times)
+NO-FAME Hard sauce (55 page views a day)
+NO-FAME Marshal's star (19 page views a day)
+NO-WIKI Krumkake
+NO-BELIEF Chicken and dumplings (the article mentions a myth or misconception 0 times)
+NO-WIKI Paciencia (cookie)
+NO-WIKI Order of precedence in Bangladesh
+NO-FAME Order of precedence in Scotland (11 page views a day)
+NO-WIKI Agnolini
+NO-TOPIC Lillian Eichler Watson (a person)
+NO-BELIEF Flail (weapon) (the article mentions a myth or misconception 0 times)
+NO-FAME Chocolate gravy (23 page views a day)
+NO-FAME Food for the gods (16 page views a day)
+NO-WIKI Dumpra
+NO-WIKI Rampur chaddar
+NO-FAME Hamonado (16 page views a day)
+NO-WIKI Lliklla
+NO-BELIEF Kapu (Hawaiian culture) (the article mentions a myth or misconception 0 times)
+NO-WIKI Margna
+NO-WIKI Club des Croqueurs de Chocolat
+NO-FAME Flavor cocoa (4 page views a day)
+NO-FAME Order of precedence in Turkey (3 page views a day)
+NO-FAME Social conduct in Ghana (1 page views a day)
+NO-FAME Gender neutrality in Portuguese (7 page views a day)
+NO-FAME Nacional (cocoa bean) (9 page views a day)
+NO-BELIEF Stola (the article mentions a myth or misconception 0 times)
+NO-BELIEF Unclean animal (the article mentions a myth or misconception 1 times)
+NO-WIKI Alasho
+NO-FAME Geoffroy IV de la Tour Landry (3 page views a day)
+NO-FAME Hangikjöt (25 page views a day)
+NO-FAME Tablion (11 page views a day)
+NO-WIKI Push Pop
+NO-FAME Precedence among European monarchies (24 page views a day)
+NO-FAME Etiquette in Africa (3 page views a day)
+NO-WIKI Marzipan pig
+NO-WIKI 1938 South Jordan train-bus collision
+NO-WIKI Chocolate fountain
+NO-WIKI Klappertaart
+NO-FAME Order of precedence in Brazil (3 page views a day)
+NO-WIKI Order of precedence in Switzerland
+NO-WIKI Palla (garment)
+NO-BELIEF Lamprey pie (the article mentions a myth or misconception 0 times)
+NO-FAME Chocolate crinkle (28 page views a day)
+NO-WIKI Order of precedence in the European Union
+NO-FAME Bizcochito (36 page views a day)
+NO-WIKI Lohepfhe
+NO-FAME Chocolate spread (42 page views a day)
+NO-FAME Cocoa-free chocolate alternative (21 page views a day)
+NO-WIKI Bolo de mel
+NO-WIKI Chocolate bullets
+NO-TOPIC Hermine de Clermont-Tonnerre (a person)
+NO-BELIEF Hot chocolate (the article mentions a myth or misconception 0 times)
+NO-FAME Kuswar (9 page views a day)
+NO-WIKI Almond present
+NO-FAME Order of precedence in Albania (2 page views a day)
+NO-FAME Order of precedence in Malta (0 page views a day)
+NO-FAME Taoist diet (19 page views a day)
+NO-FAME Lengua estofado (8 page views a day)
+NO-FAME Scout staff (8 page views a day)
+NO-FAME Florence Hartley (2 page views a day)
+NO-FAME Order of precedence in Denmark (3 page views a day)
+NO-WIKI Chocolate with rice
+NO-WIKI Baby Bottle Pop
+NO-BELIEF Linzertorte (the article mentions a myth or misconception 1 times)
+NO-WIKI Order of precedence in Romania
+NO-BELIEF Gingerbread house (the article mentions a myth or misconception 1 times)
+NO-BELIEF Shahtoosh (the article mentions a myth or misconception 0 times)
+NO-FAME Joulutorttu (42 page views a day)
+NO-WIKI Filhó
+NO-WIKI Loramhoushü
+NO-FAME Etiquette in Pakistan (6 page views a day)
+NO-FAME Longyi (45 page views a day)
+NO-WIKI Gupti
+NO-FAME Bulk cocoa (2 page views a day)
+NO-FAME Borgoña (drink) (5 page views a day)
+NO-FAME Grand cru (food and drink) (10 page views a day)
+NO-FAME Mexican tea culture (12 page views a day)
+NO-FAME Berner Honiglebkuchen (7 page views a day)
+NO-FAME Antwerp hands (35 page views a day)
+NO-BELIEF Flaki (the article mentions a myth or misconception 0 times)
+NO-WIKI Cavallucci
+NO-BELIEF Melomakarono (the article mentions a myth or misconception 0 times)
+NO-BELIEF Order of precedence in England and Wales (the article mentions a myth or misconception 0 times)
+NO-BELIEF Nut roast (the article mentions a myth or misconception 0 times)
+NO-BELIEF Swagger stick (the article mentions a myth or misconception 0 times)
+NO-WIKI Dumdyam
+NO-WIKI Moravian spice cookies
+NO-FAME Astro Pops (18 page views a day)
+NO-BELIEF Scapular (the article mentions a myth or misconception 0 times)
+NO-FAME Sword of state (19 page views a day)
+NO-BELIEF Taarof (the article mentions a myth or misconception 0 times)
+NO-FAME Česnica (12 page views a day)
+NO-FAME Oatmeal ball (33 page views a day)
+NO-WIKI Lampet
+NO-WIKI Pan de Cádiz
+NO-FAME Peggy Post (5 page views a day)
+NO-FAME Latine (34 page views a day)
+NO-BELIEF Shawl (the article mentions a myth or misconception 0 times)
+NO-FAME Bugia (candlestick) (4 page views a day)
+NO-FAME Sampot chang samluy (5 page views a day)
+NO-WIKI Bremer Klaben
+NO-BELIEF Diet in Sikhism (the article mentions a myth or misconception 0 times)
+NO-FAME Sompot chong kben (21 page views a day)
+NO-WIKI Kanelstenger
+NO-FAME Gender neutrality in English (19 page views a day)
+NO-FAME Customs and etiquette in Indian dining (19 page views a day)
+NO-FAME Gender marking in job titles (19 page views a day)
+NO-TOPIC Daniel Post Senning (a person)
+NO-BELIEF Achappam (the article mentions a myth or misconception 0 times)
+NO-BELIEF Couverture chocolate (the article mentions a myth or misconception 0 times)
+NO-WIKI Arroz gordo
+NO-WIKI Carne de vinha d'alhos
+NO-BELIEF Was-sceptre (the article mentions a myth or misconception 0 times)
+NO-WIKI Canelazo
+PENDING 0.592 Staff of Moses
+PENDING 0.621 Haggis
+PENDING 0.597 Gumbo
+PENDING 0.636 Tallit
+PENDING 0.667 Lutefisk
+PENDING 0.584 Indrid Cold
+DROP 0.703 Mothman (new candidate)
+PENDING 0.610 Chupacabra
+PENDING 0.641 Pan de muerto
+PENDING 0.604 Die Glocke (conspiracy theory)
+PENDING 0.656 Sbai
+PENDING 0.648 Kashmir shawl
+PENDING 0.623 Curse of Tippecanoe
+PENDING 0.622 Dulce Base
+DROP 0.700 Borscht (new candidate)
+DROP 0.705 Caduceus (new candidate)
+PENDING 0.617 Pavlova
+PENDING 0.581 Hanako-san
+PENDING 0.608 Conching
+DROP 0.718 Lefse (new candidate)
+PENDING 0.580 Chestnut
+DROP 0.728 Chocolate (new candidate)
+candidates 458, resolved with a real story 22, added 0, waiting for a question 600, bank size 173
