@@ -1,16 +1,16 @@
-KEEP 0.577 Gas duster ~ Deodorant
-KEEP 0.550 Jumping the broom ~ Piggly Wiggly
-KEEP 0.530 Hybrid vehicle ~ Carbon footprint
-KEEP 0.564 Poisoned candy myths ~ Corn flakes
-KEEP 0.576 Sazerac ~ Absinthe
-KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
-KEEP 0.481 Paul is dead ~ 10
+KEEP 0.588 Polygraph ~ Pedometer
+KEEP 0.556 Chain letter ~ Break (work)
 KEEP 0.590 Hydrox ~ Bottled water
-KEEP 0.610 Pencil ~ Crayola
-DROP 0.629 Ring finger ~ Diamond Engagement Ring
-DROP 0.634 Bad breath ~ Deodorant
-KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
-KEEP 0.578 Mozart effect ~ Cocktail party effect
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-KEEP 0.588 High five ~ Cocktail party effect
-kept 13 of 15 (limit 3, threshold 0.62)
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+DROP 0.654 Crop circle ~ Corn flakes
+KEEP 0.565 Pop Rocks ~ Diet soda
+DROP 0.627 Infant formula ~ Got Milk?
+DROP 0.686 Break a leg ~ Break (work)
+KEEP 0.430 Salem witch trials ~ Monopoly (game)
+KEEP 0.614 Paleolithic diet ~ Organic food
+KEEP 0.561 Glasses ~ 8 Glasses Water
+KEEP 0.563 Mischief Night ~ Cinco de Mayo
+KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
+KEEP 0.442 Great Wall of China ~ Carbon footprint
+KEEP 0.442 Roswell incident ~ Cinco de Mayo
+kept 11 of 15 (limit 3, threshold 0.62)
