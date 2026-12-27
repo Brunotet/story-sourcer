@@ -1,16 +1,16 @@
-KEEP 0.588 Polygraph ~ Pedometer
-KEEP 0.556 Chain letter ~ Break (work)
-KEEP 0.590 Hydrox ~ Bottled water
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-DROP 0.654 Crop circle ~ Corn flakes
-KEEP 0.565 Pop Rocks ~ Diet soda
-DROP 0.627 Infant formula ~ Got Milk?
-DROP 0.686 Break a leg ~ Break (work)
+KEEP 0.501 Ghost ~ Easter Bunny
+KEEP 0.557 Friday the 13th ~ Daylight saving time
 KEEP 0.430 Salem witch trials ~ Monopoly (game)
-KEEP 0.614 Paleolithic diet ~ Organic food
-KEEP 0.561 Glasses ~ 8 Glasses Water
-KEEP 0.563 Mischief Night ~ Cinco de Mayo
-KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
-KEEP 0.442 Great Wall of China ~ Carbon footprint
-KEEP 0.442 Roswell incident ~ Cinco de Mayo
-kept 11 of 15 (limit 3, threshold 0.62)
+DROP 0.628 Vitamin C ~ Orange juice
+KEEP 0.525 Ouija ~ Deodorant
+KEEP 0.580 Rabbit's foot ~ Easter Bunny
+DROP 0.686 Break a leg ~ Break (work)
+KEEP 0.588 Polygraph ~ Pedometer
+KEEP 0.588 High five ~ Cocktail party effect
+KEEP 0.599 Halloween ~ Cinco de Mayo
+KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+KEEP 0.580 Pavlova ~ Calorie
+KEEP 0.479 Bigfoot ~ Piggly Wiggly
+KEEP 0.565 Toothpaste ~ Gillette
+kept 12 of 15 (limit 3, threshold 0.62)
