@@ -1,16 +1,16 @@
-KEEP 0.611 Vitamin D ~ Calorie
-KEEP 0.502 Videotelephony ~ Consumerism
-KEEP 0.530 Hybrid vehicle ~ Carbon footprint
 KEEP 0.549 Outlet store ~ Black Friday (shopping)
+KEEP 0.566 Guinness ~ Red Bull
+KEEP 0.550 Jumping the broom ~ Piggly Wiggly
+DROP 0.656 Christmas tree ~ Christmas lights
+KEEP 0.571 Black-eyed pea ~ Carrot
+KEEP 0.484 Horned helmet ~ Dress code
+KEEP 0.580 Rabbit's foot ~ Easter Bunny
+KEEP 0.536 Gumbo ~ Cinco de Mayo
+KEEP 0.553 Gendered associations of pink and blue ~ Dress code
+KEEP 0.505 Password manager ~ Pepsodent
 KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.491 Black cat ~ Ghost
-KEEP 0.586 Let them eat cake ~ Breakfast importance
-KEEP 0.517 Bigfoot ~ Ghost
-KEEP 0.524 Goldfish ~ Bottled water
-KEEP 0.601 Black pepper ~ Carrot
-KEEP 0.569 Fortune cookie ~ Breakfast importance
-DROP 0.664 Christmas stocking ~ Santa Claus
-KEEP 0.469 Bermuda Triangle ~ Cinco de Mayo
-KEEP 0.563 Birthday cake ~ Gelatin desserts
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-kept 14 of 15 (limit 3, threshold 0.62)
+KEEP 0.509 Napoleon complex ~ Santa Claus
+KEEP 0.537 Jinx ~ Piggly Wiggly
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.580 Pixel ~ Crayola
+kept 13 of 15 (limit 3, threshold 0.62)
