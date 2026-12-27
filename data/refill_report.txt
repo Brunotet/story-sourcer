@@ -1,202 +1,331 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, archimedes, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, wishbone (tv series), youtube, zoom (software)
-NO-STORY Sugar (0 markers)
-NO-FAME Multivitamin (51 page views a day)
-NO-FAME Diet soft drink (45 page views a day)
-NO-BELIEF Joint cracking (the article mentions a myth or misconception 1 times)
-SKIP-DUP-CANON Shaving
-NO-WIKI Eight glasses water
-NO-WIKI Cold shower
-NO-BELIEF Smoothie (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Protein supplement
-SKIP-DUP-CANON Detoxification (alternative medicine)
-SKIP-DUP-TITLE Organic food
-NO-FAME Low-fat diet (16 page views a day)
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-SKIP-DUP-TITLE Vitamin C
-SKIP-DUP-CANON Influenza vaccine
-NO-BELIEF Hand sanitizer (the article mentions a myth or misconception 1 times)
-NO-BELIEF Air purifier (the article mentions a myth or misconception 1 times)
-NO-WIKI Probiotic yogurt
-NO-BELIEF Massage (the article mentions a myth or misconception 1 times)
-NO-BELIEF Essential oil (the article mentions a myth or misconception 0 times)
-NO-BELIEF Massage (the article mentions a myth or misconception 1 times)
-NO-FAME Standing desk (35 page views a day)
-SKIP-DUP-CANON Glasses
-SKIP-DUP-TITLE Coffee
-NO-BELIEF Tea (the article mentions a myth or misconception 1 times)
-NO-BELIEF Juice (the article mentions a myth or misconception 0 times)
-NO-BELIEF Coconut water (the article mentions a myth or misconception 1 times)
-NO-FAME Cold brew (8 page views a day)
-NO-TOPIC Honey (page is not a brand, product or belief)
-SKIP-DUP-TITLE Kombucha
-NO-FAME Morning Coffee (song) (3 page views a day)
-NO-WIKI Multitasking
-NO-BELIEF Power nap (the article mentions a myth or misconception 0 times)
-NO-WIKI Open office
-NO-WIKI Inbox zero
-NO-BELIEF Minutes (the article mentions a myth or misconception 0 times)
-NO-FAME Team building (31 page views a day)
-SKIP-DUP-CANON Remote work
-NO-FAME Casual Friday (The Office) (30 page views a day)
-SKIP-DUP-TITLE Brainstorming
-NO-BELIEF Goal setting (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Timeblocking
-NO-BELIEF Pomodoro Technique (the article mentions a myth or misconception 0 times)
-NO-WIKI Water cooler chat
-NO-WIKI Office birthday cake
-NO-WIKI Friday feeling
-NO-FAME Break (work) (23 page views a day)
-NO-BELIEF Alarm clock (the article mentions a myth or misconception 0 times)
-NO-WIKI Office plants
-NO-BELIEF Dress code (the article mentions a myth or misconception 0 times)
-NO-WIKI Office thermostat
-SKIP-DUP-TITLE Coffee break
-NO-WIKI Email etiquette
-NO-WIKI Standing meetings
-NO-WIKI Daily stand‑up
-NO-WIKI Office snacks
-NO-WIKI Flexible hours
-NO-WIKI Quiet hour
-NO-WIKI Team lunch
-NO-BELIEF Work–life balance (the article mentions a myth or misconception 0 times)
-NO-BELIEF Bluetooth (the article mentions a myth or misconception 1 times)
-NO-BELIEF Cloud storage (the article mentions a myth or misconception 1 times)
-NO-BELIEF Streaming media (the article mentions a myth or misconception 0 times)
-NO-WIKI Auto‑updates
-NO-BELIEF Dark mode (the article mentions a myth or misconception 0 times)
-NO-BELIEF Emoji (the article mentions a myth or misconception 1 times)
-NO-FAME Selfie stick (24 page views a day)
-NO-BELIEF Airplane mode (the article mentions a myth or misconception 0 times)
-NO-BELIEF Touchscreen (the article mentions a myth or misconception 1 times)
-NO-BELIEF Virtual assistant (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Smartwatch
-SKIP-DUP-CANON USB flash drive
-NO-WIKI Bluetooth earbuds
-NO-WIKI NFC payment
-NO-BELIEF CAPTCHA (the article mentions a myth or misconception 0 times)
-NO-BELIEF Email filtering (the article mentions a myth or misconception 0 times)
-NO-BELIEF Cloud computing (the article mentions a myth or misconception 1 times)
-NO-WIKI Streaming binge
-NO-WIKI Social media detox
-NO-BELIEF Clickbait (the article mentions a myth or misconception 0 times)
-NO-WIKI Algorithm bias
-NO-FAME Data plan (2 page views a day)
-NO-WIKI Battery saver
-NO-BELIEF Home automation (the article mentions a myth or misconception 1 times)
-NO-BELIEF E-reader (the article mentions a myth or misconception 0 times)
-SKIP-DUP-TITLE Breakfast cereal
-NO-BELIEF Sunscreen (the article mentions a myth or misconception 0 times)
-NO-BELIEF Fast food (the article mentions a myth or misconception 0 times)
-NO-WIKI Gym membership
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Low-fat food
-NO-FAME Carbohydrate loading (30 page views a day)
-NO-BELIEF Sneakers (the article mentions a myth or misconception 0 times)
-NO-BELIEF Reactive hypoglycemia (the article mentions a myth or misconception 0 times)
-NO-WIKI Weekend brunch
-NO-FAME Travel insurance (24 page views a day)
-NO-WIKI Souvenir magnet
-NO-WIKI Airplane seat recline
-NO-WIKI Hotel minibar
-NO-WIKI Theme park fast pass
-NO-BELIEF Bungee jumping (the article mentions a myth or misconception 0 times)
-NO-WIKI Video game loot box
-NO-WIKI Board game night
-NO-BELIEF Puzzle (the article mentions a myth or misconception 0 times)
-NO-WIKI Gym selfie
-NO-WIKI Nighttime snack
-NO-FAME Air freshener (58 page views a day)
-SKIP-DUP-CANON Christmas lights
-NO-BELIEF Television (the article mentions a myth or misconception 0 times)
-NO-FAME Hand dryer (14 page views a day)
-NO-FAME Filing cabinet (38 page views a day)
-NO-BELIEF The Elf on the Shelf (the article mentions a myth or misconception 1 times)
-NO-BELIEF Remote control (the article mentions a myth or misconception 0 times)
-NO-FAME Ready-to-assemble furniture (29 page views a day)
-NO-BELIEF Charleston Chew (the article mentions a myth or misconception 0 times)
-NO-FAME Earplug (43 page views a day)
-NO-FAME Mitchum (16 page views a day)
-NO-BELIEF Saba (island) (the article mentions a myth or misconception 0 times)
-NO-FAME Formula 409 (25 page views a day)
-NO-BELIEF Turkish delight (the article mentions a myth or misconception 1 times)
-NO-FAME Sani Flush (8 page views a day)
-NO-FAME Whole30 (11 page views a day)
-NO-FAME Barbasol (33 page views a day)
-NO-BELIEF Dragon's beard candy (the article mentions a myth or misconception 1 times)
-NO-BELIEF Inhalant (the article mentions a myth or misconception 1 times)
-NO-FAME Endust (5 page views a day)
-NO-FAME Activated charcoal cleanse (13 page views a day)
-NO-FAME Dressing table (27 page views a day)
-NO-FAME King of Shaves (6 page views a day)
-NO-FAME Hai Karate (59 page views a day)
-NO-TOPIC Chunky (Bruno Mars song) (page is not a brand, product or belief)
-NO-BELIEF Terry's Chocolate Orange (the article mentions a myth or misconception 0 times)
-NO-BELIEF SweeTarts (the article mentions a myth or misconception 0 times)
-NO-FAME Office chair (51 page views a day)
-NO-BELIEF Mac Tonight (the article mentions a myth or misconception 0 times)
-NO-FAME Impulse (body mist) (15 page views a day)
-NO-BELIEF Nectar (loyalty card) (the article mentions a myth or misconception 0 times)
-NO-BELIEF McDonald's Monopoly (the article mentions a myth or misconception 1 times)
-NO-FAME Ecover (20 page views a day)
-NO-FAME Hay diet (41 page views a day)
-NO-FAME Canopy bed (58 page views a day)
-NO-BELIEF Yoga nidra (the article mentions a myth or misconception 0 times)
-NO-FAME Colon cleansing (57 page views a day)
-NO-FAME Pussy (energy drink) (46 page views a day)
-NO-FAME Liquid X (2 page views a day)
-NO-FAME Wine rack (4 page views a day)
-NO-FAME Vampiro (cocktail) (27 page views a day)
-NO-FAME International No Diet Day (2 page views a day)
-NO-BELIEF Easter egg (media) (the article mentions a myth or misconception 1 times)
-NO-BELIEF The Noid (the article mentions a myth or misconception 1 times)
-NO-FAME Shower gel (42 page views a day)
-NO-BELIEF Credit card (the article mentions a myth or misconception 0 times)
-NO-FAME Vault (drink) (52 page views a day)
-NO-FAME Aqua Velva (43 page views a day)
-NO-FAME Share a Coke (38 page views a day)
-NO-BELIEF Gin and tonic (the article mentions a myth or misconception 0 times)
-NO-FAME Scouring powder (14 page views a day)
-NO-BELIEF B-52 (cocktail) (the article mentions a myth or misconception 0 times)
-NO-FAME Playpen (18 page views a day)
-NO-FAME Baby sling (26 page views a day)
-NO-FAME Hype Energy Drinks (10 page views a day)
-NO-FAME Blue Hawaii (cocktail) (59 page views a day)
-NO-FAME Pie safe (30 page views a day)
-NO-BELIEF Muff (handwarmer) (the article mentions a myth or misconception 0 times)
-NO-FAME Flextime (24 page views a day)
-NO-FAME Money clip (18 page views a day)
-NO-FAME Life Alert Emergency Response (22 page views a day)
-NO-FAME Floodlight (45 page views a day)
-NO-FAME Lil-lets (3 page views a day)
-NO-FAME Ban on caffeinated alcoholic drinks in the United States (38 page views a day)
-NO-BELIEF Santa suit (the article mentions a myth or misconception 0 times)
-NO-BELIEF Squash (drink) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Porridge (the article mentions a myth or misconception 0 times)
-NO-BELIEF Vimto (the article mentions a myth or misconception 0 times)
-NO-FAME Demon Energy (4 page views a day)
-NO-FAME Spic and Span (34 page views a day)
-NO-FAME Daz (detergent) (12 page views a day)
-NO-BELIEF Krating Daeng (the article mentions a myth or misconception 1 times)
-NO-FAME Ambronite (1 page views a day)
-NO-BELIEF Caramac (the article mentions a myth or misconception 0 times)
-NO-FAME BaByliss (27 page views a day)
-NO-FAME Semtex (drink) (8 page views a day)
-NO-BELIEF Christmas pyramid (the article mentions a myth or misconception 1 times)
-NO-FAME G Fuel (50 page views a day)
-NO-FAME Medical glove (28 page views a day)
-NO-FAME Proraso (18 page views a day)
-NO-FAME Noom (31 page views a day)
-DROP 0.709 Energy drink (history/bank)
-KEEP 0.512 Password manager
-KEEP 0.665 Password strength
-KEEP 0.574 Influencer marketing
-KEEP 0.581 Videotelephony
-DROP 0.802 Seat belt (history/bank)
-DROP 0.822 Sports drink (history/bank)
-KEEP 0.637 Pavlova
-DROP 0.727 Gas stove (history/bank)
-KEEP 0.670 Pan de muerto
-DROP 0.702 Wreath (history/bank)
-KEEP 0.635 Lutefisk
-KEEP 0.637 Gumbo
-candidates 200, resolved with a real story 13, added 8, waiting for a question 596, bank size 181
+removed from bank: airline meal, archimedes, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chewing gum, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, glucosamine, grandparents' day, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, persil, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine, wishbone (tv series)
+wiki lists: 6 pages, 440 entries, 0 fresh candidate titles
+wiki categories: 14 seeds, 70 categories read, 327 fresh candidate titles
+NO-BELIEF Engraving (the article mentions a myth or misconception 1 times)
+NO-FAME Choice (credit card) (4 page views a day)
+NO-FAME Dubins path (28 page views a day)
+NO-WIKI Ajouré
+NO-WIKI Taxation Act 1784
+NO-WIKI Meeza
+NO-FAME Wow Philippines (5 page views a day)
+NO-FAME Jewelry wire (5 page views a day)
+NO-BELIEF Frequent-flyer program (the article mentions a myth or misconception 0 times)
+NO-FAME Prong setting (8 page views a day)
+NO-FAME Billing descriptor (5 page views a day)
+NO-BELIEF Nicole Kidman AMC Theatres commercial (the article mentions a myth or misconception 0 times)
+NO-FAME Credit limit (9 page views a day)
+NO-FAME Europay International (18 page views a day)
+NO-FAME Luckenbooth brooch (26 page views a day)
+NO-WIKI John & Paul & Ringo & George
+NO-FAME Reactive planning (2 page views a day)
+NO-FAME HSBC Finance (25 page views a day)
+NO-FAME Diet for a Small Planet (18 page views a day)
+NO-FAME Prong setting (8 page views a day)
+NO-FAME The Shangri-La Diet (4 page views a day)
+NO-FAME Handmade jewelry (4 page views a day)
+NO-BELIEF Vitreous enamel (the article mentions a myth or misconception 1 times)
+NO-TOPIC New York Stories (page is not a brand, product or belief)
+NO-FAME Dopping cement (2 page views a day)
+NO-FAME Stonesetting (14 page views a day)
+NO-WIKI Jewelry model
+NO-FAME Partial-order planning (4 page views a day)
+NO-FAME Centrifugal casting (silversmithing) (2 page views a day)
+NO-WIKI Samsung Galaxy Card
+NO-FAME Probabilistic roadmap (12 page views a day)
+NO-FAME Graphplan (4 page views a day)
+NO-FAME Gerbang Pembayaran Nasional (9 page views a day)
+NO-FAME Credit card balance transfer (6 page views a day)
+NO-FAME Motion planning (34 page views a day)
+NO-BELIEF Credit card imprinter (the article mentions a myth or misconception 0 times)
+NO-FAME Multi-agent planning (3 page views a day)
+NO-WIKI Judy Rudoe
+NO-FAME QLess (2 page views a day)
+NO-FAME Get Your Sexy Back (1 page views a day)
+NO-BELIEF Lost-wax casting (the article mentions a myth or misconception 1 times)
+NO-BELIEF Aseem Malhotra (the article mentions a myth or misconception 0 times)
+NO-FAME The 10% Solution for a Healthy Life (3 page views a day)
+NO-FAME PayMate (2 page views a day)
+NO-FAME The Pursuit of Pleasure (0 page views a day)
+NO-BELIEF Schedule (the article mentions a myth or misconception 0 times)
+NO-FAME Jack Ogden (jewellery historian) (5 page views a day)
+NO-FAME Spot reduction (15 page views a day)
+NO-FAME AfriGO (2 page views a day)
+NO-FAME Jaywan (8 page views a day)
+NO-BELIEF Synchrony Financial (the article mentions a myth or misconception 0 times)
+NO-FAME Stanford Research Institute Problem Solver (16 page views a day)
+NO-FAME Controlled payment number (7 page views a day)
+NO-BELIEF J.P. Morgan Reserve Card (the article mentions a myth or misconception 0 times)
+NO-WIKI Safed chalwan
+NO-TOPIC Sarah Rose (a person)
+NO-FAME Secure Electronic Transaction (4 page views a day)
+NO-BELIEF Arby's (the article mentions a myth or misconception 0 times)
+NO-BELIEF Timeboxing (the article mentions a myth or misconception 0 times)
+NO-FAME Chaser's pitch (6 page views a day)
+NO-FAME Grace period (27 page views a day)
+NO-WIKI Troy (card scheme)
+NO-FAME Aven (company) (18 page views a day)
+NO-WIKI Siladium
+NO-FAME The 8-Week Cholesterol Cure (1 page views a day)
+NO-FAME Card-not-present transaction (9 page views a day)
+NO-FAME Carte Bleue (17 page views a day)
+NO-FAME Credit card debt (13 page views a day)
+NO-WIKI Cut (gems)
+NO-FAME Course of Action Display and Evaluation Tool (1 page views a day)
+NO-FAME JADE (planning system) (4 page views a day)
+NO-TOPIC John Perry (philosopher) (page is not a brand, product or belief)
+NO-WIKI Surgeon's knot
+NO-FAME BC Card (9 page views a day)
+NO-WIKI Fixed Acquirer Network Fee
+NO-WIKI SBI Card
+NO-FAME Tuku-Osan (1 page views a day)
+NO-BELIEF Apple Card (the article mentions a myth or misconception 0 times)
+NO-BELIEF Intelligent agent (the article mentions a myth or misconception 0 times)
+NO-FAME Verifi (4 page views a day)
+NO-FAME Action language (6 page views a day)
+NO-FAME The Weight-Loss Cure "They" Don't Want You to Know About (10 page views a day)
+NO-FAME Robert Bruce (trader) (3 page views a day)
+NO-WIKI Grindstone (time-tracking software)
+NO-FAME Goofing off (13 page views a day)
+NO-FAME Sussman anomaly (4 page views a day)
+NO-BELIEF Card security code (the article mentions a myth or misconception 0 times)
+NO-BELIEF Škoda Auto (the article mentions a myth or misconception 0 times)
+NO-FAME Diana Scarisbrick (2 page views a day)
+NO-FAME Metal casting (50 page views a day)
+NO-WIKI Diamantaire
+NO-FAME Set Yourself Free (5 page views a day)
+NO-FAME Dynamic Analysis and Replanning Tool (8 page views a day)
+NO-WIKI Shrink Yourself
+NO-FAME Tea lead (8 page views a day)
+NO-TOPIC Samuel Cleland Davidson (a person)
+NO-FAME The Biggest Loser (42 page views a day)
+NO-FAME Corporate travel management (5 page views a day)
+NO-BELIEF Art Deco (the article mentions a myth or misconception 1 times)
+NO-FAME Friendly fraud (11 page views a day)
+NO-WIKI Scaif
+NO-FAME CEITON (0 page views a day)
+NO-FAME Andrew Kahr (2 page views a day)
+NO-BELIEF Cartier (brand) (the article mentions a myth or misconception 0 times)
+NO-WIKI Quick Response Engine
+NO-FAME Bankcard (15 page views a day)
+NO-WIKI Parfilage
+NO-FAME Time trouble (12 page views a day)
+NO-FAME Four Corners Model for Payment Security (5 page views a day)
+NO-FAME Access (credit card) (19 page views a day)
+NO-BELIEF New Coke (the article mentions a myth or misconception 0 times)
+NO-FAME Lubomyr Kuzmak (0 page views a day)
+NO-BELIEF Centurion Card (the article mentions a myth or misconception 1 times)
+NO-FAME Exceeding the UK, catching the USA (10 page views a day)
+NO-FAME Naranja X (7 page views a day)
+NO-WIKI Kisan Credit Card
+NO-FAME Aspiration therapy (0 page views a day)
+NO-FAME ActivTrak (7 page views a day)
+NO-FAME National Weight Control Registry (5 page views a day)
+NO-FAME Israel Credit Cards (29 page views a day)
+NO-FAME Laser engraving (24 page views a day)
+NO-FAME Affinity credit card (3 page views a day)
+NO-FAME Hang Seng Credit Card Ltd v Tsang Nga Lee (0 page views a day)
+NO-FAME Management of obesity (16 page views a day)
+NO-TOPIC William Shell (a person)
+NO-BELIEF Behavior tree (artificial intelligence, robotics and control) (the article mentions a myth or misconception 0 times)
+NO-WIKI TSheets
+NO-WIKI MCVE
+NO-FAME Nines (notation) (13 page views a day)
+NO-BELIEF Payment terminal (the article mentions a myth or misconception 0 times)
+NO-BELIEF Hallmark (the article mentions a myth or misconception 0 times)
+NO-WIKI Qualified Security Assessor
+NO-WIKI Time-tracking software
+NO-FAME Jewellery Design and Management International School (0 page views a day)
+NO-WIKI Earwire
+NO-FAME Zolotaya Korona (5 page views a day)
+NO-BELIEF National Common Mobility Card (the article mentions a myth or misconception 1 times)
+NO-FAME Shrimp on the barbie (49 page views a day)
+NO-WIKI Feefighters
+NO-FAME Firestain (2 page views a day)
+NO-FAME Task analysis environment modeling simulation (1 page views a day)
+NO-BELIEF Thaai Kizhavi (the article mentions a myth or misconception 0 times)
+NO-FAME Fretwork (18 page views a day)
+NO-WIKI Dispute (payment card)
+NO-WIKI Elo (card association)
+NO-FAME Skinny Bitch (20 page views a day)
+NO-FAME Tarakasi (7 page views a day)
+NO-FAME Process ontology (13 page views a day)
+NO-FAME Love the Philippines (13 page views a day)
+NO-WIKI Sinking (metalworking)
+NO-FAME Satplan (3 page views a day)
+NO-FAME Hell's Kitchen: The Game (33 page views a day)
+NO-BELIEF Atkins diet (the article mentions a myth or misconception 0 times)
+NO-WIKI Gajraj Singh Thapa
+NO-FAME Credit card interest (18 page views a day)
+NO-FAME Sugary drink tax (49 page views a day)
+NO-FAME Credit Saison (24 page views a day)
+NO-WIKI International Conference on Automated Planning and Scheduling
+NO-FAME Christian diet programs (11 page views a day)
+NO-WIKI Qi Card
+NO-FAME Be Brave Like Ukraine (4 page views a day)
+NO-BELIEF Discover Financial (the article mentions a myth or misconception 0 times)
+NO-WIKI Universal Air Travel Plan
+NO-FAME Credit card kiting (5 page views a day)
+NO-BELIEF Repoussé and chasing (the article mentions a myth or misconception 0 times)
+NO-FAME Diet for a New America (30 page views a day)
+NO-FAME Boys are stupid, throw rocks at them! controversy (45 page views a day)
+NO-FAME Ukraine NOW (2 page views a day)
+NO-FAME Planning Domain Definition Language (34 page views a day)
+NO-FAME Cleaning card (0 page views a day)
+NO-FAME Wireless identity theft (3 page views a day)
+NO-FAME Card transaction data (1 page views a day)
+NO-WIKI Stoner Sloth
+NO-WIKI Priority Pass
+NO-FAME Offshore credit card (0 page views a day)
+NO-FAME Fuel card (6 page views a day)
+NO-FAME European Payments Initiative (41 page views a day)
+NO-FAME Weight management (24 page views a day)
+NO-WIKI Callaïs
+NO-FAME Planner (programming language) (10 page views a day)
+NO-WIKI Tick (software)
+NO-FAME Credit CARD Act of 2009 (25 page views a day)
+NO-FAME Hierarchical task network (19 page views a day)
+NO-FAME Life's Good (19 page views a day)
+NO-BELIEF Gravity Payments (the article mentions a myth or misconception 0 times)
+NO-BELIEF UnionPay (the article mentions a myth or misconception 0 times)
+NO-WIKI Peg wood
+NO-FAME LifeMD (15 page views a day)
+NO-FAME Rail Travel Card (1 page views a day)
+NO-FAME Wishful Drinking (50 page views a day)
+NO-FAME Eurocard (credit card) (15 page views a day)
+NO-WIKI Foilbacks
+NO-STORY Pith (0 markers)
+NO-BELIEF Yamadonga (the article mentions a myth or misconception 1 times)
+NO-FAME PayPak (7 page views a day)
+NO-WIKI Jagertee
+NO-FAME Pebble motion problems (1 page views a day)
+NO-FAME Interchange fee (25 page views a day)
+NO-FAME Smiley v. Citibank (South Dakota), N. A. (2 page views a day)
+NO-TOPIC Charles D'Angelo (a person)
+NO-BELIEF Carpe diem (the article mentions a myth or misconception 0 times)
+NO-FAME Thewa (7 page views a day)
+NO-WIKI Silver Filigree of Karimnagar
+NO-FAME Fat removal procedures (22 page views a day)
+NO-FAME Cairngorm quartz (19 page views a day)
+NO-FAME Basse-taille (9 page views a day)
+NO-FAME Slip-Slop-Slap (18 page views a day)
+NO-FAME Tibetan silver (8 page views a day)
+NO-FAME Along Came Daffy (12 page views a day)
+NO-FAME Christian diet programs (11 page views a day)
+NO-FAME State-space planning (1 page views a day)
+NO-WIKI NexG PrePaid
+NO-FAME Pilipinas Kay Ganda (5 page views a day)
+NO-WIKI Tardiness (scheduling)
+NO-WIKI Gotham (film)
+NO-FAME Card scheme (19 page views a day)
+NO-WIKI Ancient Egyptian flint jewelry
+NO-FAME Not happy, Jan! (13 page views a day)
+NO-BELIEF Bilt Rewards (the article mentions a myth or misconception 0 times)
+NO-FAME Automated planning and scheduling (35 page views a day)
+NO-FAME Home Capital Group (9 page views a day)
+NO-FAME Eat This, Not That (6 page views a day)
+NO-FAME Tumble finishing (20 page views a day)
+NO-FAME Verifone (47 page views a day)
+NO-FAME Life. Be in it. (7 page views a day)
+NO-BELIEF New Coke (the article mentions a myth or misconception 0 times)
+NO-TOPIC The Pink Panther (1963 film) (page is not a brand, product or belief)
+NO-FAME Payments as a service (5 page views a day)
+NO-FAME Employee scheduling software (3 page views a day)
+NO-WIKI Piercing saw
+NO-FAME Cupellation (39 page views a day)
+NO-FAME The Beck Diet Solution (1 page views a day)
+NO-FAME Ohio v. American Express Co. (5 page views a day)
+NO-FAME Barclaycard (51 page views a day)
+NO-FAME OnePulse (2 page views a day)
+NO-FAME Gustav III of Sweden's coffee experiment (35 page views a day)
+NO-WIKI Tigers in Lipstick
+NO-FAME The 100-Mile Diet (6 page views a day)
+NO-FAME Merchant cash advance (24 page views a day)
+NO-FAME Man from Del Monte (31 page views a day)
+NO-FAME Airline timetable (3 page views a day)
+NO-BELIEF Time management (the article mentions a myth or misconception 0 times)
+NO-FAME The Points Guy (33 page views a day)
+NO-FAME Genetic algorithm scheduling (2 page views a day)
+NO-FAME Life Extension: A Practical Scientific Approach (3 page views a day)
+NO-WIKI Oil of brick
+NO-FAME First National Bank of Omaha (40 page views a day)
+NO-BELIEF JCB (credit card company) (the article mentions a myth or misconception 0 times)
+NO-FAME Merchant category code (44 page views a day)
+NO-FAME Vote or lose (3 page views a day)
+NO-BELIEF Discover Card (the article mentions a myth or misconception 0 times)
+NO-WIKI Entrust Bankcard Company
+NO-WIKI Zevar
+NO-WIKI EnRoute (credit card)
+NO-WIKI Commutation Act 1784
+NO-FAME North (payment processing company) (9 page views a day)
+NO-FAME Waterproof jewelry (0 page views a day)
+NO-FAME Painting with Fire (1 page views a day)
+NO-FAME Seasoned tradeline (1 page views a day)
+NO-FAME Laser sintering of gold (0 page views a day)
+NO-FAME Chip carving (13 page views a day)
+NO-FAME Skan' (1 page views a day)
+NO-TOPIC Badass Ravi Kumar (page is not a brand, product or belief)
+NO-FAME Universal default (2 page views a day)
+NO-BELIEF Strategic Management of Airspace, Routes and Trajectories (the article mentions a myth or misconception 0 times)
+NO-FAME Titanium ring (9 page views a day)
+NO-FAME Argentium sterling silver (54 page views a day)
+NO-WIKI Bail (jewelry)
+NO-TOPIC Sagina Mahato (page is not a brand, product or belief)
+NO-FAME Orange Slovensko (6 page views a day)
+NO-BELIEF Alam Ara (the article mentions a myth or misconception 1 times)
+NO-FAME Mayo Clinic Diet (5 page views a day)
+NO-BELIEF Visa Inc. (the article mentions a myth or misconception 1 times)
+NO-BELIEF Carding (fraud) (the article mentions a myth or misconception 0 times)
+NO-FAME Forever Fit (5 page views a day)
+SKIP-DUP-CANON Guinness
+NO-FAME Revolution Money (2 page views a day)
+NO-WIKI TaiwanMoney Card
+NO-FAME Preference-based planning (1 page views a day)
+NO-WIKI Online authorisation
+NO-FAME Payanywhere (1 page views a day)
+NO-FAME Accolades Card (4 page views a day)
+NO-FAME Mary Lou Heiss (0 page views a day)
+NO-FAME Cognitive robotic abstract machine (1 page views a day)
+NO-WIKI Opus interrasile
+NO-BELIEF Diners Club International (the article mentions a myth or misconception 0 times)
+NO-BELIEF Cloisonné (the article mentions a myth or misconception 0 times)
+NO-BELIEF Carat (mass) (the article mentions a myth or misconception 0 times)
+NO-FAME Georges Fouquet (7 page views a day)
+NO-FAME Jermyn Street showroom of Andrew Grima (1 page views a day)
+NO-WIKI Persian weave
+NO-FAME Automatic Bank Services (2 page views a day)
+NO-FAME Scarsdale diet (39 page views a day)
+NO-BELIEF Payoneer (the article mentions a myth or misconception 0 times)
+NO-FAME TransNational Payments (1 page views a day)
+NO-WIKI ManicTime
+NO-WIKI En résille
+NO-BELIEF Investment casting (the article mentions a myth or misconception 1 times)
+NO-FAME Dynamic currency conversion (21 page views a day)
+NO-FAME It's More Fun in the Philippines! (6 page views a day)
+NO-FAME Scottish jewellery (5 page views a day)
+NO-FAME Tardiness (17 page views a day)
+NO-WIKI Card reciprocal agreements
+NO-FAME Marquette National Bank of Minneapolis v. First of Omaha Service Corp. (5 page views a day)
+NO-FAME Hyundai Card (20 page views a day)
+NO-FAME Kinodynamic planning (3 page views a day)
+NO-WIKI Djucu
+NO-FAME Isracard (17 page views a day)
+NO-TOPIC Desire (1936 film) (page is not a brand, product or belief)
+NO-WIKI The Everything Card
+NO-WIKI BankCard Services
+NO-TOPIC The Curse of the Jade Scorpion (page is not a brand, product or belief)
+NO-WIKI Kolkatay Kohinoor
+NO-BELIEF RuPay (the article mentions a myth or misconception 0 times)
+NO-FAME Draw plate (10 page views a day)
+NO-FAME European Network for Payments (23 page views a day)
+NO-WIKI John C. Biggins
+NO-BELIEF Hum Aapke Hain Koun..! (the article mentions a myth or misconception 0 times)
+NO-FAME Address verification service (18 page views a day)
+PENDING 0.519 Bartleby, the Scrivener
+PENDING 0.513 American Express
+PENDING 0.609 Filigree
+PENDING 0.651 Fineness
+DROP 0.788 Mastercard (new candidate)
+PENDING 0.616 Credit card fraud
+PENDING 0.699 Goldsmith
+PENDING 0.588 Boston Tea Party
+candidates 327, resolved with a real story 8, added 0, waiting for a question 600, bank size 181
