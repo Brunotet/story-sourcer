@@ -1,16 +1,16 @@
-KEEP 0.549 Outlet store ~ Black Friday (shopping)
-KEEP 0.566 Guinness ~ Red Bull
-KEEP 0.550 Jumping the broom ~ Piggly Wiggly
-DROP 0.656 Christmas tree ~ Christmas lights
-KEEP 0.571 Black-eyed pea ~ Carrot
-KEEP 0.484 Horned helmet ~ Dress code
-KEEP 0.580 Rabbit's foot ~ Easter Bunny
-KEEP 0.536 Gumbo ~ Cinco de Mayo
-KEEP 0.553 Gendered associations of pink and blue ~ Dress code
-KEEP 0.505 Password manager ~ Pepsodent
-KEEP 0.581 Vomitorium ~ Deodorant
+KEEP 0.531 Hybrid vehicle ~ Carbon footprint
 KEEP 0.509 Napoleon complex ~ Santa Claus
-KEEP 0.537 Jinx ~ Piggly Wiggly
+KEEP 0.553 Gendered associations of pink and blue ~ Dress code
+KEEP 0.585 Twinkie ~ Gelatin desserts
+KEEP 0.520 Blue moon ~ Daylight saving time
+KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
+KEEP 0.547 Influencer marketing ~ Consumerism
+KEEP 0.518 Puff, the Magic Dragon ~ Guinness
+DROP 0.680 Milk ~ Got Milk?
+DROP 0.654 Crop circle ~ Corn flakes
+KEEP 0.574 Tarot ~ Monopoly (game)
+DROP 0.654 Low-carbohydrate diet ~ Spinach
 DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.580 Pixel ~ Crayola
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.521 Password strength ~ Pepsodent
+KEEP 0.455 Salem witch trials ~ Guinness
+kept 11 of 15 (limit 3, threshold 0.62)
