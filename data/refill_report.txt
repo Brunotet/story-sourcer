@@ -1,198 +1,701 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, archimedes, asana, band-aid, bayer, birchbox, birkenstock, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chain letter, chanel no. 5, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, ghost, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, johnson & johnson, kwanzaa, linkedin, loyalty program, lululemon, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, wishbone (tv series), youtube, zoom (software)
-NO-BELIEF Reactive hypoglycemia (the article mentions a myth or misconception 0 times)
-NO-WIKI Low-fat foods
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Protein shakes
-NO-BELIEF Juice (the article mentions a myth or misconception 0 times)
-NO-BELIEF Whole grain (the article mentions a myth or misconception 1 times)
-SKIP-DUP-TITLE Breakfast cereal
-NO-BELIEF Sugar substitute (the article mentions a myth or misconception 0 times)
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-FAME Superfood (41 page views a day)
-NO-FAME Meal preparation (35 page views a day)
-NO-FAME Organic certification (26 page views a day)
-NO-BELIEF Energy Brands (the article mentions a myth or misconception 1 times)
-NO-FAME Cold brew (8 page views a day)
-NO-FAME Meal replacement (37 page views a day)
-NO-WIKI Kombucha craze
-NO-WIKI Plant‑based meat
-NO-BELIEF Food pyramid (nutrition) (the article mentions a myth or misconception 0 times)
-NO-FAME A calorie is a calorie (13 page views a day)
-NO-BELIEF Sugar substitute (the article mentions a myth or misconception 0 times)
-NO-FAME Protein bar (50 page views a day)
-NO-WIKI Fast food salad
-NO-BELIEF Coconut water (the article mentions a myth or misconception 1 times)
-NO-FAME Low sodium diet (25 page views a day)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-WIKI Breakfast smoothie
-NO-WIKI Sugar free gum
-NO-WIKI Micronutrient supplement
-NO-WIKI Low‑calorie snack
-NO-FAME Diet soft drink (45 page views a day)
-NO-FAME Morning Coffee (song) (3 page views a day)
-NO-FAME Multivitamin (51 page views a day)
-NO-WIKI Cashback credit card
-NO-WIKI Buy one get one
-SKIP-DUP-CANON Free shipping
-SKIP-DUP-CANON Loyalty program
-NO-WIKI Coupon clipping
-NO-WIKI Sale sign
-NO-BELIEF Octane rating (the article mentions a myth or misconception 1 times)
-NO-WIKI Low‑fat foods
-SKIP-DUP-TITLE Energy drink
-NO-WIKI Weekend sale
-NO-BELIEF Coupon (the article mentions a myth or misconception 0 times)
-NO-WIKI Buy in bulk
-NO-WIKI Cash register receipt
-SKIP-DUP-CANON Private label
-SKIP-DUP-CANON Special edition
-NO-FAME Price-based selling (1 page views a day)
-NO-FAME Discounts and allowances (33 page views a day)
-SKIP-DUP-CANON Credit score
-NO-FAME ATM usage fees (12 page views a day)
-NO-WIKI Bank overdraft
-NO-WIKI Cash back app
-NO-WIKI Price tag rounding
-SKIP-DUP-CANON Freeware
-SKIP-DUP-CANON Loyalty program
-NO-WIKI Early bird discount
-NO-WIKI Cash register total
-NO-WIKI Gift card resale
-NO-FAME New Year's resolution (15 page views a day)
-NO-BELIEF Veil (the article mentions a myth or misconception 1 times)
-NO-WIKI Champagne toast
-SKIP-DUP-TITLE Black-eyed pea
-SKIP-DUP-TITLE Bridal shower
-SKIP-DUP-TITLE Wedding cake
-NO-FAME First dance (19 page views a day)
-NO-WIKI White wedding dress
-NO-WIKI Anniversary gold
-NO-WIKI Silver anniversary
-NO-FAME Birthday Candles (8 page views a day)
-SKIP-DUP-TITLE Birthday cake
-NO-FAME Lucky Penny (20 page views a day)
-NO-BELIEF Four-leaf clover (the article mentions a myth or misconception 1 times)
-NO-WIKI Throwing coins
-NO-WIKI Opening presents
-NO-BELIEF Turkey as food (the article mentions a myth or misconception 0 times)
-NO-WIKI Mistletoe kiss
-NO-FAME First-foot (26 page views a day)
-NO-FAME Pajama Day (25 page views a day)
-SKIP-DUP-TITLE Coffee break
-NO-BELIEF Sunday roast (the article mentions a myth or misconception 0 times)
-NO-WIKI Family photo
-SKIP-DUP-CANON Rabbit's foot
-NO-TOPIC Breaking Glass (album) (page is not a brand, product or belief)
-NO-WIKI Saying bless you
-NO-BELIEF Crossed fingers (the article mentions a myth or misconception 0 times)
-NO-FAME First haircut (32 page views a day)
-NO-WIKI New baby christening
-NO-BELIEF Dry cleaning (the article mentions a myth or misconception 0 times)
-NO-FAME Fabric softener (59 page views a day)
-NO-FAME Air freshener (58 page views a day)
-NO-BELIEF Dental floss (the article mentions a myth or misconception 0 times)
-NO-BELIEF Hair conditioner (the article mentions a myth or misconception 0 times)
-NO-WIKI Makeup primer
-NO-BELIEF Sunscreen (the article mentions a myth or misconception 0 times)
-NO-BELIEF Snow tire (the article mentions a myth or misconception 1 times)
-NO-WIKI Car warm‑up
-NO-FAME Shaving cream (52 page views a day)
-NO-BELIEF High-heeled shoe (the article mentions a myth or misconception 0 times)
-NO-BELIEF Perfume (the article mentions a myth or misconception 1 times)
-NO-WIKI Detergent scent
-NO-WIKI Washing hands before meals
-NO-WIKI Matching socks
-NO-WIKI Car air conditioner
-NO-WIKI Lemon cleaning
-SKIP-DUP-CANON Candle
-NO-FAME Shoe insert (10 page views a day)
-NO-FAME Dry shampoo (41 page views a day)
-NO-WIKI Anti‑cellulite cream
-NO-WIKI Cold shower
-NO-BELIEF Glitter (the article mentions a myth or misconception 1 times)
-NO-FAME Car seat (24 page views a day)
-NO-TOPIC Flannel Pajamas (page is not a brand, product or belief)
-NO-WIKI White toothpaste
-NO-WIKI Anti‑aging cream
-NO-WIKI Washing dishes by hand
-NO-WIKI Wearing hats indoors
-NO-WIKI Storing wine in the fridge
-NO-FAME Activated charcoal cleanse (13 page views a day)
-NO-BELIEF Hugo Boss (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Chanel No. 5
-NO-FAME Office chair (51 page views a day)
-NO-BELIEF Yoga nidra (the article mentions a myth or misconception 0 times)
-NO-FAME Sustainable diet (9 page views a day)
-NO-BELIEF Candy Land (the article mentions a myth or misconception 0 times)
-NO-FAME Cardmaking (10 page views a day)
-NO-BELIEF Volcom (the article mentions a myth or misconception 0 times)
-NO-FAME G Fuel (50 page views a day)
-NO-FAME Hype Energy Drinks (10 page views a day)
-NO-FAME Demon Energy (4 page views a day)
-SKIP-DUP-TITLE Red Bull
-NO-WIKI Kratting Daeng
-NO-FAME Spic and Span (34 page views a day)
-NO-FAME Flextime (24 page views a day)
-NO-FAME Ready-to-assemble furniture (29 page views a day)
-NO-FAME Colon cleansing (57 page views a day)
-NO-FAME Canopy bed (58 page views a day)
-NO-FAME Endust (5 page views a day)
-NO-BELIEF Desk (the article mentions a myth or misconception 0 times)
-NO-BELIEF Santa suit (the article mentions a myth or misconception 0 times)
-NO-FAME King of Shaves (6 page views a day)
-NO-FAME Daz (detergent) (12 page views a day)
-NO-FAME Wine rack (4 page views a day)
-NO-FAME Fine to Flush (5 page views a day)
-NO-FAME Scouring powder (14 page views a day)
-NO-FAME Blue Hawaii (cocktail) (59 page views a day)
-NO-BELIEF The Noid (the article mentions a myth or misconception 1 times)
-NO-FAME International No Diet Day (2 page views a day)
-NO-FAME Air Wick (31 page views a day)
-NO-FAME Hay diet (41 page views a day)
-NO-FAME Medical glove (28 page views a day)
-NO-FAME Lil-lets (3 page views a day)
-NO-BELIEF Banker's lamp (the article mentions a myth or misconception 0 times)
-NO-BELIEF Terry's Chocolate Orange (the article mentions a myth or misconception 0 times)
-NO-FAME Barbasol (33 page views a day)
-NO-BELIEF Squash (drink) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Simon (game) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Caramac (the article mentions a myth or misconception 0 times)
-NO-FAME Pin-back button (33 page views a day)
-NO-BELIEF Talkboy (the article mentions a myth or misconception 0 times)
-NO-BELIEF Bikini (the article mentions a myth or misconception 0 times)
-NO-BELIEF Sky lantern (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Performance appraisal
-NO-BELIEF Spotify (the article mentions a myth or misconception 0 times)
-NO-FAME Laundry ball (17 page views a day)
-NO-BELIEF Gin and tonic (the article mentions a myth or misconception 0 times)
-NO-BELIEF Porridge (the article mentions a myth or misconception 0 times)
-NO-BELIEF Liquorice allsorts (the article mentions a myth or misconception 0 times)
-NO-BELIEF Inhalant (the article mentions a myth or misconception 1 times)
-NO-FAME Share a Coke (38 page views a day)
-NO-BELIEF SweeTarts (the article mentions a myth or misconception 0 times)
-NO-FAME Cigarette case (36 page views a day)
-NO-FAME Aqua Velva (43 page views a day)
-NO-FAME Formula 409 (25 page views a day)
-NO-FAME Tripp Trapp (25 page views a day)
-NO-FAME Pocket protector (32 page views a day)
-NO-WIKI Chunky (candy bar)
-NO-FAME Acqua di Giò (8 page views a day)
-SKIP-DUP-CANON American Express
-NO-FAME The Man Your Man Could Smell Like (55 page views a day)
-NO-FAME Barber chair (9 page views a day)
-NO-FAME Mitchum (16 page views a day)
-NO-FAME Ecover (20 page views a day)
-NO-BELIEF Credit card (the article mentions a myth or misconception 0 times)
-NO-FAME Shower gel (42 page views a day)
-DROP 0.712 Energy drink (history/bank)
-KEEP 0.637 Anchoring effect
-KEEP 0.699 Wedding
-KEEP 0.648 Haggis
-KEEP 0.645 Regional variations of barbecue
-KEEP 0.643 Electronic cigarette
-KEEP 0.630 Melatonin as a medication and supplement
-DROP 0.707 Gas stove (history/bank)
-KEEP 0.540 Hisense
-KEEP 0.678 Wreath
-KEEP 0.606 The Scottish Play
-candidates 196, resolved with a real story 11, added 9, waiting for a question 593, bank size 188
+removed from bank: airline meal, archimedes, band-aid, blue light (unit), brand loyalty, buy now pay later, candle, casper (film), chain letter, chewing gum, cold medicine, cold pizza, colgate university, compact disc, cowboy hat, credit score, cubicle, customer review, detoxification (alternative medicine), electric toothbrush, family reunion, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, ghost, glucosamine, grandparents' day, guinness, halloween costume, handshake, happy hour, herbal tea, ice cream cone, kwanzaa, lye, meal kit, meditation, mobile phone, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, peanut butter, pepsi number fever, persil, protein supplement, remote work, rubber glove, salt, samovar, sega genesis, shampoo, shaving, smartwatch, smokeless tobacco, spirulina (dietary supplement), timeblocking, timesheet, trans fat, vacuum flask, virtual reality headset, water ionizer, wedding registry, wienerschnitzel, wind turbine, wishbone (tv series)
+wiki lists: 6 pages, 440 entries, 0 fresh candidate titles
+wiki categories: 14 seeds, 63 categories read, 697 fresh candidate titles
+NO-WIKI Malvinas Islands peso
+NO-WIKI A Few Acres of Snow (board game)
+NO-WIKI Limping bimetallism
+NO-FAME Four-field kono (3 page views a day)
+NO-WIKI Billpoint
+NO-FAME Tymbark (company) (28 page views a day)
+NO-FAME Fitz's (9 page views a day)
+NO-FAME International Convention for the Suppression of Counterfeiting Currency (1 page views a day)
+NO-FAME Abacus checkers (1 page views a day)
+NO-FAME Transfer payment (21 page views a day)
+NO-FAME Mutilated currency (5 page views a day)
+NO-FAME Money bag (20 page views a day)
+NO-FAME Direct Payments (1 page views a day)
+NO-FAME Dr. Enuf (53 page views a day)
+NO-FAME Dr. Swett's Root Beer (2 page views a day)
+NO-FAME Spondulix (28 page views a day)
+NO-WIKI Australian Design Group
+NO-FAME Alves dos Reis (40 page views a day)
+NO-BELIEF Checkers (the article mentions a myth or misconception 1 times)
+NO-FAME Felli (4 page views a day)
+NO-FAME Swear jar (18 page views a day)
+NO-WIKI Olga Fedorovich
+NO-WIKI Horus Heresy (2010 board game)
+NO-BELIEF Jones Soda (the article mentions a myth or misconception 0 times)
+NO-WIKI Fjords (board game)
+NO-BELIEF Canada Dry (the article mentions a myth or misconception 0 times)
+NO-WIKI Wet Planet Beverages
+NO-FAME Transfer payments multiplier (1 page views a day)
+NO-WIKI Trend Drinks
+NO-WIKI Phantom withdrawal
+NO-WIKI Tampico Beverages
+NO-FAME Authorised push payment fraud (5 page views a day)
+NO-WIKI Green Spot (soft drink)
+NO-FAME 2021 Women's World Draughts Championship match (0 page views a day)
+NO-FAME Adugo (7 page views a day)
+NO-WIKI For Sale (board game)
+NO-FAME Ô ăn quan (9 page views a day)
+NO-FAME User fee (2 page views a day)
+NO-WIKI Fortune (game)
+NO-BELIEF Schweppes (the article mentions a myth or misconception 0 times)
+NO-WIKI Citrosuco
+NO-WIKI Pennsylvania Dutch Birch Beer
+NO-FAME Prompt payment (3 page views a day)
+NO-BELIEF A.G. Barr (the article mentions a myth or misconception 1 times)
+NO-WIKI Game Research/Design
+NO-FAME Exotic derivative (6 page views a day)
+NO-WIKI Bulletin on Counterfeits
+NO-WIKI Forum check
+NO-FAME Hyena chase (7 page views a day)
+NO-WIKI Ethnos (game)
+NO-FAME Cash method of accounting (8 page views a day)
+NO-FAME Counterfeit banknote detection pen (21 page views a day)
+NO-FAME Shax (board game) (7 page views a day)
+NO-FAME Mountain Dew Code Red (55 page views a day)
+NO-WIKI Blood Feud in New York
+NO-WIKI Michael Gray (game designer)
+NO-WIKI New York Bank Note Company
+NO-WIKI Gonu
+NO-FAME Don Jorge (1 page views a day)
+NO-FAME 25 Words or Less (board game) (12 page views a day)
+NO-WIKI Hartz Tasmania
+NO-WIKI Coin dispenser
+NO-FAME Demala diviyan keliya (1 page views a day)
+NO-FAME Commercial hard money (0 page views a day)
+NO-WIKI Crete 1941
+NO-WIKI Counterfeit Coin Bulletin
+NO-BELIEF Olipop (the article mentions a myth or misconception 0 times)
+NO-FAME Meurimueng-rimueng-do (1 page views a day)
+NO-BELIEF Cash and carry (the article mentions a myth or misconception 0 times)
+NO-BELIEF Ginger beer (the article mentions a myth or misconception 0 times)
+NO-FAME Picaria (4 page views a day)
+NO-WIKI Axis & Allies: Guadalcanal
+NO-WIKI Flavor Aid
+NO-WIKI Clank!: A Deck-Building Adventure
+NO-WIKI Calamity (board game)
+NO-FAME Devil Bunny Hates the Earth (1 page views a day)
+NO-FAME Shengguan Tu (5 page views a day)
+NO-FAME Pong Hau K'i (5 page views a day)
+NO-FAME Dirty Minds (5 page views a day)
+NO-FAME Hamoud Boualem (17 page views a day)
+NO-BELIEF Reversi (the article mentions a myth or misconception 0 times)
+NO-FAME Mac Gerdts (1 page views a day)
+NO-TOPIC Follow the money (page is not a brand, product or belief)
+NO-FAME Saxbys Soft Drinks (6 page views a day)
+NO-WIKI Manhattan Special
+NO-FAME Royal Swinkels (22 page views a day)
+NO-FAME Deficiency payments (0 page views a day)
+NO-FAME CashPool (2 page views a day)
+NO-FAME Asahi Beverages (26 page views a day)
+NO-WIKI Petty cash
+NO-WIKI Matt Graham (Scrabble player)
+NO-WIKI Mountain Dew Voltage
+NO-WIKI Market transition payments
+NO-BELIEF Coca-Cola Freestyle (the article mentions a myth or misconception 0 times)
+NO-FAME Sprecher Brewery (29 page views a day)
+NO-FAME FITS (board game) (1 page views a day)
+NO-BELIEF Coca-Cola Life (the article mentions a myth or misconception 0 times)
+NO-FAME Dog n Suds (24 page views a day)
+NO-WIKI Alexei Chizhov
+NO-WIKI Nayax
+NO-WIKI IBC Root Beer
+NO-WIKI Bulleribock
+NO-WIKI Incentive payments
+NO-STORY Tables game (0 markers)
+NO-WIKI Underprint
+NO-FAME By the Sword Divided (23 page views a day)
+NO-FAME Cover charge (24 page views a day)
+NO-FAME Hosmer Mountain Soda (2 page views a day)
+NO-WIKI Cover Up (board game)
+NO-FAME Security bag (16 page views a day)
+NO-FAME Ten lei (4 page views a day)
+NO-WIKI Currency Commission
+NO-WIKI Hyper Battle
+NO-FAME Chowka bhara (20 page views a day)
+NO-WIKI C2it
+NO-FAME Ale-8-One (57 page views a day)
+NO-FAME Australia (board game) (1 page views a day)
+NO-FAME Czech draughts (2 page views a day)
+NO-WIKI Manchu chess
+NO-WIKI Schartner Bombe
+NO-FAME Naya Waters (8 page views a day)
+NO-BELIEF Kofola (the article mentions a myth or misconception 0 times)
+NO-BELIEF Asahi Breweries (the article mentions a myth or misconception 0 times)
+NO-WIKI Robert Felt
+NO-WIKI Arnaud Cordier
+NO-FAME Elefun (24 page views a day)
+NO-FAME Tsoro yematatu (6 page views a day)
+NO-WIKI Merilii Jalg
+NO-WIKI Postal Orders of Zimbabwe
+NO-BELIEF Microeconomics (the article mentions a myth or misconception 0 times)
+NO-WIKI Cherry Smash
+NO-BELIEF Commodity money (the article mentions a myth or misconception 0 times)
+NO-FAME Token money (14 page views a day)
+NO-FAME Heian shogi (6 page views a day)
+NO-WIKI Solo Beverage Company
+NO-WIKI Light-and-shade watermark
+NO-BELIEF Nehi (the article mentions a myth or misconception 0 times)
+NO-WIKI Around the World in 80 Days (board game)
+NO-FAME Rob Daviau (7 page views a day)
+NO-WIKI Hawaï (drink)
+NO-FAME J. W. Spear & Sons (11 page views a day)
+NO-WIKI Dunkirk: The Battle of France
+NO-WIKI 1835 (board game)
+NO-WIKI The Castle (board game)
+NO-WIKI Equivalent Act 1716
+NO-FAME Contorniate (2 page views a day)
+NO-FAME Crabbie's (17 page views a day)
+NO-WIKI Geometric lathe
+NO-FAME Grapico (10 page views a day)
+NO-FAME Rasna (drink) (20 page views a day)
+NO-WIKI Carrier (board game)
+NO-FAME Equate (game) (1 page views a day)
+NO-FAME Kotu Ellima (2 page views a day)
+NO-FAME Refresco (37 page views a day)
+NO-WIKI Cleric's Revenge
+NO-BELIEF Backgammon (the article mentions a myth or misconception 1 times)
+NO-FAME Canadian Paper Money Society (0 page views a day)
+NO-WIKI Waterloo Sparkling Water
+NO-WIKI Hey, That's My Fish!
+NO-FAME Girl Talk (board game) (13 page views a day)
+NO-FAME Ironbeer (13 page views a day)
+NO-WIKI Java (board game)
+NO-WIKI Pingping (payment)
+NO-BELIEF LEED (the article mentions a myth or misconception 0 times)
+NO-WIKI Flex dollar
+NO-WIKI Hammer of the Scots (board game)
+NO-WIKI Halifax rating
+NO-FAME Multi-currency pricing (1 page views a day)
+NO-FAME Ladd's cordials (1 page views a day)
+NO-FAME New Chapter (7 page views a day)
+NO-FAME A Feast for Odin (6 page views a day)
+NO-FAME Central Bank Counterfeit Deterrence Group (5 page views a day)
+NO-FAME Gender pension gap (1 page views a day)
+NO-TOPIC Paisa (2014 film) (page is not a brand, product or belief)
+NO-FAME Dunhuang Go Manual (4 page views a day)
+NO-FAME Lingwell Gate coin moulds (0 page views a day)
+NO-WIKI Dul Erdenebileg
+NO-FAME Security printing (24 page views a day)
+NO-FAME Trictrac (32 page views a day)
+NO-BELIEF % Arabica (the article mentions a myth or misconception 0 times)
+NO-FAME Kristal (drink) (2 page views a day)
+NO-FAME Relaxation drink (6 page views a day)
+NO-FAME Virgil's Root Beer (8 page views a day)
+NO-FAME HeroQuest: Kellar's Keep (3 page views a day)
+NO-FAME Tiger game played with forty (1 page views a day)
+NO-BELIEF Donoghue v Stevenson (the article mentions a myth or misconception 1 times)
+NO-WIKI Atlanta (board game)
+NO-FAME Dice Throne (18 page views a day)
+NO-WIKI Rob Clerc
+NO-WIKI Toccategli
+NO-WIKI Sectoral currency
+NO-FAME Mū tōrere (10 page views a day)
+NO-WIKI Inside money and outside money
+NO-FAME The Duke (board game) (6 page views a day)
+NO-BELIEF Gomoku (the article mentions a myth or misconception 0 times)
+NO-WIKI Premix and postmix
+NO-FAME Tiền (3 page views a day)
+NO-FAME Richard Borg (5 page views a day)
+NO-FAME Pepsi-Cola Soda Shop Made with Real Sugar (27 page views a day)
+NO-WIKI Battle Damage: Code Red
+NO-WIKI Portello (soft drink)
+NO-WIKI Housewife hidden savings
+NO-WIKI Checkers Federation of Armenia
+NO-FAME Versapay (5 page views a day)
+NO-FAME Blood Royale (1 page views a day)
+NO-BELIEF Perrier (the article mentions a myth or misconception 0 times)
+NO-FAME Chaupar (39 page views a day)
+NO-WIKI Feudum
+NO-FAME Hotel (board game) (7 page views a day)
+NO-FAME Counterfeit United States currency (28 page views a day)
+NO-WIKI Nina Hoekman
+NO-FAME Europa Universalis (board game) (17 page views a day)
+NO-FAME Fentimans (32 page views a day)
+NO-FAME Free Money Day (4 page views a day)
+NO-BELIEF Watermark (the article mentions a myth or misconception 0 times)
+NO-WIKI The Equivalent
+NO-WIKI Balance of Power (board game)
+NO-FAME Christophe Boelinger (0 page views a day)
+NO-FAME Yunnori (45 page views a day)
+NO-FAME Henry Weinhard's (28 page views a day)
+NO-WIKI 50 manat
+NO-WIKI Bowl Bound
+NO-FAME Cash-in-transit (24 page views a day)
+NO-FAME J2O (23 page views a day)
+NO-FAME Pure Spring Company (2 page views a day)
+NO-FAME Bagh bandi (3 page views a day)
+NO-WIKI Citra (drink)
+NO-WIKI Dorada (game)
+NO-FAME Twin Lights Soda (1 page views a day)
+NO-BELIEF United States Secret Service (the article mentions a myth or misconception 0 times)
+NO-FAME Luzhanqi (23 page views a day)
+NO-BELIEF Mr. Pibb (the article mentions a myth or misconception 0 times)
+NO-WIKI Take a penny, leave a penny
+NO-FAME Purse bid (9 page views a day)
+NO-WIKI Lourival Mendes França
+NO-FAME Swiss Numismatic Society (0 page views a day)
+NO-WIKI Sovznak
+NO-FAME Monetary reform in the Soviet Union, 1961 (7 page views a day)
+NO-FAME Hands Down (game) (5 page views a day)
+NO-FAME Polis (board game) (14 page views a day)
+NO-WIKI Dr. Nut
+NO-FAME Bundaberg Brewed Drinks (41 page views a day)
+NO-WIKI Coinage in the Kingdom of Hungary
+NO-BELIEF Payment (the article mentions a myth or misconception 0 times)
+NO-FAME Uckers (34 page views a day)
+NO-WIKI Irina Anurina
+NO-FAME Pascual Boing (11 page views a day)
+NO-WIKI Entdecker
+NO-WIKI Easter Island (game)
+NO-FAME Imprest system (17 page views a day)
+NO-FAME Contingent payment sales (0 page views a day)
+NO-TOPIC Mountain Dew LiveWire (page is not a brand, product or belief)
+NO-BELIEF Campari Group (the article mentions a myth or misconception 0 times)
+NO-WIKI Sioux City (soft drink)
+NO-WIKI Abraham Newland
+NO-FAME Cash rounding (34 page views a day)
+NO-FAME Kolowis Awithlaknannai (2 page views a day)
+NO-FAME Optically variable ink (10 page views a day)
+NO-WIKI Brick Like This!
+NO-WIKI Ekaterina Bushueva
+NO-WIKI Franc Poincaré
+NO-WIKI Grosz Jakosa
+NO-BELIEF Fine (penalty) (the article mentions a myth or misconception 0 times)
+NO-WIKI Sweet Lightning
+NO-BELIEF Mensch ärgere Dich nicht (the article mentions a myth or misconception 0 times)
+NO-BELIEF Mancala (the article mentions a myth or misconception 1 times)
+NO-WIKI Lambs and tigers
+NO-FAME The Great Train Robbery (board game) (2 page views a day)
+NO-FAME Sáhkku (10 page views a day)
+NO-FAME 2016 Women's World Draughts Championship match (0 page views a day)
+NO-FAME Hudson's Bay tokens (3 page views a day)
+NO-WIKI 51st State (board game)
+NO-FAME The Game of Cootie (43 page views a day)
+NO-FAME Double Cola Company (20 page views a day)
+NO-FAME Dablot Prejjesne (3 page views a day)
+NO-FAME Tropical Fantasy (8 page views a day)
+NO-FAME Treason Act 1351 (35 page views a day)
+NO-FAME Prompt payment (3 page views a day)
+NO-FAME Fizzies (24 page views a day)
+NO-FAME One ban (3 page views a day)
+NO-WIKI Empire State Numismatic Association
+NO-FAME Clicquot Club Company (20 page views a day)
+NO-FAME Area movement (0 page views a day)
+NO-WIKI Class Struggle (board game)
+NO-FAME Cliché forgery (4 page views a day)
+NO-FAME Boylan Bottling Company (23 page views a day)
+NO-WIKI Blue Stones
+NO-WIKI Battle-Sphere
+NO-FAME Lockbox (accounts receivable) (10 page views a day)
+NO-FAME Talking Rain (19 page views a day)
+NO-WIKI Clans (board game)
+NO-WIKI Money services business
+NO-FAME Fetaix (1 page views a day)
+NO-FAME Verquere (2 page views a day)
+NO-FAME Filbert's (2 page views a day)
+NO-WIKI Dragonriders of Pern (boardgame)
+NO-WIKI 2ème D.B. 'I' Normandie
+NO-FAME Jeux Descartes (1 page views a day)
+NO-BELIEF Universal basic income (the article mentions a myth or misconception 1 times)
+NO-FAME Swisse (30 page views a day)
+NO-BELIEF Surge (drink) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Jarritos (the article mentions a myth or misconception 0 times)
+NO-FAME Allowance (money) (31 page views a day)
+NO-WIKI Zhanna Bupeeva
+NO-FAME Battlestar Galactica: The Board Game (13 page views a day)
+NO-FAME Tumba Bruk (2 page views a day)
+NO-FAME Cel-Ray (54 page views a day)
+NO-WIKI Ghost Stories (game)
+NO-FAME Thomas Kemper (5 page views a day)
+NO-FAME Bailout! The Game (4 page views a day)
+NO-FAME Wali (game) (2 page views a day)
+NO-BELIEF Dirty soda (the article mentions a myth or misconception 0 times)
+NO-BELIEF RC Cola (the article mentions a myth or misconception 0 times)
+NO-FAME Crossfire (board game) (47 page views a day)
+NO-WIKI Australian Draughts Federation
+NO-WIKI It (board game)
+NO-FAME 2016 Women's World Draughts Championship match (0 page views a day)
+NO-FAME Settlement (finance) (33 page views a day)
+NO-WIKI Token and Medal Society
+NO-WIKI Dingbats (board game)
+NO-WIKI Currency Centre
+NO-WIKI Waters & Robson
+NO-FAME Tâb (9 page views a day)
+NO-WIKI Money belt
+NO-WIKI The Gallerist (board game)
+NO-FAME A-Treat Bottling Company (11 page views a day)
+NO-FAME Natrona Bottling Company (1 page views a day)
+NO-FAME Project bank account (0 page views a day)
+NO-WIKI Frucade
+NO-BELIEF Polar Beverages (the article mentions a myth or misconception 1 times)
+NO-FAME Tax on cash withdrawal (0 page views a day)
+NO-WIKI Argentum album
+NO-WIKI County payments
+NO-WIKI Malta (soft drink)
+NO-FAME Sun Crest (9 page views a day)
+NO-WIKI Eurogames (game publisher)
+NO-FAME Asahi Soft Drinks (15 page views a day)
+NO-WIKI Heroes of Land, Air & Sea
+NO-FAME Rimau-rimau (3 page views a day)
+NO-FAME Chill: Black Morn Manor (0 page views a day)
+NO-WIKI Cold War (board game)
+NO-FAME Vess (19 page views a day)
+NO-FAME Cash conversion cycle (13 page views a day)
+NO-WIKI Appalachian Brewing Company
+NO-FAME Ashtapada (27 page views a day)
+NO-BELIEF Pepsi (the article mentions a myth or misconception 0 times)
+NO-FAME Debt collection (40 page views a day)
+NO-FAME Komikan (8 page views a day)
+NO-FAME Tant fant (2 page views a day)
+NO-FAME Korea Minting and Security Printing Corporation (12 page views a day)
+NO-WIKI Gnip Gnop
+NO-WIKI Candareen
+NO-FAME Reed's (9 page views a day)
+NO-WIKI Bataille de la Marne 1914
+NO-WIKI Regression theorem
+NO-BELIEF Cash (the article mentions a myth or misconception 0 times)
+NO-FAME Zamma (6 page views a day)
+NO-FAME Integration of UPI (India) and NPI (Nepal) (0 page views a day)
+NO-BELIEF Snakes and ladders (the article mentions a myth or misconception 0 times)
+NO-BELIEF Slang terms for money (the article mentions a myth or misconception 1 times)
+NO-WIKI Hoppers (game)
+NO-FAME Phosphate soda (45 page views a day)
+NO-WIKI Roel Boomstra
+NO-WIKI Leading Edge Brands
+NO-FAME American Megafauna (2 page views a day)
+NO-WIKI Remonetisation
+NO-BELIEF Big Gulp (the article mentions a myth or misconception 0 times)
+NO-FAME Operation Persil (27 page views a day)
+NO-FAME Gross-up clause (7 page views a day)
+NO-WIKI Nine holes
+NO-FAME Jedko Games (2 page views a day)
+NO-BELIEF The Coca-Cola Company (the article mentions a myth or misconception 0 times)
+NO-WIKI Blank endorsement
+NO-FAME Zevia (35 page views a day)
+NO-FAME Brazilian draughts (10 page views a day)
+NO-WIKI Caprio (company)
+NO-BELIEF Bounty (reward) (the article mentions a myth or misconception 0 times)
+NO-WIKI Federation of European Numismatic Associations
+NO-WIKI Numismatic Circular
+NO-FAME Fee (43 page views a day)
+NO-WIKI Foxon Park
+NO-WIKI Wellington Declaration
+NO-FAME Cookie jar (19 page views a day)
+NO-WIKI Cyanotech
+NO-FAME Hop water (17 page views a day)
+NO-FAME International Team (1 page views a day)
+NO-FAME Historical Miniatures Gaming Society (1 page views a day)
+NO-BELIEF Hüsker Dü (the article mentions a myth or misconception 0 times)
+NO-WIKI Battle for Andromeda
+NO-WIKI Equivalent Act 1713
+NO-FAME Pasang (game) (3 page views a day)
+NO-BELIEF Mello Yello (the article mentions a myth or misconception 0 times)
+NO-WIKI Purse
+NO-WIKI Hans im Glück
+NO-WIKI Anatoli Gantvarg
+NO-WIKI Emergency response fee
+NO-FAME Equalization payments (8 page views a day)
+NO-FAME Sho (board game) (8 page views a day)
+NO-FAME Jeu des petits chevaux (16 page views a day)
+NO-WIKI Dao (game)
+NO-FAME Fractional currency shield (1 page views a day)
+NO-WIKI ChiZo Rising
+NO-BELIEF Hires Root Beer (the article mentions a myth or misconception 0 times)
+NO-BELIEF EURion constellation (the article mentions a myth or misconception 0 times)
+NO-WIKI Frostie Root Beer
+NO-FAME Money in Islam (5 page views a day)
+NO-WIKI Saccharomyces florentinus
+NO-BELIEF Tab (drink) (the article mentions a myth or misconception 0 times)
+NO-WIKI Berts Soft Drinks
+NO-WIKI Five-field kono
+NO-BELIEF Carbonated water (the article mentions a myth or misconception 0 times)
+NO-FAME Bagh-chal (37 page views a day)
+NO-FAME Tuition fees in Spain (2 page views a day)
+NO-BELIEF Names for soft drinks in the United States (the article mentions a myth or misconception 0 times)
+NO-WIKI Passage fee
+NO-WIKI Imperial Settlers
+NO-FAME Discharge by purchase (12 page views a day)
+NO-BELIEF Britvic (the article mentions a myth or misconception 1 times)
+NO-FAME Hi Ho! Cherry-O (22 page views a day)
+NO-FAME Cash carrier (11 page views a day)
+NO-WIKI Andrew Fisher (Scrabble player)
+NO-FAME James Townshend Saward (1 page views a day)
+NO-FAME Payment processor (48 page views a day)
+NO-FAME Towne Club (10 page views a day)
+NO-FAME Cash and cash equivalents (25 page views a day)
+NO-WIKI Champis
+NO-FAME Microhologram (0 page views a day)
+NO-BELIEF S.Pellegrino (the article mentions a myth or misconception 0 times)
+NO-FAME Stella quarta decima (5 page views a day)
+NO-FAME Sumol + Compal (14 page views a day)
+NO-FAME Stevens Point Brewery (6 page views a day)
+NO-WIKI Flying Carpet (game)
+NO-FAME Gettone (5 page views a day)
+NO-FAME Cash controls (1 page views a day)
+NO-BELIEF Paycheck (the article mentions a myth or misconception 0 times)
+NO-WIKI Battle of the Sexes (radio contest)
+NO-BELIEF Cola (the article mentions a myth or misconception 0 times)
+NO-FAME Dayakattai (16 page views a day)
+NO-WIKI Ganesh Asirvatham
+NO-WIKI Gale Force Nine
+NO-WIKI Coca-Cola Fiber+
+NO-FAME Fourrée (7 page views a day)
+NO-WIKI Ant Wars (board game)
+NO-FAME High jump (game) (1 page views a day)
+NO-BELIEF Pepsi Zero Sugar (the article mentions a myth or misconception 0 times)
+NO-WIKI Forest Wars of the Haven
+NO-WIKI Kem (drink)
+NO-FAME Go variants (15 page views a day)
+NO-WIKI Cidona
+NO-WIKI Donation box
+NO-FAME Attorney's fee (13 page views a day)
+NO-WIKI Saisen
+NO-WIKI Green money
+NO-FAME Toguz korgool (16 page views a day)
+NO-FAME Kaooa (3 page views a day)
+NO-FAME Payment protection insurance (23 page views a day)
+NO-WIKI Edris A Jin
+NO-WIKI Wimmers Soft Drinks
+NO-FAME Yoté (11 page views a day)
+NO-FAME Franc affair (4 page views a day)
+NO-WIKI Kerenka
+NO-FAME Blockhead! (6 page views a day)
+NO-WIKI David Boys (Scrabble player)
+NO-FAME GridIron Master (1 page views a day)
+NO-FAME Downfall (board game) (1 page views a day)
+NO-WIKI The Duel (board game)
+NO-BELIEF Big Red (soft drink) (the article mentions a myth or misconception 0 times)
+NO-FAME Rimau (3 page views a day)
+NO-FAME Dublin Dr Pepper (31 page views a day)
+NO-WIKI Interstellar Wars
+NO-WIKI Butterfly (game)
+NO-FAME Diet Coke Plus (8 page views a day)
+NO-WIKI The Battle of Prague
+NO-FAME Pepsi Wild Cherry (31 page views a day)
+NO-FAME Universal basic income in India (4 page views a day)
+NO-WIKI Vynoteka
+NO-WIKI Walter Hellman
+NO-FAME Cosmos Bottling Corporation (12 page views a day)
+NO-FAME Nesbitt's (13 page views a day)
+NO-FAME Fanorona (27 page views a day)
+NO-WIKI Family Wars
+NO-BELIEF Cash crop (the article mentions a myth or misconception 0 times)
+NO-WIKI Baston (game)
+NO-FAME Golden handshake (29 page views a day)
+NO-WIKI Rachel's Ginger Beer
+NO-WIKI Chamil Cooray
+NO-WIKI Mason's Root Beer
+NO-BELIEF Keurig Dr Pepper (the article mentions a myth or misconception 0 times)
+NO-FAME Tibetan Weiqi (1 page views a day)
+NO-FAME Concept (board game) (9 page views a day)
+NO-FAME Remittance advice (21 page views a day)
+NO-BELIEF Poppi (drink) (the article mentions a myth or misconception 0 times)
+NO-WIKI Change machine
+NO-BELIEF Moxie (the article mentions a myth or misconception 1 times)
+NO-FAME Achi (game) (9 page views a day)
+NO-WIKI Original New York Seltzer
+NO-FAME Ming mang (game) (4 page views a day)
+NO-BELIEF Nard (game) (the article mentions a myth or misconception 1 times)
+NO-WIKI Tanja Chub
+NO-FAME Berentzen (3 page views a day)
+NO-FAME Bräde (1 page views a day)
+NO-FAME Tip jar (5 page views a day)
+NO-WIKI Mountain Dew Major Melon
+NO-WIKI York rating
+NO-FAME Image (board game) (0 page views a day)
+NO-FAME Baron von Lemon (2 page views a day)
+NO-WIKI Murodoullo Amrillaev
+NO-BELIEF Room 39 (the article mentions a myth or misconception 0 times)
+NO-FAME Don't Quote Me (0 page views a day)
+NO-WIKI Cry Havoc (2016 board game)
+NO-FAME Surakarta (game) (12 page views a day)
+NO-BELIEF Operation Bernhard (the article mentions a myth or misconception 0 times)
+NO-BELIEF Faygo (the article mentions a myth or misconception 0 times)
+NO-WIKI Michele Borghetti
+NO-FAME Tuition payments (27 page views a day)
+NO-FAME Buga-shadara (2 page views a day)
+NO-WIKI Flux (board game)
+NO-WIKI Go to the Head of the Class
+NO-FAME Grzywna (unit) (7 page views a day)
+NO-WIKI Egils Appelsín
+NO-WIKI Postal orders of Bophuthatswana
+NO-BELIEF Shasta Beverages (the article mentions a myth or misconception 0 times)
+NO-WIKI Gigamic
+NO-BELIEF Printer tracking dots (the article mentions a myth or misconception 0 times)
+NO-WIKI Guet-Apens (game)
+NO-FAME Sher-bakar (2 page views a day)
+NO-BELIEF Diet Pepsi (the article mentions a myth or misconception 0 times)
+NO-FAME Premier League parachute and solidarity payments (25 page views a day)
+NO-FAME Microprinting (14 page views a day)
+NO-WIKI Anchor bottler
+NO-BELIEF Election deposit (the article mentions a myth or misconception 0 times)
+NO-BELIEF Nine men's morris (the article mentions a myth or misconception 0 times)
+NO-FAME Key money (25 page views a day)
+NO-FAME Sanzo (3 page views a day)
+NO-WIKI ECache
+NO-WIKI Friedland (game)
+NO-BELIEF Baja Blast (the article mentions a myth or misconception 0 times)
+NO-FAME Dara (game) (7 page views a day)
+NO-BELIEF Tally stick (the article mentions a myth or misconception 0 times)
+NO-FAME Currency packaging (10 page views a day)
+NO-FAME ANCAP (commodity standard) (4 page views a day)
+NO-FAME Kirks (29 page views a day)
+NO-WIKI Cunliffe, Brooks
+NO-WIKI Peppercoin
+NO-FAME The American Bottling Company (11 page views a day)
+NO-WIKI Ea$y Money
+NO-WIKI Security thread
+NO-WIKI The Game of Jaws
+NO-FAME Bear games (13 page views a day)
+NO-FAME Tsoro (5 page views a day)
+NO-WIKI Nutrisoda
+NO-FAME Alea evangelii (16 page views a day)
+NO-WIKI Polo Cockta
+NO-WIKI Nishantha Fernando (carrom player)
+NO-FAME Kharbaga (5 page views a day)
+NO-FAME Rocket Fizz (14 page views a day)
+NO-FAME Mojo (soft drink) (46 page views a day)
+NO-FAME Green River (soft drink) (41 page views a day)
+NO-FAME Cleopatra and the Society of Architects (0 page views a day)
+NO-FAME Lump sum (33 page views a day)
+NO-FAME Strike pay (4 page views a day)
+NO-WIKI Pony Malta
+NO-FAME Hryvnia sign (15 page views a day)
+NO-FAME Fangqi (6 page views a day)
+NO-WIKI Bait money
+NO-BELIEF Diet Coke (the article mentions a myth or misconception 0 times)
+NO-WIKI Les Aigles
+NO-WIKI Craig Besinque
+NO-FAME 2018 Women's World Draughts Championship match (0 page views a day)
+NO-BELIEF Subsidy (the article mentions a myth or misconception 0 times)
+NO-WIKI DV Giochi
+NO-FAME Sinalco (39 page views a day)
+NO-BELIEF Monetization (the article mentions a myth or misconception 0 times)
+NO-FAME Colian Holding (5 page views a day)
+NO-WIKI Nichols plc
+NO-FAME Zilch (company) (24 page views a day)
+NO-FAME Aass Brewery (4 page views a day)
+NO-WIKI Jan Groenendijk (draughts player)
+NO-BELIEF Orbitz (drink) (the article mentions a myth or misconception 0 times)
+NO-FAME Lourche (1 page views a day)
+NO-FAME Gyan chauper (22 page views a day)
+NO-BELIEF Britvic (the article mentions a myth or misconception 1 times)
+NO-BELIEF Mammon (the article mentions a myth or misconception 1 times)
+NO-FAME White Rock Beverages (18 page views a day)
+NO-FAME Apocalypse: The Game of Nuclear Devastation (3 page views a day)
+NO-FAME Ko shogi (21 page views a day)
+NO-FAME Coin counterfeiting (21 page views a day)
+NO-WIKI Aygul Idrisova
+NO-WIKI Escape from Westerville State
+NO-FAME Stewart Holden (2 page views a day)
+NO-FAME Clobber (4 page views a day)
+NO-FAME Histiaea (mythology) (2 page views a day)
+NO-BELIEF Safe deposit box (the article mentions a myth or misconception 0 times)
+NO-BELIEF Financial instrument (the article mentions a myth or misconception 0 times)
+NO-FAME Telegraphic transfer (11 page views a day)
+NO-FAME Simonds Farsons Cisk (14 page views a day)
+NO-WIKI Equivalent Act 1714
+NO-WIKI Nanton Summer Root Beer
+NO-FAME Citrus Products Company (2 page views a day)
+NO-BELIEF Safe (the article mentions a myth or misconception 0 times)
+NO-BELIEF Time value of money (the article mentions a myth or misconception 0 times)
+NO-WIKI Barritt's Ginger Beer
+NO-WIKI Hooop!
+NO-BELIEF Suntory (the article mentions a myth or misconception 0 times)
+NO-FAME Grapette (21 page views a day)
+NO-FAME Caribbean (board game) (1 page views a day)
+NO-WIKI Chasing the girls
+NO-FAME Killebrew Root Beer (3 page views a day)
+NO-FAME Five lines (0 page views a day)
+NO-FAME Ashte kashte (4 page views a day)
+NO-FAME Artos (drink) (19 page views a day)
+NO-FAME Circus Maximus (game) (3 page views a day)
+NO-WIKI Inkan aarre
+NO-FAME Five lei (Romanian coin) (0 page views a day)
+NO-WIKI Rixdollar
+NO-FAME Love of money (24 page views a day)
+NO-WIKI Food Chain Magnate
+NO-WIKI Battles of Westeros
+NO-FAME Shisima (7 page views a day)
+NO-BELIEF La Croix Sparkling Water (the article mentions a myth or misconception 0 times)
+NO-FAME Chromino (4 page views a day)
+NO-WIKI Real de alerce
+NO-WIKI Carat (board game)
+NO-WIKI Mint of Poland
+NO-FAME Fordham & Dominion Brewing Company (2 page views a day)
+NO-WIKI MiWadi
+NO-FAME DoshTracker (0 page views a day)
+NO-FAME Ali Guli Mane (6 page views a day)
+NO-WIKI Cash in lieu of commodities
+NO-WIKI Bluna
+NO-WIKI Elena Altsjoel
+NO-FAME Choko (game) (3 page views a day)
+NO-FAME Sixteen soldiers (12 page views a day)
+NO-FAME Capitol (board game) (1 page views a day)
+NO-BELIEF Demurrage currency (the article mentions a myth or misconception 0 times)
+NO-WIKI The Generic Gangster Chase Game
+NO-FAME Hypergammon (4 page views a day)
+NO-WIKI Helen Gipson
+NO-WIKI Cargo (game)
+NO-FAME Materva (22 page views a day)
+NO-WIKI Dungeon Lords (board game)
+NO-FAME Renju (27 page views a day)
+NO-WIKI Hey Pa! There's a Goat on the Roof
+NO-FAME Merchantrade Asia (3 page views a day)
+NO-FAME Awithlaknannai Mosona (1 page views a day)
+NO-WIKI Stewart's Fountain Classics
+NO-FAME Hoppy (drink) (28 page views a day)
+NO-WIKI Sergey Belosheev
+NO-WIKI Podpiwek
+NO-FAME Broadsides and Boarding Parties (6 page views a day)
+NO-WIKI Amigo Spiele
+NO-WIKI Herd Mentality (party game)
+NO-BELIEF Jolt Cola (the article mentions a myth or misconception 0 times)
+NO-FAME Chaupar (39 page views a day)
+NO-TOPIC Rüdiger Dorn (a person)
+NO-FAME The Final Campaign (0 page views a day)
+NO-WIKI Zoja Golubeva
+NO-FAME Blue Sky Beverage Company (21 page views a day)
+NO-FAME Junk fee (9 page views a day)
+NO-WIKI Coca-Cola Spiced
+NO-FAME Pingit (3 page views a day)
+NO-BELIEF Checkers (the article mentions a myth or misconception 1 times)
+NO-FAME I Vant to Bite Your Finger (5 page views a day)
+NO-FAME Corporación Lindley S.A. (7 page views a day)
+NO-FAME Kia-Ora (33 page views a day)
+NO-FAME Dolly (soft drink) (9 page views a day)
+NO-FAME Bacon soft drink (9 page views a day)
+NO-FAME Daldøs (12 page views a day)
+NO-FAME Fever-Tree (59 page views a day)
+NO-WIKI Stoney (drink)
+NO-FAME Counterfeiting Coin Act 1741 (0 page views a day)
+NO-WIKI Ironport (drink)
+NO-FAME Peralikatuma (3 page views a day)
+NO-WIKI Battle Cattle
+NO-WIKI Flip-O-Potamus
+NO-FAME Conspiracy (board game) (2 page views a day)
+NO-WIKI Scott Abbott
+NO-FAME Dr. Wells (37 page views a day)
+NO-FAME Italian draughts (9 page views a day)
+NO-FAME Forged endorsement (1 page views a day)
+NO-BELIEF Coca-Cola Zero Sugar (the article mentions a myth or misconception 0 times)
+NO-FAME Charles Grant (game designer) (2 page views a day)
+NO-BELIEF Barq's (the article mentions a myth or misconception 0 times)
+PENDING 0.634 Mountain Dew
+PENDING 0.584 Pachisi
+DROP 0.740 Dr Pepper (new candidate)
+PENDING 0.623 List of scams
+PENDING 0.660 Innocent Drinks
+PENDING 0.572 Thirty pieces of silver
+PENDING 0.570 Money
+PENDING 0.662 Irn-Bru
+PENDING 0.665 Cheerwine
+PENDING 0.690 Counterfeit money
+PENDING 0.628 Mahjong
+PENDING 0.603 Charon's obol
+DROP 0.784 Coin (new candidate)
+DROP 0.729 Coca-Cola (new candidate)
+candidates 697, resolved with a real story 14, added 0, waiting for a question 600, bank size 187
