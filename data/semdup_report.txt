@@ -1,16 +1,16 @@
-KEEP 0.531 Hybrid vehicle ~ Carbon footprint
+KEEP 0.564 Poisoned candy myths ~ Corn flakes
+KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
 KEEP 0.509 Napoleon complex ~ Santa Claus
-KEEP 0.553 Gendered associations of pink and blue ~ Dress code
-KEEP 0.585 Twinkie ~ Gelatin desserts
-KEEP 0.520 Blue moon ~ Daylight saving time
-KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
+KEEP 0.544 Chestnut ~ Carrot
+KEEP 0.526 Learning styles ~ Brainstorming
+KEEP 0.531 Hybrid vehicle ~ Carbon footprint
 KEEP 0.547 Influencer marketing ~ Consumerism
-KEEP 0.518 Puff, the Magic Dragon ~ Guinness
-DROP 0.680 Milk ~ Got Milk?
-DROP 0.654 Crop circle ~ Corn flakes
-KEEP 0.574 Tarot ~ Monopoly (game)
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.521 Password strength ~ Pepsodent
-KEEP 0.455 Salem witch trials ~ Guinness
-kept 11 of 15 (limit 3, threshold 0.62)
+KEEP 0.517 USB-C ~ Shopping cart
+KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
+KEEP 0.513 Puff, the Magic Dragon ~ Tooth fairy
+KEEP 0.592 Thanksgiving dinner ~ Cinco de Mayo
+KEEP 0.610 Pencil ~ Crayola
+KEEP 0.561 Glasses ~ 8 Glasses Water
+KEEP 0.595 Haggis ~ Piggly Wiggly
+KEEP 0.594 Bread and salt ~ Breakfast importance
+kept 15 of 15 (limit 3, threshold 0.62)
