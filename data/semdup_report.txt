@@ -1,16 +1,16 @@
-DROP 0.641 Credit card fraud ~ credit cards
-KEEP 0.615 Coffee ~ Breakfast importance
-KEEP 0.522 Computer ~ Pedometer
-KEEP 0.601 Black pepper ~ Carrot
-KEEP 0.595 Haggis ~ Piggly Wiggly
-DROP 0.624 Melatonin as a medication and supplement ~ Breakfast importance
-KEEP 0.578 Mozart effect ~ Cocktail party effect
-KEEP 0.552 Jinx ~ Horned helmet
-KEEP 0.571 Black-eyed pea ~ Carrot
-KEEP 0.527 Hisense ~ supermarket layout
-KEEP 0.596 Tinsel ~ Plastic wrap
-KEEP 0.539 Louis' Lunch ~ Louis Vuitton
-DROP 0.810 Breakfast ~ Breakfast importance
+DROP 0.629 Ring finger ~ Diamond Engagement Ring
+KEEP 0.567 Black cat ~ Black pepper
+KEEP 0.502 Videotelephony ~ Consumerism
+KEEP 0.555 Pizza Margherita ~ Microwave oven
 KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.537 Huawei ~ Louis Vuitton
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.549 Planned obsolescence ~ Brainstorming
+KEEP 0.539 Louis' Lunch ~ Louis Vuitton
+KEEP 0.546 Tennis elbow ~ Massage
+DROP 0.641 Bull ~ Red Bull
+DROP 0.704 Chess ~ Monopoly (game)
+DROP 0.621 Hair of the dog ~ Cocktail party effect
+KEEP 0.580 Electronic cigarette ~ Orange juice
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+KEEP 0.505 Year 2000 problem ~ Santa Claus
+KEEP 0.590 Innocent Drinks ~ Diet soda
+kept 10 of 15 (limit 3, threshold 0.62)
