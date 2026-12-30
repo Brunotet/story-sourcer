@@ -1,16 +1,16 @@
-KEEP 0.537 Piranha ~ Spinach
-KEEP 0.580 Pixel ~ Crayola
-DROP 0.679 Milk ~ Got Milk?
-KEEP 0.548 Bigfoot ~ Horned helmet
-KEEP 0.518 Regional variations of barbecue ~ Spinach
-KEEP 0.569 Fortune cookie ~ Breakfast importance
-DROP 0.810 Breakfast ~ Breakfast importance
-DROP 0.654 Crop circle ~ Corn flakes
-KEEP 0.586 Pasta ~ Carrot
 KEEP 0.575 Mince pie ~ Gelatin desserts
-KEEP 0.530 Hybrid vehicle ~ Carbon footprint
-DROP 0.640 Biotin ~ Hair bleaching
-KEEP 0.574 Tarot ~ Monopoly (game)
+KEEP 0.558 Wood-burning stove ~ Microwave oven
 KEEP 0.579 QWERTY ~ Tea bag
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-kept 10 of 15 (limit 3, threshold 0.62)
+KEEP 0.580 420 (cannabis culture) ~ Dress code
+KEEP 0.567 Himalayan salt ~ Carrot
+KEEP 0.590 Innocent Drinks ~ Diet soda
+KEEP 0.580 Pavlova ~ Calorie
+KEEP 0.499 Eskimo words for snow ~ Tooth fairy
+DROP 0.621 Hair of the dog ~ Cocktail party effect
+DROP 0.624 Melatonin as a medication and supplement ~ Breakfast importance
+KEEP 0.535 Ouija ~ Horned helmet
+DROP 0.640 Biotin ~ Hair bleaching
+DROP 0.704 Chess ~ Monopoly (game)
+KEEP 0.531 Hybrid vehicle ~ Carbon footprint
+KEEP 0.595 Sleep ~ Breakfast importance
+kept 11 of 15 (limit 3, threshold 0.62)
