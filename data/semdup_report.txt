@@ -1,16 +1,16 @@
-KEEP 0.469 Bermuda Triangle ~ Cinco de Mayo
-KEEP 0.587 Lutefisk ~ Carrot
-KEEP 0.578 Mozart effect ~ Cocktail party effect
-KEEP 0.604 Hawthorne effect ~ Cocktail party effect
-KEEP 0.601 Wedding cake ~ Breakfast importance
-KEEP 0.526 Learning styles ~ Brainstorming
-KEEP 0.577 Gas duster ~ Deodorant
-KEEP 0.546 Tennis elbow ~ Massage
-DROP 0.679 Milk ~ Got Milk?
-KEEP 0.556 Chestnut ~ 420 (cannabis culture)
-KEEP 0.471 Black cat ~ Piggly Wiggly
+KEEP 0.547 Influencer marketing ~ Consumerism
+KEEP 0.549 Outlet store ~ Black Friday (shopping)
+DROP 0.704 Chess ~ Monopoly (game)
 KEEP 0.484 Horned helmet ~ Dress code
-KEEP 0.590 Innocent Drinks ~ Diet soda
-KEEP 0.514 Pholcidae ~ Absinthe
+KEEP 0.586 Conching ~ Breakfast importance
+KEEP 0.586 Let them eat cake ~ Breakfast importance
+KEEP 0.604 Hawthorne effect ~ Cocktail party effect
+DROP 0.627 Gatorade ~ Diet soda
+DROP 0.680 Milk ~ Got Milk?
+KEEP 0.503 The Scottish Play ~ Piggly Wiggly
+KEEP 0.481 Paul is dead ~ 10
+KEEP 0.577 Gas duster ~ Deodorant
+DROP 0.624 Sneeze ~ Deodorant
+KEEP 0.552 Tongue map ~ Green tea
 KEEP 0.499 Eskimo words for snow ~ Tooth fairy
-kept 14 of 15 (limit 3, threshold 0.62)
+kept 11 of 15 (limit 3, threshold 0.62)
