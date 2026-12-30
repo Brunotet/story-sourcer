@@ -1,16 +1,16 @@
-KEEP 0.605 Pepsi Challenge ~ Diet soda
-KEEP 0.473 Lady Godiva ~ Mother's Day
-KEEP 0.554 Louis Vuitton ~ Lululemon
-KEEP 0.552 Tongue map ~ Green tea
-KEEP 0.580 Electronic cigarette ~ Orange juice
-KEEP 0.576 Sazerac ~ Absinthe
-KEEP 0.547 Influencer marketing ~ Consumerism
-KEEP 0.544 Chestnut ~ Carrot
-KEEP 0.595 Sleep ~ Breakfast importance
-KEEP 0.579 Loch Ness Monster ~ Tooth fairy
-KEEP 0.522 Computer ~ Pedometer
-KEEP 0.558 Wood-burning stove ~ Microwave oven
-KEEP 0.505 Year 2000 problem ~ Santa Claus
-KEEP 0.498 Software bug ~ Break (work)
-KEEP 0.611 Vitamin D ~ Calorie
-kept 15 of 15 (limit 3, threshold 0.62)
+KEEP 0.537 Piranha ~ Spinach
+KEEP 0.580 Pixel ~ Crayola
+DROP 0.679 Milk ~ Got Milk?
+KEEP 0.548 Bigfoot ~ Horned helmet
+KEEP 0.518 Regional variations of barbecue ~ Spinach
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+DROP 0.810 Breakfast ~ Breakfast importance
+DROP 0.654 Crop circle ~ Corn flakes
+KEEP 0.586 Pasta ~ Carrot
+KEEP 0.575 Mince pie ~ Gelatin desserts
+KEEP 0.530 Hybrid vehicle ~ Carbon footprint
+DROP 0.640 Biotin ~ Hair bleaching
+KEEP 0.574 Tarot ~ Monopoly (game)
+KEEP 0.579 QWERTY ~ Tea bag
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+kept 10 of 15 (limit 3, threshold 0.62)
