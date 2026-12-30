@@ -1,16 +1,16 @@
-KEEP 0.586 Let them eat cake ~ Breakfast importance
-KEEP 0.580 Electronic cigarette ~ Orange juice
-KEEP 0.591 Vitamin B12 ~ Breakfast importance
-DROP 0.656 Christmas tree ~ Christmas lights
+KEEP 0.574 Red velvet cake ~ Gelatin desserts
+KEEP 0.545 Tulip mania ~ Absinthe
+KEEP 0.524 Goldfish ~ Bottled water
 KEEP 0.596 Tinsel ~ Plastic wrap
-KEEP 0.601 Wedding cake ~ Breakfast importance
-KEEP 0.483 Fan death ~ Hawthorne effect
-KEEP 0.590 Innocent Drinks ~ Diet soda
-KEEP 0.577 Gas duster ~ Deodorant
-KEEP 0.538 Headphones ~ Seat belt
-KEEP 0.590 Hydrox ~ Bottled water
-KEEP 0.518 Regional variations of barbecue ~ Spinach
-KEEP 0.571 Black-eyed pea ~ Carrot
-DROP 0.810 Breakfast ~ Breakfast importance
-DROP 0.624 Sneeze ~ Deodorant
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.558 Nostradamus ~ Michelin Guide
+KEEP 0.484 Horned helmet ~ Dress code
+KEEP 0.574 Tarot ~ Monopoly (game)
+KEEP 0.515 Coriolis force ~ Seat belt
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+KEEP 0.526 Learning styles ~ Brainstorming
+KEEP 0.574 Mountain Dew ~ Diet soda
+KEEP 0.555 Pizza Margherita ~ Microwave oven
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.469 Black cat ~ Piggly Wiggly
+KEEP 0.586 Conching ~ Breakfast importance
+kept 14 of 15 (limit 3, threshold 0.62)
