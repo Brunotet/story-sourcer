@@ -1,16 +1,16 @@
-KEEP 0.571 Black-eyed pea ~ Carrot
-KEEP 0.505 Year 2000 problem ~ Santa Claus
-KEEP 0.594 Bread and salt ~ Breakfast importance
-KEEP 0.592 Thanksgiving dinner ~ Cinco de Mayo
-KEEP 0.507 Sony ~ supermarket layout
-KEEP 0.565 Pop Rocks ~ Diet soda
 DROP 0.711 Breakfast cereal ~ Breakfast importance
-DROP 0.634 Bad breath ~ Deodorant
-KEEP 0.563 Mischief Night ~ Cinco de Mayo
-KEEP 0.592 Groundhog Day ~ Valentine's Day
-KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
-KEEP 0.562 Lego ~ Plastic wrap
-KEEP 0.545 Triskaidekaphobia ~ Deodorant
+KEEP 0.592 Irn-Bru ~ Orange juice
+KEEP 0.527 Hisense ~ supermarket layout
+KEEP 0.614 Paleolithic diet ~ Organic food
+KEEP 0.581 Vomitorium ~ Deodorant
+KEEP 0.565 Jack-o'-lantern ~ Tooth fairy
+KEEP 0.537 Piranha ~ Spinach
 KEEP 0.535 Ouija ~ Horned helmet
-DROP 0.624 Sneeze ~ Deodorant
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.531 Smartphone ~ Pedometer
+KEEP 0.558 Nostradamus ~ Michelin Guide
+KEEP 0.520 Blue moon ~ Daylight saving time
+DROP 0.628 Vitamin C ~ Orange juice
+KEEP 0.545 Triskaidekaphobia ~ Deodorant
+KEEP 0.518 Regional variations of barbecue ~ Spinach
+KEEP 0.576 Sazerac ~ Absinthe
+kept 13 of 15 (limit 3, threshold 0.62)
