@@ -1,16 +1,16 @@
-KEEP 0.442 Great Wall of China ~ Carbon footprint
-KEEP 0.544 Medbed ~ Massage
-KEEP 0.515 Salem witch trials ~ Wood-burning stove
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
-KEEP 0.555 Pizza Margherita ~ Microwave oven
-KEEP 0.520 Blue moon ~ Daylight saving time
-KEEP 0.526 Learning styles ~ Brainstorming
-KEEP 0.481 Paul is dead ~ 10
-KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
-KEEP 0.514 Pholcidae ~ Absinthe
-KEEP 0.538 Headphones ~ Seat belt
-KEEP 0.544 Cow tipping ~ Got Milk?
-KEEP 0.558 Nostradamus ~ Michelin Guide
-kept 14 of 15 (limit 3, threshold 0.62)
+DROP 0.641 Credit card fraud ~ credit cards
+KEEP 0.615 Coffee ~ Breakfast importance
+KEEP 0.522 Computer ~ Pedometer
+KEEP 0.601 Black pepper ~ Carrot
+KEEP 0.595 Haggis ~ Piggly Wiggly
+DROP 0.624 Melatonin as a medication and supplement ~ Breakfast importance
+KEEP 0.578 Mozart effect ~ Cocktail party effect
+KEEP 0.552 Jinx ~ Horned helmet
+KEEP 0.571 Black-eyed pea ~ Carrot
+KEEP 0.527 Hisense ~ supermarket layout
+KEEP 0.596 Tinsel ~ Plastic wrap
+KEEP 0.539 Louis' Lunch ~ Louis Vuitton
+DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.581 Vomitorium ~ Deodorant
+KEEP 0.537 Huawei ~ Louis Vuitton
+kept 12 of 15 (limit 3, threshold 0.62)
