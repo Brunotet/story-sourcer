@@ -1,16 +1,16 @@
-KEEP 0.524 Goldfish ~ Bottled water
-KEEP 0.549 Revlon ~ Gillette
-KEEP 0.563 Birthday cake ~ Gelatin desserts
+KEEP 0.484 Horned helmet ~ Dress code
+KEEP 0.587 Lutefisk ~ Carrot
+DROP 0.679 Milk ~ Got Milk?
+KEEP 0.564 Poisoned candy myths ~ Corn flakes
+KEEP 0.590 Hydrox ~ Bottled water
+KEEP 0.549 Planned obsolescence ~ Brainstorming
+KEEP 0.580 Pixel ~ Crayola
+KEEP 0.525 Ouija ~ Deodorant
 KEEP 0.544 Medbed ~ Massage
-KEEP 0.498 Software bug ~ Break (work)
-KEEP 0.561 Glasses ~ 8 Glasses Water
-KEEP 0.565 Toothpaste ~ Gillette
-KEEP 0.601 Black pepper ~ Carrot
-KEEP 0.537 Piranha ~ Spinach
-DROP 0.621 Hair of the dog ~ Cocktail party effect
-KEEP 0.498 Standardized test ~ Calorie
-KEEP 0.550 Jumping the broom ~ Piggly Wiggly
-KEEP 0.587 Hand washing ~ Deodorant
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-DROP 0.641 Bull ~ Red Bull
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.574 Red velvet cake ~ Gelatin desserts
+KEEP 0.614 Paleolithic diet ~ Organic food
+KEEP 0.586 Let them eat cake ~ Breakfast importance
+KEEP 0.579 Loch Ness Monster ~ Tooth fairy
+KEEP 0.574 Mountain Dew ~ Diet soda
+KEEP 0.558 Nostradamus ~ Michelin Guide
+kept 14 of 15 (limit 3, threshold 0.62)
