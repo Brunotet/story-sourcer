@@ -1,16 +1,16 @@
-KEEP 0.575 Mince pie ~ Gelatin desserts
-KEEP 0.558 Wood-burning stove ~ Microwave oven
-KEEP 0.579 QWERTY ~ Tea bag
+KEEP 0.442 Great Wall of China ~ Carbon footprint
+KEEP 0.544 Medbed ~ Massage
+KEEP 0.515 Salem witch trials ~ Wood-burning stove
 KEEP 0.580 420 (cannabis culture) ~ Dress code
-KEEP 0.567 Himalayan salt ~ Carrot
-KEEP 0.590 Innocent Drinks ~ Diet soda
-KEEP 0.580 Pavlova ~ Calorie
-KEEP 0.499 Eskimo words for snow ~ Tooth fairy
-DROP 0.621 Hair of the dog ~ Cocktail party effect
-DROP 0.624 Melatonin as a medication and supplement ~ Breakfast importance
-KEEP 0.535 Ouija ~ Horned helmet
-DROP 0.640 Biotin ~ Hair bleaching
-DROP 0.704 Chess ~ Monopoly (game)
-KEEP 0.531 Hybrid vehicle ~ Carbon footprint
-KEEP 0.595 Sleep ~ Breakfast importance
-kept 11 of 15 (limit 3, threshold 0.62)
+DROP 0.711 Breakfast cereal ~ Breakfast importance
+KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
+KEEP 0.555 Pizza Margherita ~ Microwave oven
+KEEP 0.520 Blue moon ~ Daylight saving time
+KEEP 0.526 Learning styles ~ Brainstorming
+KEEP 0.481 Paul is dead ~ 10
+KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
+KEEP 0.514 Pholcidae ~ Absinthe
+KEEP 0.538 Headphones ~ Seat belt
+KEEP 0.544 Cow tipping ~ Got Milk?
+KEEP 0.558 Nostradamus ~ Michelin Guide
+kept 14 of 15 (limit 3, threshold 0.62)
