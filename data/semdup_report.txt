@@ -1,16 +1,16 @@
-DROP 0.629 Ring finger ~ Diamond Engagement Ring
-KEEP 0.567 Black cat ~ Black pepper
-KEEP 0.502 Videotelephony ~ Consumerism
-KEEP 0.555 Pizza Margherita ~ Microwave oven
-KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.549 Planned obsolescence ~ Brainstorming
-KEEP 0.539 Louis' Lunch ~ Louis Vuitton
-KEEP 0.546 Tennis elbow ~ Massage
-DROP 0.641 Bull ~ Red Bull
-DROP 0.704 Chess ~ Monopoly (game)
-DROP 0.621 Hair of the dog ~ Cocktail party effect
-KEEP 0.580 Electronic cigarette ~ Orange juice
-DROP 0.711 Breakfast cereal ~ Breakfast importance
+KEEP 0.562 Lego ~ Plastic wrap
 KEEP 0.505 Year 2000 problem ~ Santa Claus
-KEEP 0.590 Innocent Drinks ~ Diet soda
-kept 10 of 15 (limit 3, threshold 0.62)
+KEEP 0.561 Glasses ~ 8 Glasses Water
+KEEP 0.510 The Scottish Play ~ Horned helmet
+KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
+KEEP 0.498 Standardized test ~ Calorie
+KEEP 0.594 Bread and salt ~ Breakfast importance
+KEEP 0.567 Himalayan salt ~ Carrot
+KEEP 0.578 Mozart effect ~ Cocktail party effect
+KEEP 0.558 Nostradamus ~ Michelin Guide
+KEEP 0.538 Headphones ~ Seat belt
+KEEP 0.565 Jack-o'-lantern ~ Tooth fairy
+KEEP 0.574 Tarot ~ Monopoly (game)
+DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.595 Sleep ~ Breakfast importance
+kept 14 of 15 (limit 3, threshold 0.62)
