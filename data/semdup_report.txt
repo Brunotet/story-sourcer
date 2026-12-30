@@ -1,16 +1,16 @@
-KEEP 0.564 Poisoned candy myths ~ Corn flakes
-DROP 0.667 Pan de muerto ~ Cinco de Mayo
-KEEP 0.605 Pepsi Challenge ~ Diet soda
-KEEP 0.557 Cheerwine ~ Diet soda
-KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.579 Loch Ness Monster ~ Tooth fairy
-DROP 0.641 Bull ~ Red Bull
-KEEP 0.475 Fan death ~ Red Bull
-KEEP 0.569 Fortune cookie ~ Breakfast importance
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.580 Electronic cigarette ~ Orange juice
-KEEP 0.509 Napoleon complex ~ Santa Claus
-KEEP 0.610 Pencil ~ Crayola
-KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
-DROP 0.654 Crop circle ~ Corn flakes
-kept 11 of 15 (limit 3, threshold 0.62)
+KEEP 0.469 Bermuda Triangle ~ Cinco de Mayo
+KEEP 0.587 Lutefisk ~ Carrot
+KEEP 0.578 Mozart effect ~ Cocktail party effect
+KEEP 0.604 Hawthorne effect ~ Cocktail party effect
+KEEP 0.601 Wedding cake ~ Breakfast importance
+KEEP 0.526 Learning styles ~ Brainstorming
+KEEP 0.577 Gas duster ~ Deodorant
+KEEP 0.546 Tennis elbow ~ Massage
+DROP 0.679 Milk ~ Got Milk?
+KEEP 0.556 Chestnut ~ 420 (cannabis culture)
+KEEP 0.471 Black cat ~ Piggly Wiggly
+KEEP 0.484 Horned helmet ~ Dress code
+KEEP 0.590 Innocent Drinks ~ Diet soda
+KEEP 0.514 Pholcidae ~ Absinthe
+KEEP 0.499 Eskimo words for snow ~ Tooth fairy
+kept 14 of 15 (limit 3, threshold 0.62)
