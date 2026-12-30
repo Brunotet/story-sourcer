@@ -1,16 +1,16 @@
-DROP 0.711 Breakfast cereal ~ Breakfast importance
-KEEP 0.592 Irn-Bru ~ Orange juice
-KEEP 0.527 Hisense ~ supermarket layout
-KEEP 0.614 Paleolithic diet ~ Organic food
-KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.565 Jack-o'-lantern ~ Tooth fairy
-KEEP 0.537 Piranha ~ Spinach
-KEEP 0.535 Ouija ~ Horned helmet
-KEEP 0.531 Smartphone ~ Pedometer
-KEEP 0.558 Nostradamus ~ Michelin Guide
-KEEP 0.520 Blue moon ~ Daylight saving time
-DROP 0.628 Vitamin C ~ Orange juice
-KEEP 0.545 Triskaidekaphobia ~ Deodorant
+KEEP 0.586 Let them eat cake ~ Breakfast importance
+KEEP 0.580 Electronic cigarette ~ Orange juice
+KEEP 0.591 Vitamin B12 ~ Breakfast importance
+DROP 0.656 Christmas tree ~ Christmas lights
+KEEP 0.596 Tinsel ~ Plastic wrap
+KEEP 0.601 Wedding cake ~ Breakfast importance
+KEEP 0.483 Fan death ~ Hawthorne effect
+KEEP 0.590 Innocent Drinks ~ Diet soda
+KEEP 0.577 Gas duster ~ Deodorant
+KEEP 0.538 Headphones ~ Seat belt
+KEEP 0.590 Hydrox ~ Bottled water
 KEEP 0.518 Regional variations of barbecue ~ Spinach
-KEEP 0.576 Sazerac ~ Absinthe
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.571 Black-eyed pea ~ Carrot
+DROP 0.810 Breakfast ~ Breakfast importance
+DROP 0.624 Sneeze ~ Deodorant
+kept 12 of 15 (limit 3, threshold 0.62)
