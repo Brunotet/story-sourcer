@@ -1,16 +1,16 @@
-KEEP 0.547 Influencer marketing ~ Consumerism
-KEEP 0.549 Outlet store ~ Black Friday (shopping)
-DROP 0.704 Chess ~ Monopoly (game)
-KEEP 0.484 Horned helmet ~ Dress code
-KEEP 0.586 Conching ~ Breakfast importance
-KEEP 0.586 Let them eat cake ~ Breakfast importance
-KEEP 0.604 Hawthorne effect ~ Cocktail party effect
-DROP 0.627 Gatorade ~ Diet soda
+KEEP 0.574 Red velvet cake ~ Gelatin desserts
+KEEP 0.520 Blue moon ~ Daylight saving time
+KEEP 0.556 Chestnut ~ 420 (cannabis culture)
+KEEP 0.509 Napoleon complex ~ Santa Claus
+KEEP 0.551 Goldfish ~ farmed salmon
+KEEP 0.591 Vitamin B12 ~ Breakfast importance
+KEEP 0.531 Hybrid vehicle ~ Carbon footprint
+KEEP 0.522 Computer ~ Pedometer
+KEEP 0.580 Electronic cigarette ~ Orange juice
 DROP 0.680 Milk ~ Got Milk?
-KEEP 0.503 The Scottish Play ~ Piggly Wiggly
+KEEP 0.562 Lego ~ Plastic wrap
+KEEP 0.538 Headphones ~ Seat belt
+DROP 0.621 Hair of the dog ~ Cocktail party effect
+KEEP 0.510 The Scottish Play ~ Horned helmet
 KEEP 0.481 Paul is dead ~ 10
-KEEP 0.577 Gas duster ~ Deodorant
-DROP 0.624 Sneeze ~ Deodorant
-KEEP 0.552 Tongue map ~ Green tea
-KEEP 0.499 Eskimo words for snow ~ Tooth fairy
-kept 11 of 15 (limit 3, threshold 0.62)
+kept 13 of 15 (limit 3, threshold 0.62)
