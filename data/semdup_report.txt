@@ -1,16 +1,16 @@
-KEEP 0.564 Poisoned candy myths ~ Corn flakes
-KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
-KEEP 0.509 Napoleon complex ~ Santa Claus
-KEEP 0.544 Chestnut ~ Carrot
-KEEP 0.526 Learning styles ~ Brainstorming
-KEEP 0.531 Hybrid vehicle ~ Carbon footprint
-KEEP 0.547 Influencer marketing ~ Consumerism
-KEEP 0.517 USB-C ~ Shopping cart
-KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
-KEEP 0.513 Puff, the Magic Dragon ~ Tooth fairy
-KEEP 0.592 Thanksgiving dinner ~ Cinco de Mayo
-KEEP 0.610 Pencil ~ Crayola
+KEEP 0.524 Goldfish ~ Bottled water
+KEEP 0.549 Revlon ~ Gillette
+KEEP 0.563 Birthday cake ~ Gelatin desserts
+KEEP 0.544 Medbed ~ Massage
+KEEP 0.498 Software bug ~ Break (work)
 KEEP 0.561 Glasses ~ 8 Glasses Water
-KEEP 0.595 Haggis ~ Piggly Wiggly
-KEEP 0.594 Bread and salt ~ Breakfast importance
-kept 15 of 15 (limit 3, threshold 0.62)
+KEEP 0.565 Toothpaste ~ Gillette
+KEEP 0.601 Black pepper ~ Carrot
+KEEP 0.537 Piranha ~ Spinach
+DROP 0.621 Hair of the dog ~ Cocktail party effect
+KEEP 0.498 Standardized test ~ Calorie
+KEEP 0.550 Jumping the broom ~ Piggly Wiggly
+KEEP 0.587 Hand washing ~ Deodorant
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+DROP 0.641 Bull ~ Red Bull
+kept 12 of 15 (limit 3, threshold 0.62)
