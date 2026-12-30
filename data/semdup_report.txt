@@ -1,16 +1,16 @@
-KEEP 0.562 Lego ~ Plastic wrap
-KEEP 0.505 Year 2000 problem ~ Santa Claus
-KEEP 0.561 Glasses ~ 8 Glasses Water
-KEEP 0.510 The Scottish Play ~ Horned helmet
-KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
 KEEP 0.498 Standardized test ~ Calorie
-KEEP 0.594 Bread and salt ~ Breakfast importance
-KEEP 0.567 Himalayan salt ~ Carrot
-KEEP 0.578 Mozart effect ~ Cocktail party effect
-KEEP 0.558 Nostradamus ~ Michelin Guide
-KEEP 0.538 Headphones ~ Seat belt
-KEEP 0.565 Jack-o'-lantern ~ Tooth fairy
-KEEP 0.574 Tarot ~ Monopoly (game)
-DROP 0.627 Gatorade ~ Diet soda
-KEEP 0.595 Sleep ~ Breakfast importance
-kept 14 of 15 (limit 3, threshold 0.62)
+DROP 0.686 Yaupon tea ~ Green tea
+DROP 0.641 Bull ~ Red Bull
+KEEP 0.580 420 (cannabis culture) ~ Dress code
+KEEP 0.596 Tinsel ~ Plastic wrap
+KEEP 0.557 Cheerwine ~ Diet soda
+KEEP 0.580 Pixel ~ Crayola
+KEEP 0.524 Goldfish ~ Bottled water
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+DROP 0.654 Crop circle ~ Corn flakes
+KEEP 0.574 Mountain Dew ~ Diet soda
+KEEP 0.580 Rabbit's foot ~ Easter Bunny
+KEEP 0.590 Hydrox ~ Bottled water
+KEEP 0.586 Conching ~ Breakfast importance
+KEEP 0.563 Mischief Night ~ Cinco de Mayo
+kept 12 of 15 (limit 3, threshold 0.62)
