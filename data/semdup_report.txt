@@ -1,16 +1,16 @@
-KEEP 0.505 Password manager ~ Pepsodent
-KEEP 0.442 Roswell incident ~ Cinco de Mayo
-KEEP 0.580 Pavlova ~ Calorie
-KEEP 0.614 Paleolithic diet ~ Organic food
+KEEP 0.536 Gumbo ~ Cinco de Mayo
+KEEP 0.574 Mountain Dew ~ Diet soda
 KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
-KEEP 0.517 USB-C ~ Shopping cart
+KEEP 0.503 The Scottish Play ~ Piggly Wiggly
+KEEP 0.546 Tennis elbow ~ Massage
+KEEP 0.576 Sazerac ~ Absinthe
+KEEP 0.522 Computer ~ Pedometer
+KEEP 0.544 Cow tipping ~ Got Milk?
+KEEP 0.581 Vomitorium ~ Deodorant
+KEEP 0.562 Lego ~ Plastic wrap
+KEEP 0.611 Vitamin D ~ Calorie
 KEEP 0.594 Bread and salt ~ Breakfast importance
-KEEP 0.532 Louis' Lunch ~ Breakfast importance
-KEEP 0.592 Thanksgiving dinner ~ Cinco de Mayo
-KEEP 0.563 Birthday cake ~ Gelatin desserts
-KEEP 0.498 Standardized test ~ Calorie
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-KEEP 0.595 Haggis ~ Piggly Wiggly
-KEEP 0.569 Fortune cookie ~ Breakfast importance
-DROP 0.641 Credit card fraud ~ credit cards
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.574 Red velvet cake ~ Gelatin desserts
+DROP 0.686 Break a leg ~ Break (work)
+KEEP 0.565 Pop Rocks ~ Diet soda
+kept 14 of 15 (limit 3, threshold 0.62)
