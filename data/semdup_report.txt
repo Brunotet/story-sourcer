@@ -1,16 +1,16 @@
-KEEP 0.515 Coriolis force ~ Seat belt
-KEEP 0.557 Friday the 13th ~ Daylight saving time
-KEEP 0.611 Vitamin D ~ Calorie
-KEEP 0.565 Jack-o'-lantern ~ Tooth fairy
-KEEP 0.590 Innocent Drinks ~ Diet soda
-DROP 0.627 Infant formula ~ Got Milk?
-KEEP 0.588 High five ~ Cocktail party effect
-KEEP 0.538 Headphones ~ Seat belt
-KEEP 0.544 Chestnut ~ Carrot
-KEEP 0.547 Influencer marketing ~ Consumerism
-KEEP 0.588 Polygraph ~ Pedometer
-KEEP 0.473 Lady Godiva ~ Mother's Day
-KEEP 0.484 Horned helmet ~ Dress code
-KEEP 0.564 Poisoned candy myths ~ Corn flakes
-KEEP 0.517 USB-C ~ Shopping cart
-kept 14 of 15 (limit 3, threshold 0.62)
+KEEP 0.585 Twinkie ~ Gelatin desserts
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
+KEEP 0.521 Password strength ~ Pepsodent
+KEEP 0.536 Gumbo ~ Cinco de Mayo
+KEEP 0.576 Chop suey ~ Organic food
+KEEP 0.514 Pholcidae ~ Absinthe
+KEEP 0.520 Blue moon ~ Daylight saving time
+KEEP 0.562 Lego ~ Plastic wrap
+KEEP 0.509 Napoleon complex ~ Santa Claus
+KEEP 0.586 Pasta ~ Carrot
+KEEP 0.572 Wreath ~ Christmas lights
+KEEP 0.580 Pixel ~ Crayola
+KEEP 0.576 Sazerac ~ Absinthe
+KEEP 0.544 Cow tipping ~ Got Milk?
+kept 15 of 15 (limit 3, threshold 0.62)
