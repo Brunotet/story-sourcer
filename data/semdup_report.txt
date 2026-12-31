@@ -1,16 +1,16 @@
-KEEP 0.499 Dell ~ Self-checkout
-KEEP 0.552 Tongue map ~ Green tea
-DROP 0.641 Credit card fraud ~ credit cards
-DROP 0.686 Yaupon tea ~ Green tea
-KEEP 0.531 Smartphone ~ Pedometer
-KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.549 Outlet store ~ Black Friday (shopping)
-KEEP 0.523 Huawei ~ Carbon footprint
-KEEP 0.530 Hisense ~ supermarkets
-DROP 0.704 Chess ~ Monopoly (game)
-KEEP 0.606 Jack-o'-lantern ~ Ring a Ring o' Roses
-KEEP 0.550 Knocking on wood ~ Cocktail party effect
-KEEP 0.480 Salem witch trials ~ 420 (cannabis culture)
-KEEP 0.505 Year 2000 problem ~ Santa Claus
-KEEP 0.563 Mischief Night ~ Cinco de Mayo
+KEEP 0.575 Mince pie ~ Gelatin desserts
+KEEP 0.574 Mountain Dew ~ Diet soda
+KEEP 0.513 Sony ~ supermarkets
+DROP 0.628 Vitamin C ~ Orange juice
+KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
+DROP 0.667 Pan de muerto ~ Cinco de Mayo
+KEEP 0.553 Gendered associations of pink and blue ~ Dress code
+KEEP 0.549 Planned obsolescence ~ Brainstorming
+KEEP 0.616 Sauerkraut ~ Spinach
+KEEP 0.563 Birthday cake ~ Gelatin desserts
+DROP 0.621 Hair of the dog ~ Cocktail party effect
+KEEP 0.551 Goldfish ~ farmed salmon
+KEEP 0.604 Hawthorne effect ~ Cocktail party effect
+KEEP 0.555 Pizza Margherita ~ Microwave oven
+KEEP 0.597 Wreath ~ Ring a Ring o' Roses
 kept 12 of 15 (limit 3, threshold 0.62)
