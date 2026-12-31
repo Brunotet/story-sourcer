@@ -1,16 +1,16 @@
-KEEP 0.577 Gas duster ~ Deodorant
-KEEP 0.530 Hybrid vehicle ~ Carbon footprint
-KEEP 0.586 Pasta ~ Carrot
-KEEP 0.590 Hydrox ~ Bottled water
-KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
-DROP 0.679 Milk ~ Got Milk?
-KEEP 0.601 Wedding cake ~ Breakfast importance
-KEEP 0.518 Regional variations of barbecue ~ Spinach
-KEEP 0.579 Loch Ness Monster ~ Tooth fairy
+KEEP 0.515 Coriolis force ~ Seat belt
+KEEP 0.557 Friday the 13th ~ Daylight saving time
+KEEP 0.611 Vitamin D ~ Calorie
+KEEP 0.565 Jack-o'-lantern ~ Tooth fairy
+KEEP 0.590 Innocent Drinks ~ Diet soda
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.588 High five ~ Cocktail party effect
 KEEP 0.538 Headphones ~ Seat belt
-KEEP 0.537 Jinx ~ Piggly Wiggly
-KEEP 0.442 Roswell incident ~ Cinco de Mayo
-KEEP 0.563 Birthday cake ~ Gelatin desserts
-KEEP 0.571 Black-eyed pea ~ Carrot
-KEEP 0.563 Mischief Night ~ Cinco de Mayo
+KEEP 0.544 Chestnut ~ Carrot
+KEEP 0.547 Influencer marketing ~ Consumerism
+KEEP 0.588 Polygraph ~ Pedometer
+KEEP 0.473 Lady Godiva ~ Mother's Day
+KEEP 0.484 Horned helmet ~ Dress code
+KEEP 0.564 Poisoned candy myths ~ Corn flakes
+KEEP 0.517 USB-C ~ Shopping cart
 kept 14 of 15 (limit 3, threshold 0.62)
