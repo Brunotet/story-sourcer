@@ -1,16 +1,16 @@
-KEEP 0.574 Mountain Dew ~ Diet soda
-KEEP 0.523 Huawei ~ Carbon footprint
-KEEP 0.591 Vitamin B12 ~ Breakfast importance
-KEEP 0.580 Pavlova ~ Calorie
-KEEP 0.604 Hawthorne effect ~ Cocktail party effect
-KEEP 0.574 Tarot ~ Monopoly (game)
-DROP 0.667 Pan de muerto ~ Cinco de Mayo
-KEEP 0.545 Pencil ~ Break (work)
-KEEP 0.576 Chop suey ~ Organic food
-KEEP 0.442 Great Wall of China ~ Carbon footprint
-KEEP 0.544 Cow tipping ~ Got Milk?
-KEEP 0.544 Chestnut ~ Carrot
-DROP 0.621 Hair of the dog ~ Cocktail party effect
-KEEP 0.565 Jack-o'-lantern ~ Tooth fairy
-DROP 0.686 Break a leg ~ Break (work)
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.513 Puff, the Magic Dragon ~ Tooth fairy
+KEEP 0.561 Trophy ~ Monopoly (game)
+DROP 0.641 Credit card fraud ~ credit cards
+KEEP 0.615 Coffee ~ Breakfast importance
+KEEP 0.562 Lego ~ Plastic wrap
+KEEP 0.532 Louis' Lunch ~ Breakfast importance
+KEEP 0.498 Standardized test ~ Calorie
+KEEP 0.567 Himalayan salt ~ Carrot
+KEEP 0.525 Ouija ~ Deodorant
+KEEP 0.580 Rabbit's foot ~ Easter Bunny
+KEEP 0.580 Electronic cigarette ~ Orange juice
+KEEP 0.499 Eskimo words for snow ~ Tooth fairy
+KEEP 0.469 Bermuda Triangle ~ Cinco de Mayo
+DROP 0.704 Chess ~ Monopoly (game)
+KEEP 0.588 High five ~ Cocktail party effect
+kept 13 of 15 (limit 3, threshold 0.62)
