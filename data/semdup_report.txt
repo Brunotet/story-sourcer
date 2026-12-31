@@ -1,16 +1,16 @@
-KEEP 0.524 Goldfish ~ Bottled water
-KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-KEEP 0.565 Pop Rocks ~ Diet soda
 KEEP 0.473 Lady Godiva ~ Mother's Day
-KEEP 0.597 Wreath ~ Ring a Ring o' Roses
+KEEP 0.558 Nostradamus ~ Michelin Guide
+KEEP 0.605 Pepsi Challenge ~ Diet soda
+KEEP 0.565 Toothpaste ~ Gillette
+DROP 0.667 Pan de muerto ~ Cinco de Mayo
+KEEP 0.591 High five ~ 420 (cannabis culture)
 DROP 0.641 Credit card fraud ~ credit cards
-DROP 0.686 Yaupon tea ~ Green tea
-DROP 0.704 Chess ~ Monopoly (game)
-KEEP 0.525 Ouija ~ Deodorant
-KEEP 0.545 Triskaidekaphobia ~ Deodorant
-KEEP 0.539 Gas stove ~ Microwave oven
-KEEP 0.599 Halloween ~ Cinco de Mayo
-KEEP 0.537 Piranha ~ Spinach
-KEEP 0.594 Bread and salt ~ Breakfast importance
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.503 The Scottish Play ~ Piggly Wiggly
+KEEP 0.580 Pavlova ~ Calorie
+KEEP 0.574 Mountain Dew ~ Diet soda
+KEEP 0.586 Conching ~ Breakfast importance
+KEEP 0.604 Hawthorne effect ~ Cocktail party effect
+KEEP 0.514 Pholcidae ~ Absinthe
+KEEP 0.596 Tinsel ~ Plastic wrap
+KEEP 0.588 Polygraph ~ Pedometer
+kept 13 of 15 (limit 3, threshold 0.62)
