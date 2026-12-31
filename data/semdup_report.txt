@@ -1,16 +1,16 @@
-KEEP 0.536 Gumbo ~ Cinco de Mayo
-KEEP 0.574 Mountain Dew ~ Diet soda
-KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
-KEEP 0.503 The Scottish Play ~ Piggly Wiggly
-KEEP 0.546 Tennis elbow ~ Massage
-KEEP 0.576 Sazerac ~ Absinthe
-KEEP 0.522 Computer ~ Pedometer
-KEEP 0.544 Cow tipping ~ Got Milk?
-KEEP 0.581 Vomitorium ~ Deodorant
-KEEP 0.562 Lego ~ Plastic wrap
-KEEP 0.611 Vitamin D ~ Calorie
-KEEP 0.594 Bread and salt ~ Breakfast importance
-KEEP 0.574 Red velvet cake ~ Gelatin desserts
-DROP 0.686 Break a leg ~ Break (work)
-KEEP 0.565 Pop Rocks ~ Diet soda
+KEEP 0.517 Hot Wheels ~ Red Bull
+KEEP 0.563 Mischief Night ~ Cinco de Mayo
+KEEP 0.574 Tarot ~ Monopoly (game)
+KEEP 0.604 Hawthorne effect ~ Cocktail party effect
+KEEP 0.561 Trophy ~ Monopoly (game)
+KEEP 0.610 Happy Birthday to You ~ Valentine's Day
+KEEP 0.475 Fan death ~ Red Bull
+KEEP 0.552 Tongue map ~ Green tea
+KEEP 0.442 Roswell incident ~ Cinco de Mayo
+DROP 0.664 Christmas stocking ~ Santa Claus
+KEEP 0.498 Standardized test ~ Calorie
+KEEP 0.544 Chestnut ~ Carrot
+KEEP 0.498 Software bug ~ Break (work)
+KEEP 0.583 Strudel ~ Absinthe
+KEEP 0.481 Paul is dead ~ 10
 kept 14 of 15 (limit 3, threshold 0.62)
