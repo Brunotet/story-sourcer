@@ -1,16 +1,16 @@
-KEEP 0.560 Spaghetti-tree hoax ~ farmed salmon
-DROP 0.641 Credit card fraud ~ credit cards
-DROP 0.680 Milk ~ Got Milk?
-KEEP 0.509 Napoleon complex ~ Santa Claus
-KEEP 0.553 Gendered associations of pink and blue ~ Dress code
-KEEP 0.516 Videotelephony ~ Sony
-KEEP 0.531 Hybrid vehicle ~ Carbon footprint
-DROP 0.654 Low-carbohydrate diet ~ Spinach
-KEEP 0.563 Mischief Night ~ Cinco de Mayo
-DROP 0.656 Christmas tree ~ Christmas lights
-KEEP 0.498 Software bug ~ Break (work)
-KEEP 0.549 Outlet store ~ Black Friday (shopping)
-KEEP 0.567 Himalayan salt ~ Carrot
-KEEP 0.518 Regional variations of barbecue ~ Spinach
-KEEP 0.552 Tongue map ~ Green tea
-kept 11 of 15 (limit 3, threshold 0.62)
+KEEP 0.599 Halloween ~ Cinco de Mayo
+KEEP 0.562 Lego ~ Plastic wrap
+KEEP 0.596 Tinsel ~ Plastic wrap
+KEEP 0.530 Hybrid vehicle ~ Carbon footprint
+KEEP 0.616 Sauerkraut ~ Spinach
+KEEP 0.574 Mountain Dew ~ Diet soda
+KEEP 0.571 Black-eyed pea ~ Carrot
+KEEP 0.556 Chestnut ~ 420 (cannabis culture)
+DROP 0.664 Christmas stocking ~ Santa Claus
+KEEP 0.537 Jinx ~ Ring a Ring o' Roses
+KEEP 0.580 Pavlova ~ Calorie
+KEEP 0.520 Blue moon ~ Daylight saving time
+KEEP 0.505 Year 2000 problem ~ Santa Claus
+KEEP 0.536 Gumbo ~ Cinco de Mayo
+KEEP 0.545 Tulip mania ~ Absinthe
+kept 14 of 15 (limit 3, threshold 0.62)
