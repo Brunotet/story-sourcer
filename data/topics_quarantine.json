@@ -1,806 +1,1266 @@
 [
- {
-  "q": "Where did the idea of ready‑to‑eat breakfast pastries come from?",
-  "title": "Pop-Tarts"
- },
- {
-  "q": "Why do people trust acetaminophen as a safe pain reliever?",
-  "title": "Tylenol"
- },
- {
-  "q": "Where did the belief that delayed payment is risk‑free arise?",
-  "title": "Buy now, pay later"
- },
- {
-  "q": "Why do people believe seat belts are always the safest option?",
-  "title": "Seat belt"
- },
- {
-  "q": "Where did the claim that protein bars are a complete meal replacement originate?",
-  "title": "Protein bar"
- },
- {
-  "q": "Why do people believe strict dress codes enhance professionalism?",
-  "title": "Dress code"
- },
- {
-  "q": "Why do people believe self‑checkout saves time for everyone?",
-  "title": "Self-checkout"
- },
- {
-  "q": "Why do people think air fresheners improve indoor air quality?",
-  "title": "Air freshener"
- },
- {
-  "q": "Where did the idea that whole grain bread is always better originate?",
-  "title": "Whole wheat bread"
- },
- {
-  "q": "Why do people think regular massages boost immune function?",
-  "title": "Massage"
- },
- {
-  "q": "Why do people believe bullet journals improve time management?",
-  "title": "Bullet journal"
- },
- {
-  "q": "Why do people believe formal mentorship programs speed career growth?",
-  "title": "Mentorship"
- },
- {
-  "q": "Why do people believe instant coffee is inferior to brewed coffee?",
-  "title": "Instant coffee"
- },
- {
-  "q": "Why do people believe almond milk is nutritionally equivalent to dairy milk?",
-  "title": "Almond milk"
- },
- {
-  "q": "Why do people believe eating a snack at night causes weight gain?",
-  "title": "Snack"
- },
- {
-  "q": "Why do people believe artificial flavors are unsafe?",
-  "title": "Flavoring"
- },
- {
-  "q": "Why do people believe sugar substitutes are completely calorie‑free?",
-  "title": "Sugar substitute"
- },
- {
-  "q": "Why do people believe green tea boosts metabolism?",
-  "title": "Green tea"
- },
- {
-  "q": "Why do people believe fruit smoothies are always a healthy choice?",
-  "title": "Smoothie"
- },
- {
-  "q": "Why do people believe fast food is always unhealthy?",
-  "title": "Fast food"
- },
- {
-  "q": "Why do people believe sunscreen prevents all skin aging?",
-  "title": "Sunscreen"
- },
- {
-  "q": "Why do people believe a cashless society is inevitable?",
-  "title": "Cashless society"
- },
- {
-  "q": "Why do people believe price matching guarantees the lowest price?",
-  "title": "Price-based selling"
- },
- {
-  "q": "Why do people believe extended warranties are always worth it?",
-  "title": "Extended warranty"
- },
- {
-  "q": "Why do people assume checking email first thing improves efficiency?",
-  "title": "Email"
- },
- {
-  "q": "Why do people think having a personal coffee mug boosts workplace identity?",
-  "title": "Mug"
- },
- {
-  "q": "Why do people believe sticky notes help retain information better?",
-  "title": "Post-it note"
- },
- {
-  "q": "Why do people believe Low‑sodium diet prevents hypertension?",
-  "title": "Low sodium diet"
- },
- {
-  "q": "Why do people think Fermented foods improve gut health?",
-  "title": "Fermentation in food processing"
- },
- {
-  "q": "Why do people believe Soy sauce is high in protein?",
-  "title": "Soy sauce"
- },
- {
-  "q": "Why do people believe conditioner makes hair healthier, not just smoother?",
-  "title": "Hair conditioner"
- },
- {
-  "q": "Why do people think having tea in the afternoon aids digestion?",
-  "title": "Tea (meal)"
- },
- {
-  "q": "Why do people think air fryers make food healthier than deep‑frying?",
-  "title": "Convection oven"
- },
- {
-  "q": "Why do people think using discount codes guarantees lower prices?",
-  "title": "Coupon"
- },
- {
-  "q": "Why do people think subscription boxes always give great value for money?",
-  "title": "Subscription box"
- },
- {
-  "q": "Why do people think instant noodles are a quick, balanced meal?",
-  "title": "Instant noodles"
- },
- {
-  "q": "Why do people think reusable bottles always reduce plastic waste?",
-  "title": "Reuse of bottles"
- },
- {
-  "q": "Why do people claim noise‑cancelling headphones reduce stress?",
-  "title": "Noise-cancelling headphones"
- },
- {
-  "q": "Why do people believe Black coffee is the best way to stay awake?",
-  "title": "Coffee"
- },
- {
-  "q": "Why do people believe Yoga mat improves practice?",
-  "title": "Yoga mat"
- },
- {
-  "q": "Why do people believe Lottery ticket is a quick path to wealth?",
-  "title": "Lottery"
- },
- {
-  "q": "Why do people believe raw food diets detoxify the body?",
-  "title": "Raw foodism"
- },
- {
-  "q": "Why do people believe MCT oil burns fat instantly?",
-  "title": "Medium-chain triglyceride"
- },
- {
-  "q": "Why do people believe limited time offers create real scarcity?",
-  "title": "Sales promotion"
- },
- {
-  "q": "Why do people believe subscription models are cheaper than buying outright?",
-  "title": "Subscription business model"
- },
- {
-  "q": "Why do people believe Red Nose Day started as a comedy fundraiser?",
-  "title": "Comic Relief"
- },
- {
-  "q": "Why do people believe darker coffee has more caffeine?",
-  "title": "Coffee roasting"
- },
- {
-  "q": "Why do people believe handkerchiefs are more hygienic than tissues?",
-  "title": "Handkerchief"
- },
- {
-  "q": "Why do people believe a set‑top box can boost TV picture quality on its own?",
-  "title": "Set-top box"
- },
- {
-  "q": "Why do people believe cosmetics are always safe for every skin type?",
-  "title": "Cosmetics"
- },
- {
-  "q": "Why do people believe S&H Green Stamps are still used for modern shopping rewards?",
-  "title": "S&H Green Stamps"
- },
- {
-  "q": "Why do people believe Club Nintendo still offers free physical game rewards?",
-  "title": "Club Nintendo"
- },
- {
-  "q": "Why do people believe Nike is just another shoe brand?",
-  "title": "Nike (mythology)"
- },
- {
-  "q": "Why do people believe Four Loko contains caffeine?",
-  "title": "Four Loko"
- },
- {
-  "q": "Why do people believe Wowcher deals are always bargains?",
-  "title": "Wowcher"
- },
- {
-  "q": "Why do people believe Ensogo deals are always bargains?",
-  "title": "Ensogo"
- },
- {
-  "q": "Why do people believe Lite-Brite is a classic toy?",
-  "title": "Lite-Brite"
- },
- {
-  "q": "Why do people think streaming video always uses less data than downloading?",
-  "title": "Video on demand"
- },
- {
-  "q": "Why do people assume cloud storage is automatically secure?",
-  "title": "Cloud storage"
- },
- {
-  "q": "Why do people think smart home devices always save energy?",
-  "title": "Home automation"
- },
- {
-  "q": "Why do people assume online dating guarantees better matches?",
-  "title": "Online dating"
- },
- {
-  "q": "Why do people think longer passwords are always more secure?",
-  "title": "Password strength"
- },
- {
-  "q": "Why do people believe visiting theme parks guarantees family happiness?",
-  "title": "Amusement park"
- },
- {
-  "q": "Why do people believe going postal is a common workplace phenomenon?",
-  "title": "Going postal"
- },
- {
-  "q": "Why do people believe the Bud Light boycott is solely about the brand's marketing?",
-  "title": "Bud Light boycott"
- },
- {
-  "q": "Why do people believe Kellogg's products are the healthiest breakfast option?",
-  "title": "Kellogg's"
- },
- {
-  "q": "Why do people believe sarsaparilla is a type of root beer?",
-  "title": "Sarsaparilla (drink)"
- },
- {
-  "q": "Why do people believe a wallet is only for storing cash and not cards?",
-  "title": "Wallet"
- },
- {
-  "q": "Why do people think grits are just a thick soup rather than a breakfast porridge?",
-  "title": "Grits"
- },
- {
-  "q": "Why do people believe tampons are unsafe and cause toxic shock syndrome?",
-  "title": "Tampon"
- },
- {
-  "q": "Why do people believe gyros is just a Greek sandwich?",
-  "title": "Gyros"
- },
- {
-  "q": "Why do people believe fish and chips is the national dish of the United Kingdom?",
-  "title": "Fish and chips"
- },
- {
-  "q": "Why do people believe hair bleaching is harmful to hair?",
-  "title": "Hair bleaching"
- },
- {
-  "q": "Why do people believe the Tom Collins is a gin and soda drink?",
-  "title": "Tom Collins"
- },
- {
-  "q": "Why do people believe Sparks is a harmless energy drink?",
-  "title": "Sparks (drink)"
- },
- {
-  "q": "Why do people believe wearable technology is only smartwatches?",
-  "title": "Wearable technology"
- },
- {
-  "q": "Why do people believe Milo is a healthy breakfast drink?",
-  "title": "Milo (drink)"
- },
- {
-  "q": "Why do people believe 5-hour Energy can replace a full meal?",
-  "title": "5-hour Energy"
- },
- {
-  "q": "Why do people believe schoolies week is an official school holiday?",
-  "title": "Schoolies week"
- },
- {
-  "q": "Why do people believe Hong Kong–style milk tea is the same as regular milk tea?",
-  "title": "Hong Kong–style milk tea"
- },
- {
-  "q": "Why do people believe tonic water is just sweetened water?",
-  "title": "Tonic water"
- },
- {
-  "q": "Why do people believe a satchel is only for books?",
-  "title": "Satchel"
- },
- {
-  "q": "Why do people believe Panda Express serves authentic Chinese cuisine?",
-  "title": "Panda Express"
- },
- {
-  "q": "Why do people believe naturopathy can cure all diseases?",
-  "title": "Naturopathy"
- },
- {
-  "q": "Why do people believe Dollar Shave Club delivers razors by mail?",
-  "title": "Dollar Shave Club"
- },
- {
-  "q": "Why do people believe Lipovitan is a Japanese energy drink?",
-  "title": "Lipovitan"
- },
- {
-  "q": "Why do people believe vegetarianism means avoiding all animal products?",
-  "title": "Vegetarianism"
- },
- {
-  "q": "Why do people believe Arm & Hammer is just a baking soda brand?",
-  "title": "Arm & Hammer"
- },
- {
-  "q": "Why do people believe haute cuisine is only about fancy French dishes?",
-  "title": "Haute cuisine"
- },
- {
-  "q": "Why do people believe Scrub Daddy is the only sponge that changes texture with water temperature?",
-  "title": "Scrub Daddy"
- },
- {
-  "q": "Why do people believe online shopping is the only convenient way to buy groceries?",
-  "title": "Online shopping"
- },
- {
-  "q": "Why do people believe Crayola crayons are only for kids?",
-  "title": "Crayola"
- },
- {
-  "q": "Why do people believe Carabao Energy Drink is the most popular energy drink in Thailand?",
-  "title": "Carabao Energy Drink"
- },
- {
-  "q": "Why do people believe Castile soap is the healthiest soap?",
-  "title": "Castile soap"
- },
- {
-  "q": "Why do people believe Smartphones are indispensable for daily life?",
-  "title": "Smartphone"
- },
- {
-  "q": "Why do people believe a rickey contains sugar?",
-  "title": "Rickey (cocktail)"
- },
- {
-  "q": "Why do people believe a toupée is a permanent hair replacement?",
-  "title": "Toupée"
- },
- {
-  "q": "Why do people believe American Eagle Outfitters offers the most fashionable casual wear?",
-  "title": "American Eagle Outfitters"
- },
- {
-  "q": "Why do people believe African black soap is only for black skin?",
-  "title": "African black soap"
- },
- {
-  "q": "Why do people believe Matcha is just any green tea?",
-  "title": "Matcha"
- },
- {
-  "q": "Why do people believe dim sum is only served during Chinese New Year?",
-  "title": "Dim sum"
- },
- {
-  "q": "Why do people believe ginger ale is an ale?",
-  "title": "Ginger ale"
- },
- {
-  "q": "Why do people believe fried chicken is a healthy meal?",
-  "title": "Fried chicken"
- },
- {
-  "q": "Why do people believe Ajax is only a mild cleaner?",
-  "title": "Ajax (cleaning product)"
- },
- {
-  "q": "Why do people believe a Hoosier cabinet is just a regular kitchen cabinet?",
-  "title": "Hoosier cabinet"
- },
- {
-  "q": "Why do people believe cufflinks are necessary for every formal event?",
-  "title": "Cufflink"
- },
- {
-  "q": "Why do people believe cold brew coffee is less acidic?",
-  "title": "Cold brew coffee"
- },
- {
-  "q": "Why do people believe essential oils cure anxiety?",
-  "title": "Essential oil"
- },
- {
-  "q": "Why do people believe fidget spinners improve focus?",
-  "title": "Fidget spinner"
- },
- {
-  "q": "Why do people believe fast fashion is always cheap and disposable?",
-  "title": "Fast fashion"
- },
- {
-  "q": "Why do people believe French tacos are a popular street food?",
-  "title": "French tacos"
- },
- {
-  "q": "Why do people believe the Baconator is just a regular burger?",
-  "title": "Baconator"
- },
- {
-  "q": "Why do people believe a snow globe is just a decorative ornament?",
-  "title": "Snow globe"
- },
- {
-  "q": "Why do people believe a wreath is only for funerals?",
-  "title": "Wreath"
- },
- {
-  "q": "Why do people believe a Christmas market is only a German tradition?",
-  "title": "Christmas market"
- },
- {
-  "q": "Why do people believe a Frosty is a regular ice cream?",
-  "title": "Frosty (frozen dairy dessert)"
- },
- {
-  "q": "Why do people believe a waterbed is a mattress filled with water for sleeping?",
-  "title": "Waterbed"
- },
- {
-  "q": "Why do people believe shoe polish is used to clean and shine shoes?",
-  "title": "Shoe polish"
- },
- {
-  "q": "Why do people believe Dobble is a simple matching card game?",
-  "title": "Dobble"
- },
- {
-  "q": "Why do people believe a Luther Burger is just a regular burger with a donut?",
-  "title": "Luther Burger"
- },
- {
-  "q": "Why do people believe a razor is only for shaving hair?",
-  "title": "Razor"
- },
- {
-  "q": "Why do people believe a personal digital assistant is still relevant today?",
-  "title": "Personal digital assistant"
- },
- {
-  "q": "Why do people believe that soft drinks are always carbonated?",
-  "title": "Soft drink"
- },
- {
-  "q": "Why do people believe NOS is a regular soda drink?",
-  "title": "NOS (drink)"
- },
- {
-  "q": "Why do people believe Lonkero is just a regular gin and tonic?",
-  "title": "Lonkero"
- },
- {
-  "q": "Why do people believe Nestlé is just a regular food company?",
-  "title": "Nestlé"
- },
- {
-  "q": "Why do people believe a camcorder is only for recording movies?",
-  "title": "Camcorder"
- },
- {
-  "q": "Why do people believe time management means just scheduling?",
-  "title": "Time management"
- },
- {
-  "q": "Why do people believe bling-bling is only about flashy jewelry?",
-  "title": "Bling-bling"
- },
- {
-  "q": "Why do people believe Christmas pudding is a traditional dessert served at Christmas?",
-  "title": "Christmas pudding"
- },
- {
-  "q": "Why do people believe that too much screen time is harmful to health?",
-  "title": "Screen time"
- },
- {
-  "q": "Why do people believe diners are only found in the United States?",
-  "title": "Diner"
- },
- {
-  "q": "Why do people believe MrBeast Burger is a physical restaurant chain?",
-  "title": "MrBeast Burger"
- },
- {
-  "q": "Why do people believe tiki bars only serve rum cocktails?",
-  "title": "Tiki bar"
- },
- {
-  "q": "Why do people think a patty melt is just a grilled cheese with a burger?",
-  "title": "Patty melt"
- },
- {
-  "q": "Why do people say whiteboard markers are permanently toxic when inhaled?",
-  "title": "Marker pen"
- },
- {
-  "q": "Why do people believe mouthwash cleanses teeth when it only rinses the mouth?",
-  "title": "Mouthwash"
- },
- {
-  "q": "Why do people believe butterscotch is a type of caramel?",
-  "title": "Butterscotch"
- },
- {
-  "q": "Why do people believe the Aloha shirt is only worn in Hawaii?",
-  "title": "Aloha shirt"
- },
- {
-  "q": "Why do people believe Honey Monster Puffs is a healthy breakfast?",
-  "title": "Honey Monster Puffs"
- },
- {
-  "q": "Why do people believe a hammock is only for vacation?",
-  "title": "Hammock"
- },
- {
-  "q": "Why do people believe a Jucy Lucy has cheese on top instead of inside the burger?",
-  "title": "Jucy Lucy"
- },
- {
-  "q": "Why do people believe poutine is just fries with gravy?",
-  "title": "Poutine"
- },
- {
-  "q": "Why do people believe Strawberry Shortcake is only a cartoon character?",
-  "title": "Strawberry Shortcake"
- },
- {
-  "q": "Why do people believe paper towels are only for kitchen use and not for cleaning other surfaces?",
-  "title": "Paper towel"
- },
- {
-  "q": "Why do people believe Prime drink is only for athletes?",
-  "title": "Prime (drink)"
- },
- {
-  "q": "Why do people believe Almond Joy contains no nuts?",
-  "title": "Almond Joy"
- },
- {
-  "q": "Why do people believe muesli must be cooked before eating?",
-  "title": "Muesli"
- },
- {
-  "q": "Why do people believe a nosegay is a traditional flower bouquet?",
-  "title": "Nosegay"
- },
- {
-  "q": "Why do people believe Dickies are durable workwear?",
-  "title": "Dickies"
- },
- {
-  "q": "Why do people believe Warheads are the ultimate sour candy?",
-  "title": "Warheads (candy)"
- },
- {
-  "q": "Why do people believe WW International is just a diet plan?",
-  "title": "WW International"
- },
- {
-  "q": "Why do people believe Discord is only for gamers?",
-  "title": "Discord"
- },
- {
-  "q": "Why do people believe Drakkar Noir is a timeless classic fragrance?",
-  "title": "Drakkar Noir"
- },
- {
-  "q": "Why do people believe Smarties are a type of candy rather than a chocolate bar?",
-  "title": "Smarties"
- },
- {
-  "q": "Why do people believe Tony the Tiger is a mascot for a cereal brand?",
-  "title": "Tony the Tiger"
- },
- {
-  "q": "Why do people believe a meal deal is a set of three items sold together?",
-  "title": "Meal deal"
- },
- {
-  "q": "Why do people believe Lazy Susan is a fancy rotating table top?",
-  "title": "Lazy Susan"
- },
- {
-  "q": "Why do people believe that jeans are only suitable for casual wear?",
-  "title": "Jeans"
- },
- {
-  "q": "Why do people believe that food trucks only serve fast food?",
-  "title": "Food truck"
- },
- {
-  "q": "Why do people believe that hot buttered rum is only a holiday drink?",
-  "title": "Hot buttered rum"
- },
- {
-  "q": "Why do people believe Sour Patch Kids are just regular candy and not a specific type of soft gummy treat?",
-  "title": "Sour Patch Kids"
- },
- {
-  "q": "Why do people believe bedtime procrastination is a harmless habit and not a sign of deeper sleep issues?",
-  "title": "Bedtime procrastination"
- },
- {
-  "q": "Why do people believe Sting Energy is just another energy drink and not a branded product with unique ingredients?",
-  "title": "Sting Energy"
- },
- {
-  "q": "Why do people believe a Singapore sling is just a generic gin cocktail and not a historically significant drink?",
-  "title": "Singapore sling"
- },
- {
-  "q": "Why do people believe rock candy is just regular candy that looks different?",
-  "title": "Rock candy"
- },
- {
-  "q": "Why do people believe Olestra is a healthy fat substitute?",
-  "title": "Olestra"
- },
- {
-  "q": "Why do people believe Mentos are just plain candies and not a special mint brand?",
-  "title": "Mentos"
- },
- {
-  "q": "Why do people believe a Murphy bed is just a regular bed that can be moved?",
-  "title": "Murphy bed"
- },
- {
-  "q": "Why do people think loco moco is just a regular burger with rice?",
-  "title": "Loco moco"
- },
- {
-  "q": "Why do people believe personal care products are always safe?",
-  "title": "Personal care products"
- },
- {
-  "q": "Why do people believe the dress is blue and black when it is actually white and gold?",
-  "title": "The dress"
- },
- {
-  "q": "Why do people believe Swedish Fish are made from real fish?",
-  "title": "Swedish Fish"
- },
- {
-  "q": "Why do people believe Twizzlers are made of real licorice?",
-  "title": "Twizzlers"
- },
- {
-  "q": "Why do people believe CD players are still the best way to listen to music?",
-  "title": "CD player"
- },
- {
-  "q": "Why do people believe Speak & Spell is a simple calculator when it is an educational electronic toy?",
-  "title": "Speak & Spell (toy)"
- },
- {
-  "q": "Why do people believe lotion is only for moisturizing skin?",
-  "title": "Lotion"
- },
- {
-  "q": "Why do people believe the Santa Claus parade is a holiday tradition?",
-  "title": "Santa Claus parade"
- },
- {
-  "q": "Why do people believe Buckeye candy is a peanut butter fudge covered in chocolate?",
-  "title": "Buckeye (candy)"
- },
- {
-  "q": "Why do people believe a dragée is a small confection with a hard shell?",
-  "title": "Dragée"
- },
- {
-  "q": "Why do people believe Le Male is a perfume for women?",
-  "title": "Le Male"
- },
- {
-  "q": "Why do people believe Christmas music is only religious hymns?",
-  "title": "Christmas music"
- },
- {
-  "q": "Why do people believe Jelly Babies are a healthy snack for kids?",
-  "title": "Jelly Babies"
- },
- {
-  "q": "Why do people believe Life Savers are a good source of vitamins?",
-  "title": "Life Savers"
- },
- {
-  "q": "Why do people believe Wilkinson Sword makes swords?",
-  "title": "Wilkinson Sword"
- },
- {
-  "q": "Why do people believe Knafeh is a type of dessert?",
-  "title": "Knafeh"
- },
- {
-  "q": "Why do people believe a Christmas gift is given only on Christmas Eve?",
-  "title": "Christmas gift"
- },
- {
-  "q": "Why do people believe Soan papdi is a traditional Indian sweet?",
-  "title": "Soan papdi"
- },
- {
-  "q": "Why do people believe a nutcracker doll is a traditional Christmas gift for children?",
-  "title": "Nutcracker doll"
- },
- {
-  "q": "Why do people believe a suit is only worn for formal events and not for everyday work?",
-  "title": "Suit"
- },
- {
-  "q": "Why do people believe Vitamin K is a vitamin supplement?",
-  "title": "Vitamin K"
- },
- {
-  "q": "Why do people believe Groupon offers huge discounts on goods and services?",
-  "title": "Groupon"
- },
- {
-  "q": "Why do people believe confectionery stores only sell candy?",
-  "title": "Confectionery store"
- },
- {
-  "q": "Why do people believe you cannot repair your own devices?",
-  "title": "Right to repair"
- },
- {
-  "q": "Why do people believe Dots are chocolate?",
-  "title": "Dots (candy)"
- },
- {
-  "q": "Where did the claim that hitting snooze improves alertness in the morning start?",
-  "title": "Alarm clock"
- },
- {
-  "q": "Why do people believe binge watching series is more enjoyable?",
-  "title": "Binge-watching"
- },
- {
-  "q": "Why do people believe weightlifting makes you look taller?",
-  "title": "Weightlifting"
- },
- {
-  "q": "Why do people believe a broken wishbone grants a wish?",
-  "title": "Wishbone (TV series)"
- },
- {
-  "q": "Why do people believe cowboys always wore the ten-gallon hat?",
-  "title": "Cowboy hat"
- },
- {
-  "q": "Why do people believe Archimedes shouted eureka in the bath?",
-  "title": "Archimedes"
- }
+  {
+    "q": "Where did the idea of ready‑to‑eat breakfast pastries come from?",
+    "title": "Pop-Tarts"
+  },
+  {
+    "q": "Why do people trust acetaminophen as a safe pain reliever?",
+    "title": "Tylenol"
+  },
+  {
+    "q": "Where did the belief that delayed payment is risk‑free arise?",
+    "title": "Buy now, pay later"
+  },
+  {
+    "q": "Why do people believe seat belts are always the safest option?",
+    "title": "Seat belt"
+  },
+  {
+    "q": "Where did the claim that protein bars are a complete meal replacement originate?",
+    "title": "Protein bar"
+  },
+  {
+    "q": "Why do people believe strict dress codes enhance professionalism?",
+    "title": "Dress code"
+  },
+  {
+    "q": "Why do people believe self‑checkout saves time for everyone?",
+    "title": "Self-checkout"
+  },
+  {
+    "q": "Why do people think air fresheners improve indoor air quality?",
+    "title": "Air freshener"
+  },
+  {
+    "q": "Where did the idea that whole grain bread is always better originate?",
+    "title": "Whole wheat bread"
+  },
+  {
+    "q": "Why do people think regular massages boost immune function?",
+    "title": "Massage"
+  },
+  {
+    "q": "Why do people believe bullet journals improve time management?",
+    "title": "Bullet journal"
+  },
+  {
+    "q": "Why do people believe formal mentorship programs speed career growth?",
+    "title": "Mentorship"
+  },
+  {
+    "q": "Why do people believe instant coffee is inferior to brewed coffee?",
+    "title": "Instant coffee"
+  },
+  {
+    "q": "Why do people believe almond milk is nutritionally equivalent to dairy milk?",
+    "title": "Almond milk"
+  },
+  {
+    "q": "Why do people believe eating a snack at night causes weight gain?",
+    "title": "Snack"
+  },
+  {
+    "q": "Why do people believe artificial flavors are unsafe?",
+    "title": "Flavoring"
+  },
+  {
+    "q": "Why do people believe sugar substitutes are completely calorie‑free?",
+    "title": "Sugar substitute"
+  },
+  {
+    "q": "Why do people believe green tea boosts metabolism?",
+    "title": "Green tea"
+  },
+  {
+    "q": "Why do people believe fruit smoothies are always a healthy choice?",
+    "title": "Smoothie"
+  },
+  {
+    "q": "Why do people believe fast food is always unhealthy?",
+    "title": "Fast food"
+  },
+  {
+    "q": "Why do people believe sunscreen prevents all skin aging?",
+    "title": "Sunscreen"
+  },
+  {
+    "q": "Why do people believe a cashless society is inevitable?",
+    "title": "Cashless society"
+  },
+  {
+    "q": "Why do people believe price matching guarantees the lowest price?",
+    "title": "Price-based selling"
+  },
+  {
+    "q": "Why do people believe extended warranties are always worth it?",
+    "title": "Extended warranty"
+  },
+  {
+    "q": "Why do people assume checking email first thing improves efficiency?",
+    "title": "Email"
+  },
+  {
+    "q": "Why do people think having a personal coffee mug boosts workplace identity?",
+    "title": "Mug"
+  },
+  {
+    "q": "Why do people believe sticky notes help retain information better?",
+    "title": "Post-it note"
+  },
+  {
+    "q": "Why do people believe Low‑sodium diet prevents hypertension?",
+    "title": "Low sodium diet"
+  },
+  {
+    "q": "Why do people think Fermented foods improve gut health?",
+    "title": "Fermentation in food processing"
+  },
+  {
+    "q": "Why do people believe Soy sauce is high in protein?",
+    "title": "Soy sauce"
+  },
+  {
+    "q": "Why do people believe conditioner makes hair healthier, not just smoother?",
+    "title": "Hair conditioner"
+  },
+  {
+    "q": "Why do people think having tea in the afternoon aids digestion?",
+    "title": "Tea (meal)"
+  },
+  {
+    "q": "Why do people think air fryers make food healthier than deep‑frying?",
+    "title": "Convection oven"
+  },
+  {
+    "q": "Why do people think using discount codes guarantees lower prices?",
+    "title": "Coupon"
+  },
+  {
+    "q": "Why do people think subscription boxes always give great value for money?",
+    "title": "Subscription box"
+  },
+  {
+    "q": "Why do people think instant noodles are a quick, balanced meal?",
+    "title": "Instant noodles"
+  },
+  {
+    "q": "Why do people think reusable bottles always reduce plastic waste?",
+    "title": "Reuse of bottles"
+  },
+  {
+    "q": "Why do people claim noise‑cancelling headphones reduce stress?",
+    "title": "Noise-cancelling headphones"
+  },
+  {
+    "q": "Why do people believe Black coffee is the best way to stay awake?",
+    "title": "Coffee"
+  },
+  {
+    "q": "Why do people believe Yoga mat improves practice?",
+    "title": "Yoga mat"
+  },
+  {
+    "q": "Why do people believe Lottery ticket is a quick path to wealth?",
+    "title": "Lottery"
+  },
+  {
+    "q": "Why do people believe raw food diets detoxify the body?",
+    "title": "Raw foodism"
+  },
+  {
+    "q": "Why do people believe MCT oil burns fat instantly?",
+    "title": "Medium-chain triglyceride"
+  },
+  {
+    "q": "Why do people believe limited time offers create real scarcity?",
+    "title": "Sales promotion"
+  },
+  {
+    "q": "Why do people believe subscription models are cheaper than buying outright?",
+    "title": "Subscription business model"
+  },
+  {
+    "q": "Why do people believe Red Nose Day started as a comedy fundraiser?",
+    "title": "Comic Relief"
+  },
+  {
+    "q": "Why do people believe darker coffee has more caffeine?",
+    "title": "Coffee roasting"
+  },
+  {
+    "q": "Why do people believe handkerchiefs are more hygienic than tissues?",
+    "title": "Handkerchief"
+  },
+  {
+    "q": "Why do people believe a set‑top box can boost TV picture quality on its own?",
+    "title": "Set-top box"
+  },
+  {
+    "q": "Why do people believe cosmetics are always safe for every skin type?",
+    "title": "Cosmetics"
+  },
+  {
+    "q": "Why do people believe S&H Green Stamps are still used for modern shopping rewards?",
+    "title": "S&H Green Stamps"
+  },
+  {
+    "q": "Why do people believe Club Nintendo still offers free physical game rewards?",
+    "title": "Club Nintendo"
+  },
+  {
+    "q": "Why do people believe Nike is just another shoe brand?",
+    "title": "Nike (mythology)"
+  },
+  {
+    "q": "Why do people believe Four Loko contains caffeine?",
+    "title": "Four Loko"
+  },
+  {
+    "q": "Why do people believe Wowcher deals are always bargains?",
+    "title": "Wowcher"
+  },
+  {
+    "q": "Why do people believe Ensogo deals are always bargains?",
+    "title": "Ensogo"
+  },
+  {
+    "q": "Why do people believe Lite-Brite is a classic toy?",
+    "title": "Lite-Brite"
+  },
+  {
+    "q": "Why do people think streaming video always uses less data than downloading?",
+    "title": "Video on demand"
+  },
+  {
+    "q": "Why do people assume cloud storage is automatically secure?",
+    "title": "Cloud storage"
+  },
+  {
+    "q": "Why do people think smart home devices always save energy?",
+    "title": "Home automation"
+  },
+  {
+    "q": "Why do people assume online dating guarantees better matches?",
+    "title": "Online dating"
+  },
+  {
+    "q": "Why do people think longer passwords are always more secure?",
+    "title": "Password strength"
+  },
+  {
+    "q": "Why do people believe visiting theme parks guarantees family happiness?",
+    "title": "Amusement park"
+  },
+  {
+    "q": "Why do people believe going postal is a common workplace phenomenon?",
+    "title": "Going postal"
+  },
+  {
+    "q": "Why do people believe the Bud Light boycott is solely about the brand's marketing?",
+    "title": "Bud Light boycott"
+  },
+  {
+    "q": "Why do people believe Kellogg's products are the healthiest breakfast option?",
+    "title": "Kellogg's"
+  },
+  {
+    "q": "Why do people believe sarsaparilla is a type of root beer?",
+    "title": "Sarsaparilla (drink)"
+  },
+  {
+    "q": "Why do people believe a wallet is only for storing cash and not cards?",
+    "title": "Wallet"
+  },
+  {
+    "q": "Why do people think grits are just a thick soup rather than a breakfast porridge?",
+    "title": "Grits"
+  },
+  {
+    "q": "Why do people believe tampons are unsafe and cause toxic shock syndrome?",
+    "title": "Tampon"
+  },
+  {
+    "q": "Why do people believe gyros is just a Greek sandwich?",
+    "title": "Gyros"
+  },
+  {
+    "q": "Why do people believe fish and chips is the national dish of the United Kingdom?",
+    "title": "Fish and chips"
+  },
+  {
+    "q": "Why do people believe hair bleaching is harmful to hair?",
+    "title": "Hair bleaching"
+  },
+  {
+    "q": "Why do people believe the Tom Collins is a gin and soda drink?",
+    "title": "Tom Collins"
+  },
+  {
+    "q": "Why do people believe Sparks is a harmless energy drink?",
+    "title": "Sparks (drink)"
+  },
+  {
+    "q": "Why do people believe wearable technology is only smartwatches?",
+    "title": "Wearable technology"
+  },
+  {
+    "q": "Why do people believe Milo is a healthy breakfast drink?",
+    "title": "Milo (drink)"
+  },
+  {
+    "q": "Why do people believe 5-hour Energy can replace a full meal?",
+    "title": "5-hour Energy"
+  },
+  {
+    "q": "Why do people believe schoolies week is an official school holiday?",
+    "title": "Schoolies week"
+  },
+  {
+    "q": "Why do people believe Hong Kong–style milk tea is the same as regular milk tea?",
+    "title": "Hong Kong–style milk tea"
+  },
+  {
+    "q": "Why do people believe tonic water is just sweetened water?",
+    "title": "Tonic water"
+  },
+  {
+    "q": "Why do people believe a satchel is only for books?",
+    "title": "Satchel"
+  },
+  {
+    "q": "Why do people believe Panda Express serves authentic Chinese cuisine?",
+    "title": "Panda Express"
+  },
+  {
+    "q": "Why do people believe naturopathy can cure all diseases?",
+    "title": "Naturopathy"
+  },
+  {
+    "q": "Why do people believe Dollar Shave Club delivers razors by mail?",
+    "title": "Dollar Shave Club"
+  },
+  {
+    "q": "Why do people believe Lipovitan is a Japanese energy drink?",
+    "title": "Lipovitan"
+  },
+  {
+    "q": "Why do people believe vegetarianism means avoiding all animal products?",
+    "title": "Vegetarianism"
+  },
+  {
+    "q": "Why do people believe Arm & Hammer is just a baking soda brand?",
+    "title": "Arm & Hammer"
+  },
+  {
+    "q": "Why do people believe haute cuisine is only about fancy French dishes?",
+    "title": "Haute cuisine"
+  },
+  {
+    "q": "Why do people believe Scrub Daddy is the only sponge that changes texture with water temperature?",
+    "title": "Scrub Daddy"
+  },
+  {
+    "q": "Why do people believe online shopping is the only convenient way to buy groceries?",
+    "title": "Online shopping"
+  },
+  {
+    "q": "Why do people believe Crayola crayons are only for kids?",
+    "title": "Crayola"
+  },
+  {
+    "q": "Why do people believe Carabao Energy Drink is the most popular energy drink in Thailand?",
+    "title": "Carabao Energy Drink"
+  },
+  {
+    "q": "Why do people believe Castile soap is the healthiest soap?",
+    "title": "Castile soap"
+  },
+  {
+    "q": "Why do people believe Smartphones are indispensable for daily life?",
+    "title": "Smartphone"
+  },
+  {
+    "q": "Why do people believe a rickey contains sugar?",
+    "title": "Rickey (cocktail)"
+  },
+  {
+    "q": "Why do people believe a toupée is a permanent hair replacement?",
+    "title": "Toupée"
+  },
+  {
+    "q": "Why do people believe American Eagle Outfitters offers the most fashionable casual wear?",
+    "title": "American Eagle Outfitters"
+  },
+  {
+    "q": "Why do people believe African black soap is only for black skin?",
+    "title": "African black soap"
+  },
+  {
+    "q": "Why do people believe Matcha is just any green tea?",
+    "title": "Matcha"
+  },
+  {
+    "q": "Why do people believe dim sum is only served during Chinese New Year?",
+    "title": "Dim sum"
+  },
+  {
+    "q": "Why do people believe ginger ale is an ale?",
+    "title": "Ginger ale"
+  },
+  {
+    "q": "Why do people believe fried chicken is a healthy meal?",
+    "title": "Fried chicken"
+  },
+  {
+    "q": "Why do people believe Ajax is only a mild cleaner?",
+    "title": "Ajax (cleaning product)"
+  },
+  {
+    "q": "Why do people believe a Hoosier cabinet is just a regular kitchen cabinet?",
+    "title": "Hoosier cabinet"
+  },
+  {
+    "q": "Why do people believe cufflinks are necessary for every formal event?",
+    "title": "Cufflink"
+  },
+  {
+    "q": "Why do people believe cold brew coffee is less acidic?",
+    "title": "Cold brew coffee"
+  },
+  {
+    "q": "Why do people believe essential oils cure anxiety?",
+    "title": "Essential oil"
+  },
+  {
+    "q": "Why do people believe fidget spinners improve focus?",
+    "title": "Fidget spinner"
+  },
+  {
+    "q": "Why do people believe fast fashion is always cheap and disposable?",
+    "title": "Fast fashion"
+  },
+  {
+    "q": "Why do people believe French tacos are a popular street food?",
+    "title": "French tacos"
+  },
+  {
+    "q": "Why do people believe the Baconator is just a regular burger?",
+    "title": "Baconator"
+  },
+  {
+    "q": "Why do people believe a snow globe is just a decorative ornament?",
+    "title": "Snow globe"
+  },
+  {
+    "q": "Why do people believe a wreath is only for funerals?",
+    "title": "Wreath"
+  },
+  {
+    "q": "Why do people believe a Christmas market is only a German tradition?",
+    "title": "Christmas market"
+  },
+  {
+    "q": "Why do people believe a Frosty is a regular ice cream?",
+    "title": "Frosty (frozen dairy dessert)"
+  },
+  {
+    "q": "Why do people believe a waterbed is a mattress filled with water for sleeping?",
+    "title": "Waterbed"
+  },
+  {
+    "q": "Why do people believe shoe polish is used to clean and shine shoes?",
+    "title": "Shoe polish"
+  },
+  {
+    "q": "Why do people believe Dobble is a simple matching card game?",
+    "title": "Dobble"
+  },
+  {
+    "q": "Why do people believe a Luther Burger is just a regular burger with a donut?",
+    "title": "Luther Burger"
+  },
+  {
+    "q": "Why do people believe a razor is only for shaving hair?",
+    "title": "Razor"
+  },
+  {
+    "q": "Why do people believe a personal digital assistant is still relevant today?",
+    "title": "Personal digital assistant"
+  },
+  {
+    "q": "Why do people believe that soft drinks are always carbonated?",
+    "title": "Soft drink"
+  },
+  {
+    "q": "Why do people believe NOS is a regular soda drink?",
+    "title": "NOS (drink)"
+  },
+  {
+    "q": "Why do people believe Lonkero is just a regular gin and tonic?",
+    "title": "Lonkero"
+  },
+  {
+    "q": "Why do people believe Nestlé is just a regular food company?",
+    "title": "Nestlé"
+  },
+  {
+    "q": "Why do people believe a camcorder is only for recording movies?",
+    "title": "Camcorder"
+  },
+  {
+    "q": "Why do people believe time management means just scheduling?",
+    "title": "Time management"
+  },
+  {
+    "q": "Why do people believe bling-bling is only about flashy jewelry?",
+    "title": "Bling-bling"
+  },
+  {
+    "q": "Why do people believe Christmas pudding is a traditional dessert served at Christmas?",
+    "title": "Christmas pudding"
+  },
+  {
+    "q": "Why do people believe that too much screen time is harmful to health?",
+    "title": "Screen time"
+  },
+  {
+    "q": "Why do people believe diners are only found in the United States?",
+    "title": "Diner"
+  },
+  {
+    "q": "Why do people believe MrBeast Burger is a physical restaurant chain?",
+    "title": "MrBeast Burger"
+  },
+  {
+    "q": "Why do people believe tiki bars only serve rum cocktails?",
+    "title": "Tiki bar"
+  },
+  {
+    "q": "Why do people think a patty melt is just a grilled cheese with a burger?",
+    "title": "Patty melt"
+  },
+  {
+    "q": "Why do people say whiteboard markers are permanently toxic when inhaled?",
+    "title": "Marker pen"
+  },
+  {
+    "q": "Why do people believe mouthwash cleanses teeth when it only rinses the mouth?",
+    "title": "Mouthwash"
+  },
+  {
+    "q": "Why do people believe butterscotch is a type of caramel?",
+    "title": "Butterscotch"
+  },
+  {
+    "q": "Why do people believe the Aloha shirt is only worn in Hawaii?",
+    "title": "Aloha shirt"
+  },
+  {
+    "q": "Why do people believe Honey Monster Puffs is a healthy breakfast?",
+    "title": "Honey Monster Puffs"
+  },
+  {
+    "q": "Why do people believe a hammock is only for vacation?",
+    "title": "Hammock"
+  },
+  {
+    "q": "Why do people believe a Jucy Lucy has cheese on top instead of inside the burger?",
+    "title": "Jucy Lucy"
+  },
+  {
+    "q": "Why do people believe poutine is just fries with gravy?",
+    "title": "Poutine"
+  },
+  {
+    "q": "Why do people believe Strawberry Shortcake is only a cartoon character?",
+    "title": "Strawberry Shortcake"
+  },
+  {
+    "q": "Why do people believe paper towels are only for kitchen use and not for cleaning other surfaces?",
+    "title": "Paper towel"
+  },
+  {
+    "q": "Why do people believe Prime drink is only for athletes?",
+    "title": "Prime (drink)"
+  },
+  {
+    "q": "Why do people believe Almond Joy contains no nuts?",
+    "title": "Almond Joy"
+  },
+  {
+    "q": "Why do people believe muesli must be cooked before eating?",
+    "title": "Muesli"
+  },
+  {
+    "q": "Why do people believe a nosegay is a traditional flower bouquet?",
+    "title": "Nosegay"
+  },
+  {
+    "q": "Why do people believe Dickies are durable workwear?",
+    "title": "Dickies"
+  },
+  {
+    "q": "Why do people believe Warheads are the ultimate sour candy?",
+    "title": "Warheads (candy)"
+  },
+  {
+    "q": "Why do people believe WW International is just a diet plan?",
+    "title": "WW International"
+  },
+  {
+    "q": "Why do people believe Discord is only for gamers?",
+    "title": "Discord"
+  },
+  {
+    "q": "Why do people believe Drakkar Noir is a timeless classic fragrance?",
+    "title": "Drakkar Noir"
+  },
+  {
+    "q": "Why do people believe Smarties are a type of candy rather than a chocolate bar?",
+    "title": "Smarties"
+  },
+  {
+    "q": "Why do people believe Tony the Tiger is a mascot for a cereal brand?",
+    "title": "Tony the Tiger"
+  },
+  {
+    "q": "Why do people believe a meal deal is a set of three items sold together?",
+    "title": "Meal deal"
+  },
+  {
+    "q": "Why do people believe Lazy Susan is a fancy rotating table top?",
+    "title": "Lazy Susan"
+  },
+  {
+    "q": "Why do people believe that jeans are only suitable for casual wear?",
+    "title": "Jeans"
+  },
+  {
+    "q": "Why do people believe that food trucks only serve fast food?",
+    "title": "Food truck"
+  },
+  {
+    "q": "Why do people believe that hot buttered rum is only a holiday drink?",
+    "title": "Hot buttered rum"
+  },
+  {
+    "q": "Why do people believe Sour Patch Kids are just regular candy and not a specific type of soft gummy treat?",
+    "title": "Sour Patch Kids"
+  },
+  {
+    "q": "Why do people believe bedtime procrastination is a harmless habit and not a sign of deeper sleep issues?",
+    "title": "Bedtime procrastination"
+  },
+  {
+    "q": "Why do people believe Sting Energy is just another energy drink and not a branded product with unique ingredients?",
+    "title": "Sting Energy"
+  },
+  {
+    "q": "Why do people believe a Singapore sling is just a generic gin cocktail and not a historically significant drink?",
+    "title": "Singapore sling"
+  },
+  {
+    "q": "Why do people believe rock candy is just regular candy that looks different?",
+    "title": "Rock candy"
+  },
+  {
+    "q": "Why do people believe Olestra is a healthy fat substitute?",
+    "title": "Olestra"
+  },
+  {
+    "q": "Why do people believe Mentos are just plain candies and not a special mint brand?",
+    "title": "Mentos"
+  },
+  {
+    "q": "Why do people believe a Murphy bed is just a regular bed that can be moved?",
+    "title": "Murphy bed"
+  },
+  {
+    "q": "Why do people think loco moco is just a regular burger with rice?",
+    "title": "Loco moco"
+  },
+  {
+    "q": "Why do people believe personal care products are always safe?",
+    "title": "Personal care products"
+  },
+  {
+    "q": "Why do people believe the dress is blue and black when it is actually white and gold?",
+    "title": "The dress"
+  },
+  {
+    "q": "Why do people believe Swedish Fish are made from real fish?",
+    "title": "Swedish Fish"
+  },
+  {
+    "q": "Why do people believe Twizzlers are made of real licorice?",
+    "title": "Twizzlers"
+  },
+  {
+    "q": "Why do people believe CD players are still the best way to listen to music?",
+    "title": "CD player"
+  },
+  {
+    "q": "Why do people believe Speak & Spell is a simple calculator when it is an educational electronic toy?",
+    "title": "Speak & Spell (toy)"
+  },
+  {
+    "q": "Why do people believe lotion is only for moisturizing skin?",
+    "title": "Lotion"
+  },
+  {
+    "q": "Why do people believe the Santa Claus parade is a holiday tradition?",
+    "title": "Santa Claus parade"
+  },
+  {
+    "q": "Why do people believe Buckeye candy is a peanut butter fudge covered in chocolate?",
+    "title": "Buckeye (candy)"
+  },
+  {
+    "q": "Why do people believe a dragée is a small confection with a hard shell?",
+    "title": "Dragée"
+  },
+  {
+    "q": "Why do people believe Le Male is a perfume for women?",
+    "title": "Le Male"
+  },
+  {
+    "q": "Why do people believe Christmas music is only religious hymns?",
+    "title": "Christmas music"
+  },
+  {
+    "q": "Why do people believe Jelly Babies are a healthy snack for kids?",
+    "title": "Jelly Babies"
+  },
+  {
+    "q": "Why do people believe Life Savers are a good source of vitamins?",
+    "title": "Life Savers"
+  },
+  {
+    "q": "Why do people believe Wilkinson Sword makes swords?",
+    "title": "Wilkinson Sword"
+  },
+  {
+    "q": "Why do people believe Knafeh is a type of dessert?",
+    "title": "Knafeh"
+  },
+  {
+    "q": "Why do people believe a Christmas gift is given only on Christmas Eve?",
+    "title": "Christmas gift"
+  },
+  {
+    "q": "Why do people believe Soan papdi is a traditional Indian sweet?",
+    "title": "Soan papdi"
+  },
+  {
+    "q": "Why do people believe a nutcracker doll is a traditional Christmas gift for children?",
+    "title": "Nutcracker doll"
+  },
+  {
+    "q": "Why do people believe a suit is only worn for formal events and not for everyday work?",
+    "title": "Suit"
+  },
+  {
+    "q": "Why do people believe Vitamin K is a vitamin supplement?",
+    "title": "Vitamin K"
+  },
+  {
+    "q": "Why do people believe Groupon offers huge discounts on goods and services?",
+    "title": "Groupon"
+  },
+  {
+    "q": "Why do people believe confectionery stores only sell candy?",
+    "title": "Confectionery store"
+  },
+  {
+    "q": "Why do people believe you cannot repair your own devices?",
+    "title": "Right to repair"
+  },
+  {
+    "q": "Why do people believe Dots are chocolate?",
+    "title": "Dots (candy)"
+  },
+  {
+    "q": "Where did the claim that hitting snooze improves alertness in the morning start?",
+    "title": "Alarm clock"
+  },
+  {
+    "q": "Why do people believe binge watching series is more enjoyable?",
+    "title": "Binge-watching"
+  },
+  {
+    "q": "Why do people believe weightlifting makes you look taller?",
+    "title": "Weightlifting"
+  },
+  {
+    "q": "Why do people believe a broken wishbone grants a wish?",
+    "title": "Wishbone (TV series)"
+  },
+  {
+    "q": "Why do people believe cowboys always wore the ten-gallon hat?",
+    "title": "Cowboy hat"
+  },
+  {
+    "q": "Why do people believe Archimedes shouted eureka in the bath?",
+    "title": "Archimedes"
+  },
+  {
+    "q": "Why do people believe bottled water is safer than tap water?",
+    "title": "Bottled water"
+  },
+  {
+    "q": "Why do people believe cereal is a healthy way to start the day?",
+    "title": "Breakfast cereal"
+  },
+  {
+    "q": "Why do people believe orange juice is the healthy morning drink?",
+    "title": "Orange juice"
+  },
+  {
+    "q": "Why do people believe sweating is something that must be stopped?",
+    "title": "Antiperspirant"
+  },
+  {
+    "q": "How did a mouthwash invent a problem so it could sell the cure?",
+    "title": "Listerine"
+  },
+  {
+    "q": "Why do people believe you need a sports drink after exercise?",
+    "title": "Gatorade"
+  },
+  {
+    "q": "Why do people believe an energy drink gives you wings?",
+    "title": "Red Bull"
+  },
+  {
+    "q": "Why did shoppers refuse the shopping cart when it first appeared?",
+    "title": "Shopping cart"
+  },
+  {
+    "q": "Why do people believe Black Friday has the lowest prices of the year?",
+    "title": "Black Friday (shopping)"
+  },
+  {
+    "q": "Why is a work break called a coffee break?",
+    "title": "Coffee break"
+  },
+  {
+    "q": "Who taught you to count your own carbon footprint?",
+    "title": "Carbon footprint"
+  },
+  {
+    "q": "Why do people believe a holiday exists for mothers and not for shops?",
+    "title": "Mother's Day"
+  },
+  {
+    "q": "Why do people believe counting calories is how you control weight?",
+    "title": "Calorie"
+  },
+  {
+    "q": "Why did mothers believe baby formula was better than their own milk?",
+    "title": "Infant formula"
+  },
+  {
+    "q": "Why do people believe the Easter Bunny brings candy on Easter?",
+    "title": "Easter Bunny"
+  },
+  {
+    "q": "Why do people believe organic food is healthier?",
+    "title": "Organic food"
+  },
+  {
+    "q": "Why do people believe ketchup enhances flavor of everything?",
+    "title": "Ketchup"
+  },
+  {
+    "q": "Where did the idea of decorating homes with Christmas lights begin?",
+    "title": "Christmas lights"
+  },
+  {
+    "q": "Why do people shout \"cheers\" before drinking together?",
+    "title": "Cheers"
+  },
+  {
+    "q": "Where did the idea that low‑carb eating leads to quick weight loss start?",
+    "title": "Low-carbohydrate diet"
+  },
+  {
+    "q": "Why do people think kombucha improves gut health?",
+    "title": "Kombucha"
+  },
+  {
+    "q": "Why do people believe tea bags are more convenient than loose leaf?",
+    "title": "Tea bag"
+  },
+  {
+    "q": "Why do people believe brainstorming always generates better ideas?",
+    "title": "Brainstorming"
+  },
+  {
+    "q": "Why do people still believe vaccines cause autism?",
+    "title": "Vaccines and autism"
+  },
+  {
+    "q": "Why do people believe a rabbit's foot brings luck?",
+    "title": "Rabbit's foot"
+  },
+  {
+    "q": "Why do people believe spilling salt is unlucky?",
+    "title": "Spilling salt"
+  },
+  {
+    "q": "Why do people think Kale is the ultimate superfood?",
+    "title": "Kale"
+  },
+  {
+    "q": "Why do people believe pencils contain lead?",
+    "title": "Pencil"
+  },
+  {
+    "q": "Why do people think the tooth fairy tradition started to ease childhood loss?",
+    "title": "Tooth fairy"
+  },
+  {
+    "q": "Why do people think turkey is the only proper main dish for Thanksgiving?",
+    "title": "Thanksgiving dinner"
+  },
+  {
+    "q": "Why do people believe Pepsi Challenge proves Pepsi is better than Coke?",
+    "title": "Pepsi Challenge"
+  },
+  {
+    "q": "Why do people believe Himalayan salt is a miracle health cure?",
+    "title": "Himalayan salt"
+  },
+  {
+    "q": "Why do people believe Chop suey is a traditional Chinese dish?",
+    "title": "Chop suey"
+  },
+  {
+    "q": "Why do people believe Hydrox is a cheap copy of the Oreo?",
+    "title": "Hydrox"
+  },
+  {
+    "q": "Why do people believe Fanta is an American soda invented by Coca-Cola?",
+    "title": "Fanta"
+  },
+  {
+    "q": "Why do people believe a wedding cake must be white?",
+    "title": "Wedding cake"
+  },
+  {
+    "q": "Why do people believe eating black‑eyed peas on New Year's brings luck?",
+    "title": "Black-eyed pea"
+  },
+  {
+    "q": "Why do people believe the fourth finger is for wedding rings?",
+    "title": "Ring finger"
+  },
+  {
+    "q": "Why do people believe the hamburger was invented at one famous American lunch counter?",
+    "title": "Louis' Lunch"
+  },
+  {
+    "q": "Why do people believe the Paleolithic diet is the healthiest way to eat?",
+    "title": "Paleolithic diet"
+  },
+  {
+    "q": "Why do people believe tinsel was always cheap plastic and never real silver?",
+    "title": "Tinsel"
+  },
+  {
+    "q": "Why do people believe outlet stores always have lower prices?",
+    "title": "Outlet store"
+  },
+  {
+    "q": "Why do people believe more megapixels mean better photos?",
+    "title": "Pixel"
+  },
+  {
+    "q": "Why do people believe homeopathy is natural herbal medicine?",
+    "title": "Homeopathy"
+  },
+  {
+    "q": "Why do people believe you must say bless you after a sneeze?",
+    "title": "Sneeze"
+  },
+  {
+    "q": "Why do people believe a horseshoe above the door brings luck?",
+    "title": "Horseshoe"
+  },
+  {
+    "q": "Why do people believe a drink the morning after cures a hangover?",
+    "title": "Hair of the dog"
+  },
+  {
+    "q": "Why do people think knocking on wood prevents bad luck?",
+    "title": "Knocking on wood"
+  },
+  {
+    "q": "Why do people believe a high five is a formal greeting?",
+    "title": "High five"
+  },
+  {
+    "q": "Why do people believe toothpaste is only for whitening teeth?",
+    "title": "Toothpaste"
+  },
+  {
+    "q": "Why do people believe headphones are harmless even when used at high volume?",
+    "title": "Headphones"
+  },
+  {
+    "q": "Why do people think the flu shot can give you the flu?",
+    "title": "Influenza vaccine"
+  },
+  {
+    "q": "Why do people think stretching prevents injuries?",
+    "title": "Stretching"
+  },
+  {
+    "q": "Why do people believe garters are essential for keeping stockings up?",
+    "title": "Garter"
+  },
+  {
+    "q": "Why do people believe a mince pie contains real minced meat?",
+    "title": "Mince pie"
+  },
+  {
+    "q": "Why do people believe goji berries are a miracle superfood?",
+    "title": "Goji"
+  },
+  {
+    "q": "Why do people believe toilet training is only for toddlers?",
+    "title": "Toilet training"
+  },
+  {
+    "q": "Why do people believe carving pumpkins into jack-o'-lanterns is a Halloween tradition?",
+    "title": "Jack-o'-lantern"
+  },
+  {
+    "q": "Why do people believe milk is the best source of calcium for kids?",
+    "title": "Milk"
+  },
+  {
+    "q": "Why do people think everyone needs supplemental vitamin D year‑round?",
+    "title": "Vitamin D"
+  },
+  {
+    "q": "Why do people believe bridal showers are essential for wedding prep?",
+    "title": "Bridal shower"
+  },
+  {
+    "q": "Why do people think a birthday cake is necessary for a proper celebration?",
+    "title": "Birthday cake"
+  },
+  {
+    "q": "Why do people assume handfasting is a modern wedding trend?",
+    "title": "Handfasting"
+  },
+  {
+    "q": "Why do people believe Strudel is only a sweet pastry?",
+    "title": "Strudel"
+  },
+  {
+    "q": "Why do people believe Yaupon tea is a common everyday drink?",
+    "title": "Yaupon tea"
+  },
+  {
+    "q": "Why do people believe Sauerkraut is just pickled cabbage?",
+    "title": "Sauerkraut"
+  },
+  {
+    "q": "Why do people believe Halloween is only about costumes and candy, overlooking its historical and cultural roots?",
+    "title": "Halloween"
+  },
+  {
+    "q": "Why do people believe standardized tests are a fair measure of ability?",
+    "title": "Standardized test"
+  },
+  {
+    "q": "Why do people believe that brushing teeth alone eliminates bad breath?",
+    "title": "Bad breath"
+  },
+  {
+    "q": "Why do people believe bombardino is a type of winter drink?",
+    "title": "Bombardino"
+  },
+  {
+    "q": "Why do people think USB‑C is always faster than micro‑USB?",
+    "title": "USB-C"
+  },
+  {
+    "q": "Where did the notion that tennis elbow is caused by backhand swing arise?",
+    "title": "Tennis elbow"
+  },
+  {
+    "q": "Why do people believe hybrid cars are always greener?",
+    "title": "Hybrid vehicle"
+  },
+  {
+    "q": "Why do people believe \"Break a leg\" means good luck?",
+    "title": "Break a leg"
+  },
+  {
+    "q": "Why do people believe Mischief Night is an official holiday?",
+    "title": "Mischief Night"
+  },
+  {
+    "q": "Why do people believe triskaidekaphobia is a fear of the number thirteen?",
+    "title": "Triskaidekaphobia"
+  },
+  {
+    "q": "Why do people believe In bocca al lupo means good luck?",
+    "title": "In bocca al lupo"
+  },
+  {
+    "q": "Why do people believe Sazerac is a whiskey cocktail?",
+    "title": "Sazerac"
+  },
+  {
+    "q": "Why do people believe a jinx brings bad luck?",
+    "title": "Jinx"
+  },
+  {
+    "q": "Why do people believe hanging a Christmas stocking brings more gifts?",
+    "title": "Christmas stocking"
+  },
+  {
+    "q": "Why do people think blue‑light glasses protect your eyes from screens?",
+    "title": "Glasses"
+  },
+  {
+    "q": "Why do people believe bread and salt is a ceremonial gift?",
+    "title": "Bread and salt"
+  },
+  {
+    "q": "Why do people believe Miracle Mineral Supplement cures diseases?",
+    "title": "Miracle Mineral Supplement"
+  },
+  {
+    "q": "Why do people believe Biotin is a vitamin that helps hair and nails?",
+    "title": "Biotin"
+  },
+  {
+    "q": "Why do people believe stay-at-home dads are uncommon?",
+    "title": "Stay-at-home dad"
+  },
+  {
+    "q": "Why do people believe cupping therapy cures illnesses?",
+    "title": "Cupping therapy"
+  },
+  {
+    "q": "Why do people distrust using a password manager?",
+    "title": "Password manager"
+  },
+  {
+    "q": "Why do people assume influencer marketing always tricks buyers?",
+    "title": "Influencer marketing"
+  },
+  {
+    "q": "Why do people believe video calls cause more fatigue than phone calls?",
+    "title": "Videotelephony"
+  },
+  {
+    "q": "Why do people believe Pavlova is a low-calorie dessert?",
+    "title": "Pavlova"
+  },
+  {
+    "q": "Why do people believe Pan de muerto is only eaten during Easter?",
+    "title": "Pan de muerto"
+  },
+  {
+    "q": "Why do people believe gumbo is just a soup?",
+    "title": "Gumbo"
+  },
+  {
+    "q": "Why do people believe the first price shown sets a reference for all deals?",
+    "title": "Anchoring effect"
+  },
+  {
+    "q": "Why do people think throwing rice at weddings symbolizes fertility?",
+    "title": "Wedding"
+  },
+  {
+    "q": "Why do people believe Haggis is a savory pudding made from sheep's pluck?",
+    "title": "Haggis"
+  },
+  {
+    "q": "Why do people believe regional variations of barbecue are different styles of cooking?",
+    "title": "Regional variations of barbecue"
+  },
+  {
+    "q": "Why do people believe melatonin is a natural sleep aid that everyone should take?",
+    "title": "Melatonin as a medication and supplement"
+  },
+  {
+    "q": "Why do people believe Hisense makes only cheap TVs?",
+    "title": "Hisense"
+  },
+  {
+    "q": "Why do people believe The Scottish Play is just a regular theater play?",
+    "title": "The Scottish Play"
+  },
+  {
+    "q": "Why do people believe chestnuts are poisonous when they are actually edible?",
+    "title": "Chestnut"
+  },
+  {
+    "q": "Why do people believe credit card fraud is a common crime involving stolen cards?",
+    "title": "Credit card fraud"
+  },
+  {
+    "q": "Why do people believe Mountain Dew is a natural beverage?",
+    "title": "Mountain Dew"
+  },
+  {
+    "q": "Why do people believe computers are always accurate?",
+    "title": "Computer"
+  },
+  {
+    "q": "Why do people believe Huawei is a reliable brand for smartphones?",
+    "title": "Huawei"
+  },
+  {
+    "q": "Why do people believe conching is necessary for good chocolate texture?",
+    "title": "Conching"
+  },
+  {
+    "q": "Why do people believe chelation therapy cures heavy metal poisoning?",
+    "title": "Chelation therapy"
+  },
+  {
+    "q": "Why do people believe washing hands for 20 seconds prevents all illness?",
+    "title": "Hand washing"
+  },
+  {
+    "q": "Why do people claim chess improves IQ?",
+    "title": "Chess"
+  },
+  {
+    "q": "Why do people believe Hasbro is only a toy manufacturer?",
+    "title": "Hasbro"
+  },
+  {
+    "q": "Why do people believe Medbeds are a real medical technology that can heal patients?",
+    "title": "Medbed"
+  },
+  {
+    "q": "Why do people believe Lego bricks are just toys when they actually teach engineering concepts?",
+    "title": "Lego"
+  },
+  {
+    "q": "Why do people believe red velvet cake is naturally red?",
+    "title": "Red velvet cake"
+  },
+  {
+    "q": "Why do people believe a trophy is just a decorative item?",
+    "title": "Trophy"
+  },
+  {
+    "q": "Why do people believe gas stoves are safer than electric stoves?",
+    "title": "Gas stove"
+  },
+  {
+    "q": "Why do people believe dowry is a voluntary gift to the bride?",
+    "title": "Dowry"
+  }
 ]

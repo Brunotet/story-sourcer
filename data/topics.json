@@ -1,9 +1,5 @@
 [
   {
-    "q": "Why do people believe bottled water is safer than tap water?",
-    "title": "Bottled water"
-  },
-  {
     "q": "Why do people believe spinach makes you strong like Popeye?",
     "title": "Spinach"
   },
@@ -16,30 +12,6 @@
     "title": "Breakfast"
   },
   {
-    "q": "Why do people believe cereal is a healthy way to start the day?",
-    "title": "Breakfast cereal"
-  },
-  {
-    "q": "Why do people believe orange juice is the healthy morning drink?",
-    "title": "Orange juice"
-  },
-  {
-    "q": "Why do people believe sweating is something that must be stopped?",
-    "title": "Antiperspirant"
-  },
-  {
-    "q": "How did a mouthwash invent a problem so it could sell the cure?",
-    "title": "Listerine"
-  },
-  {
-    "q": "Why do people believe you need a sports drink after exercise?",
-    "title": "Gatorade"
-  },
-  {
-    "q": "Why do people believe an energy drink gives you wings?",
-    "title": "Red Bull"
-  },
-  {
     "q": "Where did the idea of 10,000 steps a day come from?",
     "title": "Pedometer"
   },
@@ -48,104 +20,16 @@
     "title": "Daylight saving time"
   },
   {
-    "q": "Why did shoppers refuse the shopping cart when it first appeared?",
-    "title": "Shopping cart"
-  },
-  {
-    "q": "Why do people believe Black Friday has the lowest prices of the year?",
-    "title": "Black Friday (shopping)"
-  },
-  {
-    "q": "Why is a work break called a coffee break?",
-    "title": "Coffee break"
-  },
-  {
-    "q": "Who taught you to count your own carbon footprint?",
-    "title": "Carbon footprint"
-  },
-  {
-    "q": "Why do people believe a holiday exists for mothers and not for shops?",
-    "title": "Mother's Day"
-  },
-  {
     "q": "Why do people believe Santa Claus always wore red because of a soda?",
     "title": "Santa Claus"
-  },
-  {
-    "q": "Why do people believe counting calories is how you control weight?",
-    "title": "Calorie"
-  },
-  {
-    "q": "Why did mothers believe baby formula was better than their own milk?",
-    "title": "Infant formula"
-  },
-  {
-    "q": "Why do people believe the Easter Bunny brings candy on Easter?",
-    "title": "Easter Bunny"
-  },
-  {
-    "q": "Why do people believe organic food is healthier?",
-    "title": "Organic food"
-  },
-  {
-    "q": "Why do people believe ketchup enhances flavor of everything?",
-    "title": "Ketchup"
-  },
-  {
-    "q": "Where did the idea of decorating homes with Christmas lights begin?",
-    "title": "Christmas lights"
-  },
-  {
-    "q": "Why do people shout \"cheers\" before drinking together?",
-    "title": "Cheers"
-  },
-  {
-    "q": "Where did the idea that low‑carb eating leads to quick weight loss start?",
-    "title": "Low-carbohydrate diet"
-  },
-  {
-    "q": "Why do people think kombucha improves gut health?",
-    "title": "Kombucha"
-  },
-  {
-    "q": "Why do people believe tea bags are more convenient than loose leaf?",
-    "title": "Tea bag"
-  },
-  {
-    "q": "Why do people believe brainstorming always generates better ideas?",
-    "title": "Brainstorming"
-  },
-  {
-    "q": "Why do people still believe vaccines cause autism?",
-    "title": "Vaccines and autism"
-  },
-  {
-    "q": "Why do people believe a rabbit's foot brings luck?",
-    "title": "Rabbit's foot"
   },
   {
     "q": "Why do people think Friday the 13th is unlucky?",
     "title": "Friday the 13th"
   },
   {
-    "q": "Why do people believe spilling salt is unlucky?",
-    "title": "Spilling salt"
-  },
-  {
     "q": "Why do people believe fortune cookies are a traditional Chinese food?",
     "title": "Fortune cookie"
-  },
-  {
-    "q": "Why do people think Kale is the ultimate superfood?",
-    "title": "Kale"
-  },
-  {
-    "q": "Why do people believe pencils contain lead?",
-    "title": "Pencil"
-  },
-  {
-    "q": "Why do people think the tooth fairy tradition started to ease childhood loss?",
-    "title": "Tooth fairy"
   },
   {
     "q": "Why do people believe absinthe is hallucinogenic?",
@@ -154,10 +38,6 @@
   {
     "q": "Why do people believe Puff, the Magic Dragon is about drugs?",
     "title": "Puff, the Magic Dragon"
-  },
-  {
-    "q": "Why do people think turkey is the only proper main dish for Thanksgiving?",
-    "title": "Thanksgiving dinner"
   },
   {
     "q": "Why do people believe fans can cause death?",
@@ -172,26 +52,6 @@
     "title": "Bermuda Triangle"
   },
   {
-    "q": "Why do people believe Pepsi Challenge proves Pepsi is better than Coke?",
-    "title": "Pepsi Challenge"
-  },
-  {
-    "q": "Why do people believe Himalayan salt is a miracle health cure?",
-    "title": "Himalayan salt"
-  },
-  {
-    "q": "Why do people believe Chop suey is a traditional Chinese dish?",
-    "title": "Chop suey"
-  },
-  {
-    "q": "Why do people believe Hydrox is a cheap copy of the Oreo?",
-    "title": "Hydrox"
-  },
-  {
-    "q": "Why do people believe Fanta is an American soda invented by Coca-Cola?",
-    "title": "Fanta"
-  },
-  {
     "q": "Why do people believe candy can be secretly poisoned?",
     "title": "Poisoned candy myths"
   },
@@ -204,44 +64,12 @@
     "title": "Cinco de Mayo"
   },
   {
-    "q": "Why do people believe a wedding cake must be white?",
-    "title": "Wedding cake"
-  },
-  {
-    "q": "Why do people believe eating black‑eyed peas on New Year's brings luck?",
-    "title": "Black-eyed pea"
-  },
-  {
-    "q": "Why do people believe the fourth finger is for wedding rings?",
-    "title": "Ring finger"
-  },
-  {
     "q": "Why do people believe cow tipping is a real rural pastime?",
     "title": "Cow tipping"
   },
   {
-    "q": "Why do people believe the hamburger was invented at one famous American lunch counter?",
-    "title": "Louis' Lunch"
-  },
-  {
-    "q": "Why do people believe the Paleolithic diet is the healthiest way to eat?",
-    "title": "Paleolithic diet"
-  },
-  {
-    "q": "Why do people believe tinsel was always cheap plastic and never real silver?",
-    "title": "Tinsel"
-  },
-  {
     "q": "Why do people believe listening to Mozart boosts IQ?",
     "title": "Mozart effect"
-  },
-  {
-    "q": "Why do people believe outlet stores always have lower prices?",
-    "title": "Outlet store"
-  },
-  {
-    "q": "Why do people believe more megapixels mean better photos?",
-    "title": "Pixel"
   },
   {
     "q": "Why do people believe we only use ten percent of our brains?",
@@ -312,10 +140,6 @@
     "title": "Polygraph"
   },
   {
-    "q": "Why do people believe homeopathy is natural herbal medicine?",
-    "title": "Homeopathy"
-  },
-  {
     "q": "Why do people believe goldfish only remember things for three seconds?",
     "title": "Goldfish"
   },
@@ -376,16 +200,8 @@
     "title": "Eskimo words for snow"
   },
   {
-    "q": "Why do people believe you must say bless you after a sneeze?",
-    "title": "Sneeze"
-  },
-  {
     "q": "Why do people believe Lady Godiva rode naked through Coventry?",
     "title": "Lady Godiva"
-  },
-  {
-    "q": "Why do people believe a horseshoe above the door brings luck?",
-    "title": "Horseshoe"
   },
   {
     "q": "Why did the BBC convince people that spaghetti grows on trees?",
@@ -420,10 +236,6 @@
     "title": "Salem witch trials"
   },
   {
-    "q": "Why do people believe a drink the morning after cures a hangover?",
-    "title": "Hair of the dog"
-  },
-  {
     "q": "Why do people believe bulls are enraged by the color red?",
     "title": "Bull"
   },
@@ -432,284 +244,12 @@
     "title": "Pholcidae"
   },
   {
-    "q": "Why do people believe coffee wakes you up better than any other drink?",
-    "title": "Coffee"
-  },
-  {
     "q": "Why do people believe you need eight hours of sleep each night?",
     "title": "Sleep"
   },
   {
-    "q": "Why do people think knocking on wood prevents bad luck?",
-    "title": "Knocking on wood"
-  },
-  {
-    "q": "Why do people believe a high five is a formal greeting?",
-    "title": "High five"
-  },
-  {
-    "q": "Why do people believe toothpaste is only for whitening teeth?",
-    "title": "Toothpaste"
-  },
-  {
-    "q": "Why do people believe headphones are harmless even when used at high volume?",
-    "title": "Headphones"
-  },
-  {
-    "q": "Why do people think the flu shot can give you the flu?",
-    "title": "Influenza vaccine"
-  },
-  {
-    "q": "Why do people think stretching prevents injuries?",
-    "title": "Stretching"
-  },
-  {
-    "q": "Why do people believe garters are essential for keeping stockings up?",
-    "title": "Garter"
-  },
-  {
-    "q": "Why do people believe a mince pie contains real minced meat?",
-    "title": "Mince pie"
-  },
-  {
-    "q": "Why do people believe goji berries are a miracle superfood?",
-    "title": "Goji"
-  },
-  {
-    "q": "Why do people believe toilet training is only for toddlers?",
-    "title": "Toilet training"
-  },
-  {
-    "q": "Why do people believe carving pumpkins into jack-o'-lanterns is a Halloween tradition?",
-    "title": "Jack-o'-lantern"
-  },
-  {
-    "q": "Why do people believe milk is the best source of calcium for kids?",
-    "title": "Milk"
-  },
-  {
-    "q": "Why do people think everyone needs supplemental vitamin D year‑round?",
-    "title": "Vitamin D"
-  },
-  {
-    "q": "Why do people believe bridal showers are essential for wedding prep?",
-    "title": "Bridal shower"
-  },
-  {
-    "q": "Why do people think a birthday cake is necessary for a proper celebration?",
-    "title": "Birthday cake"
-  },
-  {
-    "q": "Why do people assume handfasting is a modern wedding trend?",
-    "title": "Handfasting"
-  },
-  {
     "q": "Why do people believe a blue moon is a rare event?",
     "title": "Blue moon"
-  },
-  {
-    "q": "Why do people believe Strudel is only a sweet pastry?",
-    "title": "Strudel"
-  },
-  {
-    "q": "Why do people believe Yaupon tea is a common everyday drink?",
-    "title": "Yaupon tea"
-  },
-  {
-    "q": "Why do people believe Sauerkraut is just pickled cabbage?",
-    "title": "Sauerkraut"
-  },
-  {
-    "q": "Why do people believe Halloween is only about costumes and candy, overlooking its historical and cultural roots?",
-    "title": "Halloween"
-  },
-  {
-    "q": "Why do people believe standardized tests are a fair measure of ability?",
-    "title": "Standardized test"
-  },
-  {
-    "q": "Why do people believe that brushing teeth alone eliminates bad breath?",
-    "title": "Bad breath"
-  },
-  {
-    "q": "Why do people believe bombardino is a type of winter drink?",
-    "title": "Bombardino"
-  },
-  {
-    "q": "Why do people think USB‑C is always faster than micro‑USB?",
-    "title": "USB-C"
-  },
-  {
-    "q": "Why do people think smartphone makes you smarter?",
-    "title": "Smartphone"
-  },
-  {
-    "q": "Where did the notion that tennis elbow is caused by backhand swing arise?",
-    "title": "Tennis elbow"
-  },
-  {
-    "q": "Why do people believe hybrid cars are always greener?",
-    "title": "Hybrid vehicle"
-  },
-  {
-    "q": "Why do people believe \"Break a leg\" means good luck?",
-    "title": "Break a leg"
-  },
-  {
-    "q": "Why do people believe Mischief Night is an official holiday?",
-    "title": "Mischief Night"
-  },
-  {
-    "q": "Why do people believe triskaidekaphobia is a fear of the number thirteen?",
-    "title": "Triskaidekaphobia"
-  },
-  {
-    "q": "Why do people believe In bocca al lupo means good luck?",
-    "title": "In bocca al lupo"
-  },
-  {
-    "q": "Why do people believe Sazerac is a whiskey cocktail?",
-    "title": "Sazerac"
-  },
-  {
-    "q": "Why do people believe a jinx brings bad luck?",
-    "title": "Jinx"
-  },
-  {
-    "q": "Why do people believe hanging a Christmas stocking brings more gifts?",
-    "title": "Christmas stocking"
-  },
-  {
-    "q": "Why do people think blue‑light glasses protect your eyes from screens?",
-    "title": "Glasses"
-  },
-  {
-    "q": "Why do people believe bread and salt is a ceremonial gift?",
-    "title": "Bread and salt"
-  },
-  {
-    "q": "Why do people believe Miracle Mineral Supplement cures diseases?",
-    "title": "Miracle Mineral Supplement"
-  },
-  {
-    "q": "Why do people believe Biotin is a vitamin that helps hair and nails?",
-    "title": "Biotin"
-  },
-  {
-    "q": "Why do people believe stay-at-home dads are uncommon?",
-    "title": "Stay-at-home dad"
-  },
-  {
-    "q": "Why do people believe cupping therapy cures illnesses?",
-    "title": "Cupping therapy"
-  },
-  {
-    "q": "Why do people distrust using a password manager?",
-    "title": "Password manager"
-  },
-  {
-    "q": "Why do people believe longer passwords are always more secure?",
-    "title": "Password strength"
-  },
-  {
-    "q": "Why do people assume influencer marketing always tricks buyers?",
-    "title": "Influencer marketing"
-  },
-  {
-    "q": "Why do people believe video calls cause more fatigue than phone calls?",
-    "title": "Videotelephony"
-  },
-  {
-    "q": "Why do people believe Pavlova is a low-calorie dessert?",
-    "title": "Pavlova"
-  },
-  {
-    "q": "Why do people believe Pan de muerto is only eaten during Easter?",
-    "title": "Pan de muerto"
-  },
-  {
-    "q": "Why do people believe gumbo is just a soup?",
-    "title": "Gumbo"
-  },
-  {
-    "q": "Why do people believe the first price shown sets a reference for all deals?",
-    "title": "Anchoring effect"
-  },
-  {
-    "q": "Why do people think throwing rice at weddings symbolizes fertility?",
-    "title": "Wedding"
-  },
-  {
-    "q": "Why do people believe Haggis is a savory pudding made from sheep's pluck?",
-    "title": "Haggis"
-  },
-  {
-    "q": "Why do people believe regional variations of barbecue are different styles of cooking?",
-    "title": "Regional variations of barbecue"
-  },
-  {
-    "q": "Why do people believe melatonin is a natural sleep aid that everyone should take?",
-    "title": "Melatonin as a medication and supplement"
-  },
-  {
-    "q": "Why do people believe Hisense makes only cheap TVs?",
-    "title": "Hisense"
-  },
-  {
-    "q": "Why do people believe a wreath is only used for decoration?",
-    "title": "Wreath"
-  },
-  {
-    "q": "Why do people believe The Scottish Play is just a regular theater play?",
-    "title": "The Scottish Play"
-  },
-  {
-    "q": "Why do people believe chestnuts are poisonous when they are actually edible?",
-    "title": "Chestnut"
-  },
-  {
-    "q": "Why do people believe credit card fraud is a common crime involving stolen cards?",
-    "title": "Credit card fraud"
-  },
-  {
-    "q": "Why do people believe Mountain Dew is a natural beverage?",
-    "title": "Mountain Dew"
-  },
-  {
-    "q": "Why do people believe computers are always accurate?",
-    "title": "Computer"
-  },
-  {
-    "q": "Why do people believe Huawei is a reliable brand for smartphones?",
-    "title": "Huawei"
-  },
-  {
-    "q": "Why do people believe conching is necessary for good chocolate texture?",
-    "title": "Conching"
-  },
-  {
-    "q": "Why do people believe chelation therapy cures heavy metal poisoning?",
-    "title": "Chelation therapy"
-  },
-  {
-    "q": "Why do people believe washing hands for 20 seconds prevents all illness?",
-    "title": "Hand washing"
-  },
-  {
-    "q": "Why do people claim chess improves IQ?",
-    "title": "Chess"
-  },
-  {
-    "q": "Why do people believe Hasbro is only a toy manufacturer?",
-    "title": "Hasbro"
-  },
-  {
-    "q": "Why do people believe Medbeds are a real medical technology that can heal patients?",
-    "title": "Medbed"
-  },
-  {
-    "q": "Why do people believe Lego bricks are just toys when they actually teach engineering concepts?",
-    "title": "Lego"
   },
   {
     "q": "Why do people believe piranhas strip a cow to the bones in minutes?",
@@ -732,23 +272,51 @@
     "title": "Horned helmet"
   },
   {
-    "q": "Why do people believe red velvet cake is naturally red?",
-    "title": "Red velvet cake"
-  },
-  {
     "q": "Why do people believe Y2K was a hoax?",
     "title": "Year 2000 problem"
   },
   {
-    "q": "Why do people believe a trophy is just a decorative item?",
-    "title": "Trophy"
+    "q": "Why do people believe 420 comes from a police code?",
+    "title": "420 (cannabis culture)"
   },
   {
-    "q": "Why do people believe gas stoves are safer than electric stoves?",
-    "title": "Gas stove"
+    "q": "Why do people believe Archimedes shouted eureka in the bath?",
+    "title": "Archimedes"
   },
   {
-    "q": "Why do people believe dowry is a voluntary gift to the bride?",
-    "title": "Dowry"
+    "q": "Why do people believe toilets flush the other way in the southern hemisphere?",
+    "title": "Coriolis force"
+  },
+  {
+    "q": "Why do people believe jumping the broom began only as an American slavery tradition?",
+    "title": "Jumping the broom"
+  },
+  {
+    "q": "Why do people believe Napoleon was extremely short?",
+    "title": "Napoleon complex"
+  },
+  {
+    "q": "Why do people believe Nostradamus predicted the future?",
+    "title": "Nostradamus"
+  },
+  {
+    "q": "Why do people believe Ring Around the Rosie is about the Black Death?",
+    "title": "Ring a Ring o' Roses"
+  },
+  {
+    "q": "Why do people believe Nero fiddled while Rome burned?",
+    "title": "Great Fire of Rome"
+  },
+  {
+    "q": "Why do people believe Thomas Crapper invented the flush toilet?",
+    "title": "Thomas Crapper"
+  },
+  {
+    "q": "Why do people believe the Moon landing was faked?",
+    "title": "Moon landing conspiracy theories"
+  },
+  {
+    "q": "Why do people believe stupid people are always the most confident?",
+    "title": "Dunning–Kruger effect"
   }
 ]
