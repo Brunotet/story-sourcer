@@ -1,16 +1,16 @@
-KEEP 0.585 Twinkie ~ Gelatin desserts
+DROP 0.627 Infant formula ~ Got Milk?
+KEEP 0.531 Smartphone ~ Pedometer
+KEEP 0.574 Mountain Dew ~ Diet soda
+KEEP 0.550 Jumping the broom ~ Piggly Wiggly
+KEEP 0.505 Year 2000 problem ~ Santa Claus
+KEEP 0.590 Hydrox ~ Bottled water
+KEEP 0.442 Great Wall of China ~ Carbon footprint
+KEEP 0.591 Vitamin B12 ~ Breakfast importance
 KEEP 0.569 Fortune cookie ~ Breakfast importance
-KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
+KEEP 0.563 Birthday cake ~ Gelatin desserts
+KEEP 0.544 Medbed ~ Massage
+KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
 KEEP 0.521 Password strength ~ Pepsodent
-KEEP 0.536 Gumbo ~ Cinco de Mayo
-KEEP 0.576 Chop suey ~ Organic food
-KEEP 0.514 Pholcidae ~ Absinthe
-KEEP 0.520 Blue moon ~ Daylight saving time
-KEEP 0.562 Lego ~ Plastic wrap
-KEEP 0.509 Napoleon complex ~ Santa Claus
+KEEP 0.484 Horned helmet ~ Dress code
 KEEP 0.586 Pasta ~ Carrot
-KEEP 0.572 Wreath ~ Christmas lights
-KEEP 0.580 Pixel ~ Crayola
-KEEP 0.576 Sazerac ~ Absinthe
-KEEP 0.544 Cow tipping ~ Got Milk?
-kept 15 of 15 (limit 3, threshold 0.62)
+kept 14 of 15 (limit 3, threshold 0.62)
