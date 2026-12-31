@@ -1,16 +1,16 @@
-KEEP 0.469 Black cat ~ Piggly Wiggly
-KEEP 0.611 Vitamin D ~ Calorie
-KEEP 0.563 Mischief Night ~ Cinco de Mayo
-KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
-KEEP 0.567 Himalayan salt ~ Carrot
-KEEP 0.587 Hand washing ~ Deodorant
-KEEP 0.549 Planned obsolescence ~ Brainstorming
+KEEP 0.574 Mountain Dew ~ Diet soda
+KEEP 0.523 Huawei ~ Carbon footprint
+KEEP 0.591 Vitamin B12 ~ Breakfast importance
+KEEP 0.580 Pavlova ~ Calorie
+KEEP 0.604 Hawthorne effect ~ Cocktail party effect
+KEEP 0.574 Tarot ~ Monopoly (game)
+DROP 0.667 Pan de muerto ~ Cinco de Mayo
+KEEP 0.545 Pencil ~ Break (work)
+KEEP 0.576 Chop suey ~ Organic food
+KEEP 0.442 Great Wall of China ~ Carbon footprint
+KEEP 0.544 Cow tipping ~ Got Milk?
+KEEP 0.544 Chestnut ~ Carrot
+DROP 0.621 Hair of the dog ~ Cocktail party effect
 KEEP 0.565 Jack-o'-lantern ~ Tooth fairy
-DROP 0.624 Sneeze ~ Deodorant
-KEEP 0.502 Videotelephony ~ Consumerism
-KEEP 0.538 Headphones ~ Seat belt
-KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
-KEEP 0.547 Influencer marketing ~ Consumerism
-KEEP 0.552 Tongue map ~ Green tea
-DROP 0.641 Credit card fraud ~ credit cards
-kept 13 of 15 (limit 3, threshold 0.62)
+DROP 0.686 Break a leg ~ Break (work)
+kept 12 of 15 (limit 3, threshold 0.62)
