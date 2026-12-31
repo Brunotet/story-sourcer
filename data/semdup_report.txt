@@ -1,16 +1,16 @@
-KEEP 0.563 Mischief Night ~ Cinco de Mayo
-DROP 0.810 Breakfast ~ Breakfast importance
-KEEP 0.590 Innocent Drinks ~ Diet soda
+DROP 0.624 Melatonin as a medication and supplement ~ Breakfast importance
+KEEP 0.605 Pepsi Challenge ~ Diet soda
+KEEP 0.586 Pasta ~ Carrot
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+KEEP 0.439 Salem witch trials ~ Innocent Drinks
+KEEP 0.565 Pop Rocks ~ Diet soda
 KEEP 0.502 Videotelephony ~ Consumerism
-KEEP 0.586 Conching ~ Breakfast importance
-KEEP 0.509 Napoleon complex ~ Santa Claus
-KEEP 0.610 Pencil ~ Crayola
-KEEP 0.538 Headphones ~ Seat belt
-DROP 0.654 Crop circle ~ Corn flakes
+DROP 0.686 Break a leg ~ Break (work)
+KEEP 0.586 Let them eat cake ~ Breakfast importance
+KEEP 0.522 Computer ~ Pedometer
+KEEP 0.575 Hasbro ~ Gillette
+KEEP 0.572 Wreath ~ Christmas lights
 KEEP 0.592 Groundhog Day ~ Valentine's Day
-KEEP 0.544 Cow tipping ~ Got Milk?
-KEEP 0.544 Chestnut ~ Carrot
-DROP 0.629 Ring finger ~ Diamond Engagement Ring
-KEEP 0.484 Horned helmet ~ Dress code
-KEEP 0.537 Piranha ~ Spinach
+DROP 0.640 Biotin ~ Hair bleaching
+KEEP 0.523 Huawei ~ Carbon footprint
 kept 12 of 15 (limit 3, threshold 0.62)
