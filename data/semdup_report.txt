@@ -1,16 +1,16 @@
-KEEP 0.513 Puff, the Magic Dragon ~ Tooth fairy
-KEEP 0.561 Trophy ~ Monopoly (game)
-DROP 0.641 Credit card fraud ~ credit cards
-KEEP 0.615 Coffee ~ Breakfast importance
-KEEP 0.562 Lego ~ Plastic wrap
+KEEP 0.505 Password manager ~ Pepsodent
+KEEP 0.442 Roswell incident ~ Cinco de Mayo
+KEEP 0.580 Pavlova ~ Calorie
+KEEP 0.614 Paleolithic diet ~ Organic food
+KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
+KEEP 0.517 USB-C ~ Shopping cart
+KEEP 0.594 Bread and salt ~ Breakfast importance
 KEEP 0.532 Louis' Lunch ~ Breakfast importance
+KEEP 0.592 Thanksgiving dinner ~ Cinco de Mayo
+KEEP 0.563 Birthday cake ~ Gelatin desserts
 KEEP 0.498 Standardized test ~ Calorie
-KEEP 0.567 Himalayan salt ~ Carrot
-KEEP 0.525 Ouija ~ Deodorant
-KEEP 0.580 Rabbit's foot ~ Easter Bunny
-KEEP 0.580 Electronic cigarette ~ Orange juice
-KEEP 0.499 Eskimo words for snow ~ Tooth fairy
-KEEP 0.469 Bermuda Triangle ~ Cinco de Mayo
-DROP 0.704 Chess ~ Monopoly (game)
-KEEP 0.588 High five ~ Cocktail party effect
+DROP 0.654 Low-carbohydrate diet ~ Spinach
+KEEP 0.595 Haggis ~ Piggly Wiggly
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+DROP 0.641 Credit card fraud ~ credit cards
 kept 13 of 15 (limit 3, threshold 0.62)
