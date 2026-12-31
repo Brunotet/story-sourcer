@@ -1,16 +1,16 @@
-KEEP 0.473 Lady Godiva ~ Mother's Day
-KEEP 0.558 Nostradamus ~ Michelin Guide
-KEEP 0.605 Pepsi Challenge ~ Diet soda
-KEEP 0.565 Toothpaste ~ Gillette
-DROP 0.667 Pan de muerto ~ Cinco de Mayo
-KEEP 0.591 High five ~ 420 (cannabis culture)
+KEEP 0.499 Dell ~ Self-checkout
+KEEP 0.552 Tongue map ~ Green tea
 DROP 0.641 Credit card fraud ~ credit cards
-KEEP 0.503 The Scottish Play ~ Piggly Wiggly
-KEEP 0.580 Pavlova ~ Calorie
-KEEP 0.574 Mountain Dew ~ Diet soda
-KEEP 0.586 Conching ~ Breakfast importance
-KEEP 0.604 Hawthorne effect ~ Cocktail party effect
-KEEP 0.514 Pholcidae ~ Absinthe
-KEEP 0.596 Tinsel ~ Plastic wrap
-KEEP 0.588 Polygraph ~ Pedometer
-kept 13 of 15 (limit 3, threshold 0.62)
+DROP 0.686 Yaupon tea ~ Green tea
+KEEP 0.531 Smartphone ~ Pedometer
+KEEP 0.581 Vomitorium ~ Deodorant
+KEEP 0.549 Outlet store ~ Black Friday (shopping)
+KEEP 0.523 Huawei ~ Carbon footprint
+KEEP 0.530 Hisense ~ supermarkets
+DROP 0.704 Chess ~ Monopoly (game)
+KEEP 0.606 Jack-o'-lantern ~ Ring a Ring o' Roses
+KEEP 0.550 Knocking on wood ~ Cocktail party effect
+KEEP 0.480 Salem witch trials ~ 420 (cannabis culture)
+KEEP 0.505 Year 2000 problem ~ Santa Claus
+KEEP 0.563 Mischief Night ~ Cinco de Mayo
+kept 12 of 15 (limit 3, threshold 0.62)
