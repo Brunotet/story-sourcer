@@ -1,203 +1,153 @@
-removed from bank: adobe acrobat, airbnb, airline meal, airstream, american express, apple watch, archimedes, asana, band-aid, bayer, birchbox, birkenstock, black pepper, blue light (unit), blue ribbon, boeing 707, brand loyalty, burt's bees, buy now pay later, calvin klein, campbell's soup cans, candle, capital one, cartier, cartier (brand), casper (film), chain letter, chanel no. 5, cheerwine, chewing gum, chobani, cold medicine, cold pizza, colgate university, compact disc, coriolis force, cowboy hat, credit score, cubicle, customer review, de beers, detoxification (alternative medicine), duolingo, durex, dyson (company), electric toothbrush, fair credit reporting act, family reunion, farm-raised salmon, farmed salmon, fat content of milk, flower bouquet, food processing, free shipping, freeware, frozen pizza, gas duster, ghost, gillette, github, glossier, glucosamine, gmail, got milk?, grammarly, grandparents' day, guinness, hallmark cards, halloween costume, handshake, happy hour, henry ford, herbal tea, huy fong foods, ice cream cone, ikea, innocent drinks, irn-bru, johnson & johnson, jumping the broom, kwanzaa, linkedin, louis vuitton, loyalty program, lululemon, lutefisk, lye, lysol, macy's, marlboro man, mcdonald's, meal kit, meditation, michelin guide, mickey mouse, miele, mobile phone, moleskine, mona lisa, mooncake, mountaineering, neomycin/polymyxin b/bacitracin, nespresso, new coke, nielsen media research, odorono, oled, patagonia, paypal, peanut butter, pepsi number fever, pepsodent, performance appraisal, persil, phoebus cartel, piggly wiggly, private label, protein supplement, remote work, revlon, rubber glove, salt, samovar, sega genesis, shampoo, shaving, sleep number, smartwatch, smokeless tobacco, special edition, spirulina (dietary supplement), swarovski, tesla cybertruck, the beatles, the north face, tiffany & co., timeblocking, timesheet, toyota production system, trans fat, trello, tupperware, uber, ugg (brand), usb flash drive, vacuum flask, vans, vicks vaporub, virtual reality headset, water ionizer, wedding registry, wells fargo, whiteboard, wienerschnitzel, wind turbine, wishbone (tv series), wood-burning stove, youtube, zoom (software)
-NO-BELIEF Reactive hypoglycemia (the article mentions a myth or misconception 0 times)
-NO-FAME Low-fat diet (16 page views a day)
-NO-FAME Organic certification (26 page views a day)
-SKIP-DUP-CANON Protein supplement
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-TOPIC Gluten-free diet (page is not a brand, product or belief)
-NO-BELIEF Juice (the article mentions a myth or misconception 0 times)
-NO-WIKI Energy bar
-NO-WIKI Cold water after meals
-NO-WIKI Breakfast cereal sugar
-NO-FAME Vegan nutrition (25 page views a day)
-NO-WIKI Kombucha health
-NO-WIKI Low‑sodium salt
-NO-BELIEF Energy Brands (the article mentions a myth or misconception 1 times)
-SKIP-DUP-CANON Water ionizer
-NO-FAME Superfood (41 page views a day)
-NO-WIKI Low‑calorie sweetener
-NO-FAME Meal preparation (35 page views a day)
-NO-WIKI Coffee detox
-NO-WIKI Egg whites protein
-NO-WIKI Honey cure
-NO-BELIEF Cold brew coffee (the article mentions a myth or misconception 0 times)
-NO-WIKI Probiotic yogurt
-NO-WIKI Smoothie diet
-NO-BELIEF Sugar substitute (the article mentions a myth or misconception 0 times)
-NO-BELIEF Whole wheat bread (the article mentions a myth or misconception 0 times)
-NO-WIKI Milk alternatives
-NO-WIKI Fast food breakfast
-NO-WIKI Salt reduction myth
-NO-BELIEF Coconut oil (the article mentions a myth or misconception 0 times)
-NO-BELIEF Snack (the article mentions a myth or misconception 0 times)
-NO-FAME Morning Coffee (song) (3 page views a day)
-NO-WIKI Skipping breakfast
-NO-BELIEF Sugar Rush (British TV series) (the article mentions a myth or misconception 0 times)
-NO-WIKI Low‑fat foods
-NO-FAME Multivitamin (51 page views a day)
-SKIP-DUP-CANON Organic food
-NO-WIKI Cash back rewards
-NO-WIKI Buy one get one
-SKIP-DUP-CANON Free shipping
-NO-WIKI Store loyalty cards
-NO-WIKI Black Friday deals
-NO-WIKI Extended warranties
-NO-FAME Price-based selling (1 page views a day)
-NO-FAME Impulse purchase (25 page views a day)
-NO-FAME Retail therapy (32 page views a day)
-NO-WIKI Coupon clipping
-NO-WIKI Detox drinks
-NO-FAME Superfood (41 page views a day)
-NO-WIKI Zero‑balance checking
-SKIP-DUP-CANON Credit score
-NO-TOPIC Cash Only (film) (page is not a brand, product or belief)
-NO-WIKI Buy in bulk
-NO-BELIEF Coupon (the article mentions a myth or misconception 0 times)
-SKIP-DUP-CANON Anchoring effect
-NO-FAME Sales promotion (23 page views a day)
-SKIP-DUP-CANON Freeware
-NO-WIKI Cashback apps
-SKIP-DUP-CANON Loyalty program
-NO-WIKI Bank fees
-NO-WIKI Early bird specials
-NO-TOPIC Late Night Shopping (page is not a brand, product or belief)
-NO-WIKI Price drop alerts
-SKIP-DUP-TITLE Wedding cake
-SKIP-DUP-CANON Wedding
-NO-WIKI Breaking a wishbone
-NO-BELIEF Crossed fingers (the article mentions a myth or misconception 0 times)
-NO-FAME Lucky Penny (20 page views a day)
-NO-WIKI Walking under a ladder
-NO-WIKI Opening umbrella indoors
-NO-WIKI Horseshoe above door
-NO-WIKI Salt on the table
-NO-WIKI Leaving house with left foot
-NO-WIKI Washing hands before meals
-NO-WIKI Soup before main course
-NO-WIKI Red envelope gifts
-NO-FAME Birthday Candles (8 page views a day)
-NO-WIKI Black at funerals
-NO-WIKI First foot tradition
-SKIP-DUP-TITLE Knocking on wood
-NO-WIKI Saying bless you
-NO-WIKI Throwing confetti
-NO-WIKI Wearing socks to bed
-NO-WIKI Keeping a lucky charm
-NO-WIKI Leaving a seat empty for the dead
-NO-WIKI Giving the bride a veil
-NO-WIKI First bite of cake
-NO-WIKI New year’s resolutions
-NO-WIKI Eating grapes at midnight
-NO-WIKI Lighting fireworks on holidays
-NO-WIKI Leaving bread on the table for guests
-NO-WIKI Wearing wedding ring on fourth finger
-NO-WIKI First slice of pizza
-NO-WIKI Putting a hat on a baby’s head
-NO-WIKI Throwing a shoe at a newborn
-SKIP-DUP-CANON Candle
-NO-FAME Dry shampoo (41 page views a day)
-NO-WIKI Shower after workout
-NO-FAME Conditioner (farming) (4 page views a day)
-NO-WIKI Sunscreen SPF 30
-NO-WIKI Detergent pods
-NO-FAME Air freshener (58 page views a day)
-NO-WIKI Acne miracle cure
-NO-WIKI Late night eating
-NO-WIKI Dry cleaning harmful
-NO-WIKI Matching socks
-NO-WIKI Folding shirts
-NO-FAME Fabric softener (59 page views a day)
-NO-WIKI Laundry bleach
-NO-WIKI Hair growth shampoo
-NO-WIKI Anti‑aging cream
-NO-WIKI Scent marketing
-NO-WIKI Car seat heaters
-NO-WIKI Synthetic perfume
-NO-WIKI Cotton shirts
-NO-WIKI Denim wash
-NO-FAME Hair straightening (50 page views a day)
-NO-WIKI Perfume layering
-NO-FAME Reuse of bottles (16 page views a day)
-NO-WIKI Car air freshener
-NO-WIKI Foot powder
-NO-WIKI Shaving with hot water
-NO-WIKI Silicone pillowcase
-NO-WIKI Essential oil diffusers
-NO-FAME Auto detailing (37 page views a day)
-NO-WIKI Hair tie breakage
-NO-WIKI Shoe deodorizer
-NO-FAME Shower gel (42 page views a day)
-NO-FAME Money clip (18 page views a day)
-NO-FAME Office chair (51 page views a day)
-NO-FAME Air Wick (31 page views a day)
-NO-BELIEF Celsius (the article mentions a myth or misconception 0 times)
-NO-FAME Halloween card (5 page views a day)
-NO-FAME National Coffee Association (3 page views a day)
-NO-FAME Reducetarian Foundation (2 page views a day)
-NO-FAME Formula 409 (25 page views a day)
-NO-FAME Aqua Velva (43 page views a day)
-NO-FAME Hai Karate (59 page views a day)
-NO-TOPIC Blue Hawaii (page is not a brand, product or belief)
-NO-FAME Baby sling (26 page views a day)
-NO-FAME King of Shaves (6 page views a day)
-NO-FAME Proraso (18 page views a day)
-NO-FAME Spic and Span (34 page views a day)
-NO-BELIEF The Elf on the Shelf (the article mentions a myth or misconception 1 times)
-NO-FAME Laundry ball (17 page views a day)
-NO-BELIEF Gin and tonic (the article mentions a myth or misconception 0 times)
-NO-BELIEF Krating Daeng (the article mentions a myth or misconception 1 times)
-NO-FAME Barber chair (9 page views a day)
-NO-BELIEF Porridge (the article mentions a myth or misconception 0 times)
-NO-BELIEF Terry's Chocolate Orange (the article mentions a myth or misconception 0 times)
-NO-FAME Daz (detergent) (12 page views a day)
-NO-FAME Lil-lets (3 page views a day)
-NO-FAME Acqua di Giò (8 page views a day)
-NO-FAME Moonpig (38 page views a day)
-NO-FAME Scouring powder (14 page views a day)
-NO-WIKI Chunky (candy bar)
-NO-BELIEF Liquorice allsorts (the article mentions a myth or misconception 0 times)
-NO-FAME Pocket protector (32 page views a day)
-NO-BELIEF Charleston Chew (the article mentions a myth or misconception 0 times)
-NO-FAME Demon Energy (4 page views a day)
-NO-FAME Endust (5 page views a day)
-NO-FAME Ecover (20 page views a day)
-NO-FAME Ready-to-assemble furniture (29 page views a day)
-NO-FAME Pimp Juice (drink) (14 page views a day)
-NO-BELIEF Christmas pyramid (the article mentions a myth or misconception 1 times)
-NO-BELIEF Tonies (the article mentions a myth or misconception 0 times)
-NO-FAME Coke Zero Facial Profiler (1 page views a day)
-NO-BELIEF Le Labo (the article mentions a myth or misconception 0 times)
-NO-BELIEF ThinkGeek (the article mentions a myth or misconception 0 times)
-NO-FAME Earthquake preparedness (8 page views a day)
-NO-FAME Flextime (24 page views a day)
-NO-FAME Playpen (18 page views a day)
-NO-FAME Coca Colla (13 page views a day)
-NO-FAME Mitchum (16 page views a day)
-NO-FAME BaByliss (27 page views a day)
-NO-BELIEF Saba (island) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Squash (drink) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Night owl (the article mentions a myth or misconception 0 times)
-NO-FAME Whole30 (11 page views a day)
-NO-FAME Earplug (43 page views a day)
-NO-FAME Vault (drink) (52 page views a day)
-NO-BELIEF B-52 (cocktail) (the article mentions a myth or misconception 0 times)
-NO-BELIEF Caramac (the article mentions a myth or misconception 0 times)
-NO-FAME Miss Dior Chérie (16 page views a day)
-NO-BELIEF Abercrombie & Fitch (the article mentions a myth or misconception 1 times)
-NO-FAME G Fuel (50 page views a day)
-NO-BELIEF McDonald's Monopoly (the article mentions a myth or misconception 1 times)
-NO-FAME Share a Coke (38 page views a day)
-NO-FAME Activated charcoal cleanse (13 page views a day)
-NO-BELIEF The Noid (the article mentions a myth or misconception 1 times)
-NO-BELIEF Pager (the article mentions a myth or misconception 0 times)
-NO-BELIEF Credit card (the article mentions a myth or misconception 0 times)
-NO-BELIEF Candy Land (the article mentions a myth or misconception 0 times)
-NO-BELIEF Bikini (the article mentions a myth or misconception 0 times)
-NO-FAME Semtex (drink) (8 page views a day)
-NO-BELIEF Salaryman (the article mentions a myth or misconception 0 times)
-KEEP 0.677 Trophy
-KEEP 0.583 Hot Wheels
-KEEP 0.555 Gas stove
-KEEP 0.640 Dell
-KEEP 0.644 Dowry
-candidates 201, resolved with a real story 5, added 5, waiting for a question 592, bank size 197
+removed from bank: 5-hour energy, african black soap, air freshener, airline meal, ajax (cleaning product), alarm clock, almond joy, almond milk, aloha shirt, american eagle outfitters, amusement park, anchoring effect, antiperspirant, arm & hammer, baconator, bad breath, band-aid, bedtime procrastination, binge-watching, biotin, birthday cake, black friday (shopping), black pepper, black-eyed pea, bling-bling, blue light (unit), bombardino, bottled water, brainstorming, brand loyalty, bread and salt, break a leg, breakfast cereal, bridal shower, buckeye (candy), bud light boycott, bullet journal, butterscotch, buy now pay later, buy now, pay later, calorie, camcorder, candle, carabao energy drink, carbon footprint, cashless society, casper (film), castile soap, cd player, chain letter, cheers, cheerwine, chelation therapy, chess, chestnut, chewing gum, chop suey, christmas gift, christmas lights, christmas market, christmas music, christmas pudding, christmas stocking, cloud storage, club nintendo, coffee, coffee break, coffee roasting, cold brew coffee, cold medicine, cold pizza, colgate university, comic relief, compact disc, computer, conching, confectionery store, convection oven, cosmetics, coupon, cowboy hat, crayola, credit card fraud, credit score, cubicle, cufflink, cupping therapy, customer review, daily horoscope, dell, detoxification (alternative medicine), dickies, dim sum, diner, discord, dobble, dollar shave club, dots (candy), dowry, dragée, drakkar noir, dress code, easter bunny, electric toothbrush, electronic cigarette, email, ensogo, essential oil, extended warranty, family reunion, fanta, farm-raised salmon, farmed salmon, fast fashion, fast food, fat content of milk, fermentation in food processing, fidget spinner, fish and chips, flavoring, flower bouquet, food processing, food truck, four loko, free shipping, freeware, french tacos, fried chicken, frosty (frozen dairy dessert), frozen pizza, garter, gas duster, gas stove, gatorade, ghost, ginger ale, glasses, glucosamine, going postal, goji, grandparents' day, green tea, grits, groupon, guinness, gumbo, gyros, haggis, hair bleaching, hair conditioner, hair of the dog, halloween, halloween costume, hammock, hand washing, handfasting, handkerchief, handshake, happy hour, hasbro, haute cuisine, headphones, herbal tea, high five, himalayan salt, hisense, home automation, homeopathy, honey monster puffs, hong kong–style milk tea, hoosier cabinet, horseshoe, hot buttered rum, hot wheels, huawei, hybrid vehicle, hydrox, ice cream cone, in bocca al lupo, infant formula, influencer marketing, influenza vaccine, innocent drinks, instant coffee, instant noodles, irn-bru, jack-o'-lantern, jeans, jelly babies, jinx, jucy lucy, kale, kellogg's, ketchup, knafeh, knocking on wood, kombucha, kwanzaa, lazy susan, le male, lego, life savers, lipovitan, listerine, lite-brite, loco moco, lonkero, lotion, lottery, louis vuitton, louis' lunch, low sodium diet, low-carbohydrate diet, lutefisk, luther burger, lye, marker pen, massage, matcha, meal deal, meal kit, medbed, meditation, medium-chain triglyceride, melatonin as a medication and supplement, mentorship, mentos, milk, milo (drink), mince pie, miracle mineral supplement, mischief night, mobile phone, mooncake, mother's day, mountain dew, mountaineering, mouthwash, mrbeast burger, muesli, mug, murphy bed, naturopathy, neomycin/polymyxin b/bacitracin, nestlé, nike (mythology), noise-cancelling headphones, nos (drink), nosegay, nutcracker doll, olestra, online dating, online shopping, orange juice, organic food, outlet store, paleolithic diet, pan de muerto, panda express, paper towel, password manager, password strength, patty melt, pavlova, peanut butter, pencil, pepsi challenge, pepsi number fever, persil, personal care products, personal digital assistant, pixel, pop-tarts, post-it note, poutine, price-based selling, prime (drink), protein bar, protein supplement, puff the magic dragon, rabbit's foot, raw foodism, razor, red bull, red velvet cake, regional variations of barbecue, remote work, reuse of bottles, revlon, rickey (cocktail), right to repair, ring finger, rock candy, rubber glove, s&h green stamps, sales promotion, salt, samovar, santa claus parade, sarsaparilla (drink), satchel, sauerkraut, sazerac, schoolies week, screen time, scrub daddy, seat belt, sega genesis, self-checkout, set-top box, shampoo, shaving, shoe polish, shopping cart, singapore sling, smarties, smartphone, smartwatch, smokeless tobacco, smoothie, snack, sneeze, snow globe, soan papdi, soft drink, sony, sour patch kids, soy sauce, sparks (drink), speak & spell (toy), spilling salt, spirulina (dietary supplement), standardized test, stay-at-home dad, sting energy, strawberry shortcake, stretching, strudel, subscription box, subscription business model, sugar substitute, suit, sunscreen, supermarkets, swedish fish, tampon, tea (meal), tea bag, tennis elbow, thanksgiving dinner, the dress, the scottish play, tiki bar, time management, timeblocking, timesheet, tinsel, toilet training, tom collins, tonic water, tony the tiger, tooth fairy, toothpaste, toupée, trans fat, triskaidekaphobia, trophy, twizzlers, tylenol, usb-c, vaccines and autism, vacuum flask, vegetarianism, video on demand, videotelephony, virtual reality headset, vitamin b12, vitamin d, vitamin k, wallet, warheads (candy), water ionizer, waterbed, wearable technology, wedding, wedding cake, wedding registry, weightlifting, whole wheat bread, wienerschnitzel, wilkinson sword, wind turbine, wishbone (tv series), wood-burning stove, wowcher, wreath, ww international, yaupon tea, yoga mat
+wiki lists: 6 pages, 440 entries, 0 fresh candidate titles
+wiki categories: 14 seeds, 54 categories read, 149 fresh candidate titles
+NO-FAME Clindamycin/benzoyl peroxide (5 page views a day)
+NO-FAME Korean fighting fan (8 page views a day)
+NO-FAME Barrier cream (28 page views a day)
+NO-FAME X-Play (28 page views a day)
+NO-FAME Akupe (1 page views a day)
+NO-BELIEF Facial (the article mentions a myth or misconception 0 times)
+NO-WIKI Lockhart Tea Park
+NO-BELIEF Chifir (the article mentions a myth or misconception 0 times)
+NO-FAME Destination spa (19 page views a day)
+NO-BELIEF Low-level laser therapy (the article mentions a myth or misconception 1 times)
+NO-FAME Ahava (21 page views a day)
+NO-BELIEF Shea butter (the article mentions a myth or misconception 0 times)
+NO-WIKI Vinotherapy
+NO-WIKI Pamaypay
+NO-WIKI Maehwa-cha
+NO-FAME Pearl powder (38 page views a day)
+NO-WIKI Bai Jiguan tea
+NO-FAME Facebook Gaming (24 page views a day)
+NO-WIKI Ban Tian Yao tea
+NO-BELIEF Calamine (the article mentions a myth or misconception 0 times)
+NO-WIKI Goishicha
+NO-FAME Twitch Rivals (16 page views a day)
+NO-FAME Singkil (17 page views a day)
+NO-BELIEF The Hare with Amber Eyes (the article mentions a myth or misconception 0 times)
+NO-BELIEF Super Mario Bros. speedrunning (the article mentions a myth or misconception 0 times)
+NO-FAME Supremacy (play-by-mail game) (0 page views a day)
+NO-FAME GameTZ.com (1 page views a day)
+NO-BELIEF Galderma (the article mentions a myth or misconception 0 times)
+NO-FAME Nihon-buyō (22 page views a day)
+NO-WIKI Keratolytic
+NO-BELIEF MissingNo. (the article mentions a myth or misconception 0 times)
+NO-BELIEF List of Scott Pilgrim characters (the article mentions a myth or misconception 0 times)
+NO-BELIEF Fan dance (the article mentions a myth or misconception 0 times)
+NO-FAME Mystery Mansion (board game) (7 page views a day)
+NO-FAME Mall Madness (29 page views a day)
+NO-FAME Stop Thief (11 page views a day)
+NO-WIKI Society of Makeup Artists
+NO-BELIEF Bath salts (the article mentions a myth or misconception 0 times)
+NO-WIKI Buchaechum
+NO-WIKI Skin disinfection
+NO-BELIEF D.Va (the article mentions a myth or misconception 0 times)
+NO-WIKI Apir
+NO-BELIEF Hand fan (the article mentions a myth or misconception 0 times)
+NO-WIKI Glengettie
+NO-WIKI Aqueous cream
+NO-FAME Dark Tower (game) (36 page views a day)
+NO-FAME Quest for the Rings (7 page views a day)
+NO-WIKI Tsheringma tea
+NO-WIKI Shui Xian
+NO-BELIEF Counter-Strike surfing (the article mentions a myth or misconception 0 times)
+NO-FAME Diprobase (2 page views a day)
+NO-FAME Tapple (24 page views a day)
+NO-WIKI Turmeric tea
+NO-BELIEF Far Lands (the article mentions a myth or misconception 0 times)
+NO-FAME Uguisu no fun (8 page views a day)
+NO-BELIEF Sailor Moon (character) (the article mentions a myth or misconception 0 times)
+NO-FAME European hand fans in the 18th century (6 page views a day)
+NO-WIKI Mogwa-cha
+NO-FAME Natural skin care (8 page views a day)
+NO-BELIEF Beauty trends among American conservatives (the article mentions a myth or misconception 0 times)
+NO-FAME Aburatorigami (4 page views a day)
+NO-FAME Oil cleansing method (8 page views a day)
+NO-BELIEF Corrupted Blood incident (the article mentions a myth or misconception 1 times)
+NO-BELIEF Kumadori (the article mentions a myth or misconception 0 times)
+NO-BELIEF Operation (game) (the article mentions a myth or misconception 0 times)
+NO-FAME IEZA Framework (2 page views a day)
+NO-BELIEF Exfoliation (cosmetology) (the article mentions a myth or misconception 1 times)
+NO-FAME Counter-Strike coaching bug scandal (19 page views a day)
+NO-FAME Star Fox Grand Prix (16 page views a day)
+NO-WIKI Capitol School of Hairstyling & Esthetics
+NO-FAME Elegg (52 page views a day)
+NO-FAME Cariñosa (23 page views a day)
+NO-BELIEF Friendster (the article mentions a myth or misconception 0 times)
+NO-WIKI Huoshan Huangya tea
+NO-TOPIC Helena Rubinstein (a person)
+NO-FAME Twitch Sings (9 page views a day)
+NO-FAME Gaming Historian (12 page views a day)
+NO-FAME The Nier: Automata Church (10 page views a day)
+NO-FAME Periorbital puffiness (59 page views a day)
+NO-WIKI Empire Tea Bureau
+NO-WIKI Jin Suo Chi tea
+NO-BELIEF List of Scott Pilgrim characters (the article mentions a myth or misconception 0 times)
+NO-BELIEF Futaba Sakura (the article mentions a myth or misconception 0 times)
+NO-FAME Trailblazer (Honkai: Star Rail) (58 page views a day)
+NO-FAME Loopin' Louie (21 page views a day)
+NO-FAME Silver Wolf (Honkai: Star Rail) (37 page views a day)
+NO-FAME Otjize (42 page views a day)
+NO-FAME Dungeons & Dragons Computer Labyrinth Game (5 page views a day)
+NO-FAME Secret Writer's Society (4 page views a day)
+NO-FAME Clarisonic (17 page views a day)
+NO-FAME Abebe (fan) (0 page views a day)
+NO-FAME Makeup Is Not (Just) Magic (3 page views a day)
+NO-BELIEF TwitchCon (the article mentions a myth or misconception 0 times)
+NO-FAME Make-Up Artists & Hair Stylists Guild (13 page views a day)
+NO-FAME Uchiwa-e (5 page views a day)
+NO-FAME Beauty.AI (2 page views a day)
+NO-WIKI Cucumber juice
+NO-BELIEF Angry Video Game Nerd (the article mentions a myth or misconception 0 times)
+NO-WIKI Zealong
+NO-FAME Fan Museum (3 page views a day)
+NO-FAME D.Mon (32 page views a day)
+NO-BELIEF Gunbai (the article mentions a myth or misconception 0 times)
+NO-FAME Dermabrasion (37 page views a day)
+NO-FAME Proxy (Zenless Zone Zero) (41 page views a day)
+NO-FAME Harisen (30 page views a day)
+NO-WIKI Bushnell's Law
+NO-FAME Dead Sea salt (19 page views a day)
+NO-BELIEF Asuna (Sword Art Online) (the article mentions a myth or misconception 0 times)
+NO-BELIEF Justin.tv (the article mentions a myth or misconception 1 times)
+NO-FAME Fraxel (11 page views a day)
+NO-FAME Teekampagne (2 page views a day)
+NO-WIKI Abaniko
+NO-WIKI Calmurid
+NO-BELIEF Kirito (Sword Art Online) (the article mentions a myth or misconception 1 times)
+NO-WIKI Brown rice green tea
+NO-FAME Airbrush makeup (8 page views a day)
+NO-WIKI Sea Witch (1848 barque)
+NO-WIKI Aracha
+NO-BELIEF Finn the Human (the article mentions a myth or misconception 0 times)
+NO-FAME GameCODA (1 page views a day)
+NO-TOPIC Angry Video Game Nerd: The Movie (page is not a brand, product or belief)
+NO-FAME Chemical peel (24 page views a day)
+NO-FAME Grand Treatise on Tea (2 page views a day)
+NO-FAME Collagen induction therapy (47 page views a day)
+NO-FAME Minus World (40 page views a day)
+NO-FAME Madura Tea Estates (3 page views a day)
+NO-BELIEF Skin care (the article mentions a myth or misconception 0 times)
+NO-FAME Flabellum (19 page views a day)
+NO-BELIEF Crunchyroll (the article mentions a myth or misconception 0 times)
+NO-WIKI Church fan
+NO-FAME Chiaki Nanami (59 page views a day)
+NO-WIKI Beauty Bakerie
+NO-WIKI Si Da Ming Cong tea
+NO-FAME Liquid bandage (34 page views a day)
+NO-WIKI Audiere
+NO-FAME Wagoners' gloves (1 page views a day)
+SKIP-DUP-CANON Cosmetics
+NO-WIKI Hand Fan Museum
+NO-BELIEF Gamer's Guide to Pretty Much Everything (the article mentions a myth or misconception 0 times)
+NO-BELIEF Pimple (the article mentions a myth or misconception 0 times)
+NO-BELIEF Makeup of Donald Trump (the article mentions a myth or misconception 1 times)
+PENDING 0.497 Netsuke
+PENDING 0.561 Super Mario 64
+PENDING 0.632 Tessenjutsu
+PENDING 0.690 Princess Iron Fan
+PENDING 0.544 List of Undertale and Deltarune characters
+PENDING 0.548 Ermac
+PENDING 0.573 Glossary of video game terms
+DROP 0.897 Japanese war fan (new candidate)
+candidates 149, resolved with a real story 8, added 0, waiting for a question 599, bank size 80
