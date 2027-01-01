@@ -1,16 +1,16 @@
-KEEP 0.545 Puff, the Magic Dragon ~ Pop Rocks
-KEEP 0.498 Boston Tea Party ~ Tea bag
+KEEP 0.532 Fortune-telling ~ Brainstorming
+KEEP 0.484 Illuminati ~ Absinthe
+DROP 0.666 Puff, the Magic Dragon ~ the Magic Dragon
+KEEP 0.479 Bigfoot ~ Piggly Wiggly
+KEEP 0.542 Mongolian death worm ~ the Magic Dragon
+KEEP 0.558 Nostradamus ~ Michelin Guide
 KEEP 0.550 Jumping the broom ~ Piggly Wiggly
 KEEP 0.524 Atlantis ~ Monopoly (game)
+KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
 KEEP 0.595 Sleep ~ Breakfast importance
-KEEP 0.552 Tongue map ~ Green tea
-DROP 0.654 Crop circle ~ Corn flakes
-KEEP 0.558 Nostradamus ~ Michelin Guide
-KEEP 0.481 Roswell incident ~ Year 2000 problem
-KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
-KEEP 0.490 John Titor ~ Pedometer
-KEEP 0.484 Illuminati ~ Absinthe
-KEEP 0.524 Goldfish ~ Bottled water
-KEEP 0.487 Christ myth theory ~ Santa Claus
-KEEP 0.488 Shakespeare authorship question ~ Consumerism
+KEEP 0.469 Black cat ~ Piggly Wiggly
+KEEP 0.490 Philadelphia Experiment ~ Cocktail party effect
+KEEP 0.526 Runic magic ~ the Magic Dragon
+KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
+KEEP 0.529 Trojan Horse ~ Red Bull
 kept 14 of 15 (limit 3, threshold 0.62)
