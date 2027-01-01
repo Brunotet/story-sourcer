@@ -1,16 +1,16 @@
-KEEP 0.569 Morgellons ~ Deodorant
-KEEP 0.505 Year 2000 problem ~ Santa Claus
-KEEP 0.558 Chupacabra ~ Easter Bunny
-DROP 0.641 Bull ~ Red Bull
-KEEP 0.604 Hawthorne effect ~ Cocktail party effect
-KEEP 0.555 Pizza Margherita ~ Microwave oven
-DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.545 Puff, the Magic Dragon ~ Pop Rocks
+KEEP 0.498 Boston Tea Party ~ Tea bag
+KEEP 0.550 Jumping the broom ~ Piggly Wiggly
+KEEP 0.524 Atlantis ~ Monopoly (game)
 KEEP 0.595 Sleep ~ Breakfast importance
-KEEP 0.536 Polybius (urban legend) ~ Monopoly (game)
-KEEP 0.526 Learning styles ~ Brainstorming
-KEEP 0.520 Blue moon ~ Daylight saving time
-KEEP 0.557 Friday the 13th ~ Daylight saving time
-DROP 0.656 Christmas tree ~ Christmas lights
-KEEP 0.532 Fortune-telling ~ Brainstorming
-KEEP 0.459 Moon landing conspiracy theories ~ Brainstorming
-kept 12 of 15 (limit 3, threshold 0.62)
+KEEP 0.552 Tongue map ~ Green tea
+DROP 0.654 Crop circle ~ Corn flakes
+KEEP 0.558 Nostradamus ~ Michelin Guide
+KEEP 0.481 Roswell incident ~ Year 2000 problem
+KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
+KEEP 0.490 John Titor ~ Pedometer
+KEEP 0.484 Illuminati ~ Absinthe
+KEEP 0.524 Goldfish ~ Bottled water
+KEEP 0.487 Christ myth theory ~ Santa Claus
+KEEP 0.488 Shakespeare authorship question ~ Consumerism
+kept 14 of 15 (limit 3, threshold 0.62)
