@@ -1,16 +1,16 @@
-KEEP 0.459 Moon landing conspiracy theories ~ Brainstorming
-KEEP 0.532 Dunning–Kruger effect ~ Cocktail party effect
+KEEP 0.524 Goldfish ~ Bottled water
 KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
-KEEP 0.552 Tongue map ~ Green tea
-KEEP 0.555 Pizza Margherita ~ Microwave oven
-KEEP 0.479 Bigfoot ~ Piggly Wiggly
-DROP 0.654 Crop circle ~ Corn flakes
-KEEP 0.469 Bermuda Triangle ~ Cinco de Mayo
-KEEP 0.585 Subliminal stimuli ~ Cocktail party effect
-KEEP 0.498 Software bug ~ Break (work)
-KEEP 0.579 Loch Ness Monster ~ Tooth fairy
-DROP 0.810 Breakfast ~ Breakfast importance
+KEEP 0.558 Nostradamus ~ Michelin Guide
+KEEP 0.484 Horned helmet ~ Dress code
+KEEP 0.550 Jumping the broom ~ Piggly Wiggly
+KEEP 0.553 Gendered associations of pink and blue ~ Dress code
+KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
+KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
+KEEP 0.505 Year 2000 problem ~ Santa Claus
+KEEP 0.526 Learning styles ~ Brainstorming
+KEEP 0.569 Fortune cookie ~ Breakfast importance
 KEEP 0.610 Happy Birthday to You ~ Valentine's Day
-KEEP 0.514 Pholcidae ~ Absinthe
-KEEP 0.525 Ouija ~ Deodorant
-kept 13 of 15 (limit 3, threshold 0.62)
+KEEP 0.580 420 (cannabis culture) ~ Dress code
+KEEP 0.545 Tulip mania ~ Absinthe
+DROP 0.628 Vitamin C ~ Orange juice
+kept 14 of 15 (limit 3, threshold 0.62)
