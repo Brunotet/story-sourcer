@@ -1,16 +1,16 @@
-KEEP 0.524 Goldfish ~ Bottled water
-KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
-KEEP 0.558 Nostradamus ~ Michelin Guide
-KEEP 0.484 Horned helmet ~ Dress code
-KEEP 0.550 Jumping the broom ~ Piggly Wiggly
-KEEP 0.553 Gendered associations of pink and blue ~ Dress code
-KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
-KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
-KEEP 0.505 Year 2000 problem ~ Santa Claus
-KEEP 0.526 Learning styles ~ Brainstorming
-KEEP 0.569 Fortune cookie ~ Breakfast importance
 KEEP 0.610 Happy Birthday to You ~ Valentine's Day
-KEEP 0.580 420 (cannabis culture) ~ Dress code
-KEEP 0.545 Tulip mania ~ Absinthe
+KEEP 0.469 Black cat ~ Piggly Wiggly
+KEEP 0.565 Pop Rocks ~ Diet soda
+KEEP 0.505 Year 2000 problem ~ Santa Claus
+KEEP 0.595 Sleep ~ Breakfast importance
 DROP 0.628 Vitamin C ~ Orange juice
+KEEP 0.585 Twinkie ~ Gelatin desserts
+KEEP 0.528 Ring a Ring o' Roses ~ Piggly Wiggly
+KEEP 0.579 QWERTY ~ Tea bag
+KEEP 0.473 Lady Godiva ~ Mother's Day
+KEEP 0.475 Fan death ~ Red Bull
+KEEP 0.481 Paul is dead ~ 10
+KEEP 0.564 Poisoned candy myths ~ Corn flakes
+KEEP 0.549 Planned obsolescence ~ Brainstorming
+KEEP 0.513 Puff, the Magic Dragon ~ Tooth fairy
 kept 14 of 15 (limit 3, threshold 0.62)
