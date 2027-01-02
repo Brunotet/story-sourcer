@@ -1,16 +1,16 @@
-KEEP 0.510 Software bug ~ Break (work)
-KEEP 0.550 Jumping the broom ~ Piggly Wiggly
-KEEP 0.552 Tongue map ~ Green tea
-KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
-KEEP 0.486 Thomas Crapper ~ Easter Bunny
-KEEP 0.509 Napoleon complex ~ Santa Claus
-KEEP 0.519 Coriolis force ~ Puff
+KEEP 0.557 Friday the 13th ~ Daylight saving time
+KEEP 0.555 Pizza Margherita ~ Microwave oven
+KEEP 0.586 Pasta ~ Carrot
+KEEP 0.564 Poisoned candy myths ~ Corn flakes
+KEEP 0.579 Loch Ness Monster ~ Tooth fairy
+KEEP 0.537 Piranha ~ Spinach
+KEEP 0.506 Precognition ~ Cocktail party effect
+KEEP 0.569 Fortune cookie ~ Breakfast importance
+KEEP 0.490 John Titor ~ Pedometer
+KEEP 0.442 Roswell incident ~ Cinco de Mayo
+KEEP 0.430 Salem witch trials ~ Monopoly (game)
 KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
-KEEP 0.604 Hawthorne effect ~ Cocktail party effect
-KEEP 0.558 Nostradamus ~ Michelin Guide
-KEEP 0.529 Trojan Horse ~ Red Bull
-KEEP 0.473 Lady Godiva ~ Mother's Day
-KEEP 0.475 Fan death ~ Red Bull
-KEEP 0.586 Let them eat cake ~ Breakfast importance
-KEEP 0.558 Chupacabra ~ Easter Bunny
+KEEP 0.545 Tulip mania ~ Absinthe
+KEEP 0.503 Eridu Genesis ~ Absinthe
+KEEP 0.507 Perchta ~ Absinthe
 kept 15 of 15 (limit 3, threshold 0.62)
