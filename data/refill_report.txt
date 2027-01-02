@@ -1,138 +1,41 @@
-removed from bank: 5-hour energy, adobe acrobat, african black soap, air freshener, airbnb, airline meal, airstream, ajax (cleaning product), alarm clock, almond joy, almond milk, aloha shirt, american eagle outfitters, american express, amusement park, anchoring effect, antiperspirant, apple watch, arm & hammer, asana, baconator, bad breath, band-aid, bayer, bedtime procrastination, binge-watching, biotin, birchbox, birkenstock, birthday cake, black friday (shopping), black pepper, black-eyed pea, bling-bling, blue light (unit), blue ribbon, boeing 707, bombardino, bottled water, brainstorming, brand loyalty, bread and salt, break a leg, breakfast cereal, bridal shower, buckeye (candy), bud light boycott, bullet journal, burt's bees, butterscotch, buy now pay later, buy now, pay later, calorie, calvin klein, camcorder, campbell's soup cans, candle, capital one, carabao energy drink, carbon footprint, cartier, cartier (brand), cashless society, casper (film), castile soap, cd player, chain letter, chanel no. 5, cheers, cheerwine, chelation therapy, chess, chestnut, chewing gum, chobani, chop suey, christmas gift, christmas lights, christmas market, christmas music, christmas pudding, christmas stocking, cloud storage, club nintendo, coffee, coffee break, coffee roasting, cold brew coffee, cold medicine, cold pizza, colgate university, comic relief, compact disc, computer, conching, confectionery store, convection oven, cosmetics, coupon, cowboy hat, crayola, credit card fraud, credit score, cubicle, cufflink, cupping therapy, customer review, daily horoscope, de beers, dell, detoxification (alternative medicine), dickies, dim sum, diner, discord, dobble, dollar shave club, dots (candy), dowry, dragée, drakkar noir, dress code, duolingo, durex, dyson (company), easter bunny, electric toothbrush, electronic cigarette, email, ensogo, essential oil, extended warranty, fair credit reporting act, family reunion, fanta, farm-raised salmon, farmed salmon, fast fashion, fast food, fat content of milk, fermentation in food processing, fidget spinner, fish and chips, flavoring, flower bouquet, food processing, food truck, four loko, free shipping, freeware, french tacos, fried chicken, frosty (frozen dairy dessert), frozen pizza, garter, gas duster, gas stove, gatorade, ghost, gillette, ginger ale, github, glasses, glossier, glucosamine, gmail, going postal, goji, got milk?, grammarly, grandparents' day, green tea, grits, groupon, guinness, gumbo, gyros, haggis, hair bleaching, hair conditioner, hair of the dog, hallmark cards, halloween, halloween costume, hammock, hand washing, handfasting, handkerchief, handshake, happy hour, hasbro, haute cuisine, headphones, henry ford, herbal tea, high five, himalayan salt, hisense, home automation, homeopathy, honey monster puffs, hong kong–style milk tea, hoosier cabinet, horseshoe, hot buttered rum, hot wheels, huawei, huy fong foods, hybrid vehicle, hydrox, ice cream cone, ikea, in bocca al lupo, infant formula, influencer marketing, influenza vaccine, innocent drinks, instant coffee, instant noodles, irn-bru, jack-o'-lantern, jeans, jelly babies, jinx, johnson & johnson, jucy lucy, kale, kellogg's, ketchup, knafeh, knocking on wood, kombucha, kwanzaa, lazy susan, le male, lego, life savers, linkedin, lipovitan, listerine, lite-brite, loco moco, lonkero, lotion, lottery, louis vuitton, louis' lunch, low sodium diet, low-carbohydrate diet, loyalty program, lululemon, lutefisk, luther burger, lye, lysol, macy's, marker pen, marlboro man, massage, matcha, mcdonald's, meal deal, meal kit, medbed, meditation, medium-chain triglyceride, melatonin as a medication and supplement, mentorship, mentos, michelin guide, mickey mouse, miele, milk, milo (drink), mince pie, miracle mineral supplement, mischief night, mobile phone, moleskine, mona lisa, mooncake, mother's day, mountain dew, mountaineering, mouthwash, mrbeast burger, muesli, mug, murphy bed, naturopathy, neomycin/polymyxin b/bacitracin, nespresso, nestlé, new coke, nielsen media research, nike (mythology), noise-cancelling headphones, nos (drink), nosegay, nutcracker doll, odorono, oled, olestra, online dating, online shopping, orange juice, organic food, outlet store, paleolithic diet, pan de muerto, panda express, paper towel, password manager, password strength, patagonia, patty melt, pavlova, paypal, peanut butter, pencil, pepsi challenge, pepsi number fever, pepsodent, performance appraisal, persil, personal care products, personal digital assistant, phoebus cartel, piggly wiggly, pixel, pop-tarts, post-it note, poutine, price-based selling, prime (drink), private label, protein bar, protein supplement, puff the magic dragon, rabbit's foot, raw foodism, razor, red bull, red velvet cake, regional variations of barbecue, remote work, reuse of bottles, revlon, rickey (cocktail), right to repair, ring finger, rock candy, rubber glove, s&h green stamps, sales promotion, salt, samovar, santa claus parade, sarsaparilla (drink), satchel, sauerkraut, sazerac, schoolies week, screen time, scrub daddy, seat belt, sega genesis, self-checkout, set-top box, shampoo, shaving, shoe polish, shopping cart, singapore sling, sleep number, smarties, smartphone, smartwatch, smokeless tobacco, smoothie, snack, sneeze, snow globe, soan papdi, soft drink, sony, sour patch kids, soy sauce, sparks (drink), speak & spell (toy), special edition, spilling salt, spirulina (dietary supplement), standardized test, stay-at-home dad, sting energy, strawberry shortcake, stretching, strudel, subscription box, subscription business model, sugar substitute, suit, sunscreen, supermarkets, swarovski, swedish fish, tampon, tea (meal), tea bag, tennis elbow, tesla cybertruck, thanksgiving dinner, the beatles, the dress, the north face, the scottish play, tiffany & co., tiki bar, time management, timeblocking, timesheet, tinsel, toilet training, tom collins, tonic water, tony the tiger, tooth fairy, toothpaste, toupée, toyota production system, trans fat, trello, triskaidekaphobia, trophy, tupperware, twizzlers, tylenol, uber, ugg (brand), usb flash drive, usb-c, vaccines and autism, vacuum flask, vans, vegetarianism, vicks vaporub, video on demand, videotelephony, virtual reality headset, vitamin b12, vitamin d, vitamin k, wallet, warheads (candy), water ionizer, waterbed, wearable technology, wedding, wedding cake, wedding registry, weightlifting, wells fargo, whiteboard, whole wheat bread, wienerschnitzel, wilkinson sword, wind turbine, wishbone (tv series), wood-burning stove, wowcher, wreath, ww international, yaupon tea, yoga mat, youtube, zoom (software)
-NO-BELIEF Peter principle (the article mentions a myth or misconception 1 times)
-NO-WIKI Einstein's hair
-NO-WIKI Vikings' horned helmets
-SKIP-DUP-TITLE Napoleon complex
-NO-WIKI Great Wall visibility
-NO-WIKI Marie Antoinette cake
-NO-WIKI Newton apple
-NO-BELIEF Edison light bulb (the article mentions a myth or misconception 0 times)
-NO-WIKI Archimedes Eureka
-SKIP-DUP-TITLE Bermuda Triangle
-NO-TOPIC Mona Lisa Smile (page is not a brand, product or belief)
-NO-WIKI Cleopatra aspic
-NO-WIKI Galileo heliocentrism trial
-NO-WIKI Babel tower languages
-NO-WIKI Pharaoh curses
-NO-WIKI Sphinx riddles
-NO-WIKI Magellan's mutiny
-NO-BELIEF Philosopher's stone (the article mentions a myth or misconception 1 times)
-NO-WIKI Atlantis sinking
-NO-WIKI Sisyphus punishment
-NO-WIKI John Henry myth
-NO-STORY Lateralization of brain function (0 markers)
-NO-FAME Blood type diet (27 page views a day)
-SKIP-DUP-CANON Detoxification (alternative medicine)
-NO-BELIEF Joint cracking (the article mentions a myth or misconception 1 times)
-NO-FAME Water extraction (10 page views a day)
-NO-BELIEF Greying of hair (the article mentions a myth or misconception 0 times)
-NO-WIKI Cold shower
-NO-BELIEF Cold-stimulus headache (the article mentions a myth or misconception 1 times)
-NO-WIKI Cold water burns calories
-SKIP-DUP-TITLE Tongue map
-NO-WIKI Left-handedness advantage
-NO-BELIEF Human sex pheromones (the article mentions a myth or misconception 1 times)
-NO-WIKI Detox foot bath
-NO-WIKI Eye contact honesty
-NO-FAME Cold Hands, Warm Heart (18 page views a day)
-NO-WIKI Nasal breathing benefits
-NO-WIKI Morning coffee boost metabolism
-NO-WIKI Midnight snack slows metabolism
-NO-WIKI Milk builds strong bones
-NO-WIKI Sitting is the new smoking
-NO-WIKI Stress causes ulcers
-NO-WIKI Heartbreak causes heart attack
-NO-WIKI Cold weather causes colds
-NO-WIKI Spicy food raises body temperature
-NO-WIKI Chewing gum aids concentration
-NO-WIKI Reading in dim light harms eyes
-NO-WIKI Humans have a dominant hand
-NO-WIKI Hair grows faster in summer
-NO-WIKI Yawning spreads contagiously
-NO-WIKI Craving sugar means low blood sugar
-NO-FAME Blood moon prophecy (48 page views a day)
-NO-BELIEF Dyatlov Pass incident (the article mentions a myth or misconception 1 times)
-NO-BELIEF Pyramid power (the article mentions a myth or misconception 1 times)
-NO-WIKI Cursed tomb of Tutankhamun
-NO-WIKI Sphinx eroding mystery
-NO-STORY False memory (0 markers)
-SKIP-DUP-CANON Moon landing conspiracy theories
-NO-WIKI Atlantis legend
-NO-WIKI Chemtrails conspiracy
-NO-WIKI Mothman sightings
-NO-WIKI Tunguska event mystery
-NO-WIKI Baba Yaga legend
-NO-WIKI Stonehenge alien theory
-NO-TOPIC The Lost City of Z (film) (page is not a brand, product or belief)
-NO-WIKI The Nazca Lines purpose
-NO-WIKI Machu Picchu purpose
-NO-WIKI Pythagorean theorem origin
-NO-WIKI Basilisk myth
-NO-WIKI Mandrake scream
-NO-WIKI Alchemical gold
-NO-WIKI Sphinx riddle
-NO-WIKI Viking berserkers
-NO-WIKI Knightly chivalry
-NO-WIKI Roman crucifixion victims
-NO-BELIEF Women in ancient Sparta (the article mentions a myth or misconception 0 times)
-NO-WIKI Catherine de' Medici poison
-NO-WIKI Elizabeth I virginity
-NO-WIKI Mysterious Mary Celeste
-NO-WIKI Mummified plague victims
-NO-WIKI Genghis Khan burial
-NO-WIKI Sarcophagus curse
-NO-WIKI Mysterious Green Children of Woolpit
-NO-WIKI Mona Lisa theft plot
-NO-WIKI St. Nicholas gift-giving
-NO-WIKI The Trojan horse truth
-NO-WIKI The Black Death origin
-NO-WIKI The Alamo last stand myth
-NO-WIKI The Pied Piper legend
-KEEP 0.631 Philadelphia Experiment
-KEEP 0.664 27 Club
-KEEP 0.608 Vanishing hitchhiker
-KEEP 0.621 Hanako-san
-KEEP 0.654 Psychic detective
-KEEP 0.556 Illuminati
-KEEP 0.570 COVID-19 lab leak theory
-KEEP 0.692 Flying Dutchman
-KEEP 0.614 Morgellons
-KEEP 0.584 Staff of Moses
-KEEP 0.631 Curse of Tippecanoe
-KEEP 0.643 Vagina dentata
-KEEP 0.622 Mongolian death worm
-KEEP 0.613 Honey Island Swamp monster
-DROP 0.710 Witch-cult hypothesis (history/bank)
-KEEP 0.688 Runic magic
-KEEP 0.668 Precognition
-KEEP 0.686 Fortune-telling
-KEEP 0.658 Island of the Dolls
-KEEP 0.619 Wicker man
-KEEP 0.609 Nazi gold train
-KEEP 0.626 Hindu astrology
-KEEP 0.605 John Titor
-KEEP 0.634 Remote viewing
-KEEP 0.600 Boston Tea Party
-KEEP 0.659 Phantom time conspiracy theory
-KEEP 0.601 Sexuality and marital status of Jesus
-KEEP 0.642 Polybius (urban legend)
-KEEP 0.698 Christ myth theory
-KEEP 0.685 Die Glocke (conspiracy theory)
-KEEP 0.669 Lampshades made from human skin
-KEEP 0.644 Saint Nicholas
-KEEP 0.592 Midas
-KEEP 0.612 Shakespeare authorship question
-KEEP 0.643 Trojan Horse
-KEEP 0.599 Davy Jones's locker
-KEEP 0.650 List of common misconceptions about science, technology, and mathematics
-DROP 0.742 Hollow Earth (history/bank)
-DROP 0.721 Jersey Devil (new candidate)
-DROP 0.988 Vanishing hitchhiker (new candidate)
-KEEP 0.650 Chupacabra
-KEEP 0.605 Atlantis
-KEEP 0.568 Basilica of Saint-Denis
-KEEP 0.597 Vestal Virgin
-KEEP 0.640 Wandering Jew
-DROP 0.984 Flying Dutchman (new candidate)
-KEEP 0.698 Curse of the pharaohs
-candidates 136, resolved with a real story 47, added 42, waiting for a question 566, bank size 122
+removed from bank: 5-hour energy, african black soap, air freshener, airline meal, ajax (cleaning product), alarm clock, almond joy, almond milk, aloha shirt, american eagle outfitters, amusement park, anchoring effect, antiperspirant, arm & hammer, baconator, bad breath, band-aid, bedtime procrastination, binge-watching, biotin, birthday cake, black friday (shopping), black pepper, black-eyed pea, bling-bling, blue light (unit), bombardino, bottled water, brainstorming, brand loyalty, bread and salt, break a leg, breakfast cereal, bridal shower, buckeye (candy), bud light boycott, bullet journal, butterscotch, buy now pay later, buy now, pay later, calorie, camcorder, candle, carabao energy drink, carbon footprint, cashless society, casper (film), castile soap, cd player, chain letter, cheers, cheerwine, chelation therapy, chess, chestnut, chewing gum, chop suey, christmas gift, christmas lights, christmas market, christmas music, christmas pudding, christmas stocking, cloud storage, club nintendo, coffee, coffee break, coffee roasting, cold brew coffee, cold medicine, cold pizza, colgate university, comic relief, compact disc, computer, conching, confectionery store, convection oven, cosmetics, coupon, cowboy hat, crayola, credit card fraud, credit score, cubicle, cufflink, cupping therapy, customer review, daily horoscope, dell, detoxification (alternative medicine), dickies, dim sum, diner, discord, dobble, dollar shave club, dots (candy), dowry, dragée, drakkar noir, dress code, easter bunny, electric toothbrush, electronic cigarette, email, ensogo, essential oil, extended warranty, family reunion, fanta, farm-raised salmon, farmed salmon, fast fashion, fast food, fat content of milk, fermentation in food processing, fidget spinner, fish and chips, flavoring, flower bouquet, food processing, food truck, four loko, free shipping, freeware, french tacos, fried chicken, frosty (frozen dairy dessert), frozen pizza, garter, gas duster, gas stove, gatorade, ghost, ginger ale, glasses, glucosamine, going postal, goji, grandparents' day, green tea, grits, groupon, guinness, gumbo, gyros, haggis, hair bleaching, hair conditioner, hair of the dog, halloween, halloween costume, hammock, hand washing, handfasting, handkerchief, handshake, happy hour, hasbro, haute cuisine, headphones, herbal tea, high five, himalayan salt, hisense, home automation, homeopathy, honey island swamp monster, honey monster puffs, hong kong–style milk tea, hoosier cabinet, horseshoe, hot buttered rum, hot wheels, huawei, hybrid vehicle, hydrox, ice cream cone, in bocca al lupo, infant formula, influencer marketing, influenza vaccine, innocent drinks, instant coffee, instant noodles, irn-bru, jack-o'-lantern, jeans, jelly babies, jinx, jucy lucy, kale, kellogg's, ketchup, knafeh, knocking on wood, kombucha, kwanzaa, lazy susan, le male, lego, life savers, lipovitan, listerine, lite-brite, loco moco, lonkero, lotion, lottery, louis vuitton, louis' lunch, low sodium diet, low-carbohydrate diet, lutefisk, luther burger, lye, marker pen, massage, matcha, meal deal, meal kit, medbed, meditation, medium-chain triglyceride, melatonin as a medication and supplement, mentorship, mentos, milk, milo (drink), mince pie, miracle mineral supplement, mischief night, mobile phone, mooncake, mother's day, mountain dew, mountaineering, mouthwash, mrbeast burger, muesli, mug, murphy bed, naturopathy, neomycin/polymyxin b/bacitracin, nestlé, nike (mythology), noise-cancelling headphones, nos (drink), nosegay, nutcracker doll, olestra, online dating, online shopping, orange juice, organic food, outlet store, paleolithic diet, pan de muerto, panda express, paper towel, password manager, password strength, patty melt, pavlova, peanut butter, pencil, pepsi challenge, pepsi number fever, persil, personal care products, personal digital assistant, pixel, pop-tarts, post-it note, poutine, price-based selling, prime (drink), protein bar, protein supplement, puff the magic dragon, rabbit's foot, raw foodism, razor, red bull, red velvet cake, regional variations of barbecue, remote work, reuse of bottles, revlon, rickey (cocktail), right to repair, ring finger, rock candy, rubber glove, s&h green stamps, sales promotion, salt, samovar, santa claus parade, sarsaparilla (drink), satchel, sauerkraut, sazerac, schoolies week, screen time, scrub daddy, seat belt, sega genesis, self-checkout, set-top box, shampoo, shaving, shoe polish, shopping cart, singapore sling, smarties, smartphone, smartwatch, smokeless tobacco, smoothie, snack, sneeze, snow globe, soan papdi, soft drink, sony, sour patch kids, soy sauce, sparks (drink), speak & spell (toy), spilling salt, spirulina (dietary supplement), standardized test, stay-at-home dad, sting energy, strawberry shortcake, stretching, strudel, subscription box, subscription business model, sugar substitute, suit, sunscreen, supermarkets, swedish fish, tampon, tea (meal), tea bag, tennis elbow, thanksgiving dinner, the dress, the scottish play, tiki bar, time management, timeblocking, timesheet, tinsel, toilet training, tom collins, tonic water, tony the tiger, tooth fairy, toothpaste, toupée, trans fat, triskaidekaphobia, trophy, twizzlers, tylenol, usb-c, vaccines and autism, vacuum flask, vegetarianism, video on demand, videotelephony, virtual reality headset, vitamin b12, vitamin d, vitamin k, wallet, warheads (candy), water ionizer, waterbed, wearable technology, wedding, wedding cake, wedding registry, weightlifting, whole wheat bread, wienerschnitzel, wilkinson sword, wind turbine, wishbone (tv series), wood-burning stove, wowcher, wreath, ww international, yaupon tea, year 2000 problem, yoga mat
+wiki lists: 6 pages, 440 entries, 0 fresh candidate titles
+wiki categories: 14 seeds, 65 categories read, 37 fresh candidate titles
+NO-FAME The Feminists (3 page views a day)
+NO-BELIEF Celibacy (the article mentions a myth or misconception 0 times)
+NO-FAME Scott Paper Company (49 page views a day)
+NO-WIKI Ctistae
+NO-FAME Always (brand) (20 page views a day)
+NO-FAME Artificial hymen (55 page views a day)
+NO-BELIEF Toilet paper (the article mentions a myth or misconception 0 times)
+NO-FAME Cottonelle (14 page views a day)
+NO-FAME Side B Christians (18 page views a day)
+NO-FAME Who Gives A Crap (21 page views a day)
+NO-FAME Joseph Gayetty (25 page views a day)
+NO-BELIEF Toilet paper orientation (the article mentions a myth or misconception 0 times)
+NO-WIKI Sodium ascorbate
+NO-FAME Andrex (21 page views a day)
+NO-FAME Born-again virgin (43 page views a day)
+NO-FAME Obesity and the environment (6 page views a day)
+NO-TOPIC Harold V. Froehlich (a person)
+NO-FAME Hotel toilet paper folding (15 page views a day)
+NO-FAME Handle-o-Meter (1 page views a day)
+NO-BELIEF Brahmacharya (the article mentions a myth or misconception 0 times)
+NO-FAME Okinawa diet (37 page views a day)
+NO-FAME Wet wipe (58 page views a day)
+SKIP-DUP-TITLE Incel
+NO-WIKI Madison Museum of Bathroom Tissue
+NO-FAME Cell 16 (18 page views a day)
+NO-FAME Ephrata Cloister (35 page views a day)
+NO-FAME Toilet papering (38 page views a day)
+NO-FAME Celibacy syndrome (16 page views a day)
+NO-BELIEF Chemistry of ascorbic acid (the article mentions a myth or misconception 0 times)
+NO-FAME Burusho cuisine (6 page views a day)
+NO-BELIEF Toilet paper (the article mentions a myth or misconception 0 times)
+PENDING 0.584 Incel
+PENDING 0.559 New religious movement
+PENDING 0.670 Sexual abstinence
+PENDING 0.604 Controversial Reddit communities
+DROP 1.000 Controversial Reddit communities (new candidate)
+DROP 1.000 Controversial Reddit communities (new candidate)
+candidates 37, resolved with a real story 6, added 0, waiting for a question 570, bank size 120
