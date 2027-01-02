@@ -1,16 +1,16 @@
-KEEP 0.532 Fortune-telling ~ Brainstorming
-KEEP 0.484 Illuminati ~ Absinthe
-DROP 0.666 Puff, the Magic Dragon ~ the Magic Dragon
-KEEP 0.479 Bigfoot ~ Piggly Wiggly
-KEEP 0.542 Mongolian death worm ~ the Magic Dragon
-KEEP 0.558 Nostradamus ~ Michelin Guide
+KEEP 0.510 Software bug ~ Break (work)
 KEEP 0.550 Jumping the broom ~ Piggly Wiggly
-KEEP 0.524 Atlantis ~ Monopoly (game)
+KEEP 0.552 Tongue map ~ Green tea
+KEEP 0.580 Ten-percent-of-the-brain myth ~ 10
+KEEP 0.486 Thomas Crapper ~ Easter Bunny
+KEEP 0.509 Napoleon complex ~ Santa Claus
+KEEP 0.519 Coriolis force ~ Puff
 KEEP 0.541 Myers–Briggs Type Indicator ~ Pepsodent
-KEEP 0.595 Sleep ~ Breakfast importance
-KEEP 0.469 Black cat ~ Piggly Wiggly
-KEEP 0.490 Philadelphia Experiment ~ Cocktail party effect
-KEEP 0.526 Runic magic ~ the Magic Dragon
-KEEP 0.541 Spaghetti-tree hoax ~ Plastic wrap
+KEEP 0.604 Hawthorne effect ~ Cocktail party effect
+KEEP 0.558 Nostradamus ~ Michelin Guide
 KEEP 0.529 Trojan Horse ~ Red Bull
-kept 14 of 15 (limit 3, threshold 0.62)
+KEEP 0.473 Lady Godiva ~ Mother's Day
+KEEP 0.475 Fan death ~ Red Bull
+KEEP 0.586 Let them eat cake ~ Breakfast importance
+KEEP 0.558 Chupacabra ~ Easter Bunny
+kept 15 of 15 (limit 3, threshold 0.62)
